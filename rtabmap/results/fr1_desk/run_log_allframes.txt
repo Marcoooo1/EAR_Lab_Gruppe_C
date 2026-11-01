@@ -1,0 +1,623 @@
+Paths:
+   Dataset name:    rgbd_dataset_freiburg1_desk
+   Dataset path:    /data/rgbd_dataset_freiburg1_desk
+   RGB path:        /data/rgbd_dataset_freiburg1_desk/rgb_sync
+   Depth path:      /data/rgbd_dataset_freiburg1_desk/depth_sync
+   Output:          /output/allframes/fr1_desk
+   Output name:     rtabmap
+   Skip frames:     0
+   Max time diff:   0.020000
+   groundtruth.txt: /data/rgbd_dataset_freiburg1_desk/groundtruth.txt
+Parameters:
+   RGBD/AngularUpdate=0
+   RGBD/LinearUpdate=0
+   Rtabmap/DetectionRate=0
+   Rtabmap/PublishRAMUsage=true
+   Rtabmap/WorkingDirectory=/output/allframes/fr1_desk
+RTAB-Map version: 0.24.2
+[ WARN] (2026-11-01 19:13:27.044) CameraModel.cpp:287::load() Missing "distorsion_coefficients" field in "/data/rgbd_dataset_freiburg1_desk/rtabmap_calib.yaml"
+[ WARN] (2026-11-01 19:13:27.044) CameraModel.cpp:308::load() Missing "distortion_model" field in "/data/rgbd_dataset_freiburg1_desk/rtabmap_calib.yaml"
+[ WARN] (2026-11-01 19:13:27.044) CameraModel.cpp:324::load() Missing "rectification_matrix" field in "/data/rgbd_dataset_freiburg1_desk/rtabmap_calib.yaml"
+[ WARN] (2026-11-01 19:13:27.044) CameraModel.cpp:340::load() Missing "projection_matrix" field in "/data/rgbd_dataset_freiburg1_desk/rtabmap_calib.yaml"
+[ WARN] (2026-11-01 19:13:27.045) CameraImages.cpp:409::init() Using local transform from calibration file (xyz=0.000000,0.000000,0.000000 rpy=-1.570796,-0.000000,-1.570796) instead of the parameter one (xyz=0.000000,0.000000,0.000000 rpy=-1.570796,-0.000000,-1.570796).
+[ WARN] (2026-11-01 19:13:27.071) CameraImages.cpp:657::readPoses() Cannot interpolate pose for stamp 1305031467.459692 between 1305031467.459200 and 1305031467.509200 (> maximum time diff of 0.020000 sec)
+[ WARN] (2026-11-01 19:13:27.071) CameraImages.cpp:657::readPoses() Cannot interpolate pose for stamp 1305031467.496058 between 1305031467.459200 and 1305031467.509200 (> maximum time diff of 0.020000 sec)
+[ WARN] (2026-11-01 19:13:27.071) CameraImages.cpp:687::readPoses() 571/573 valid poses of 573 stamps
+Processing 573 images...
+Iteration 1/573: camera=13ms, odom(quality=0/893, kfs=1)=29ms, slam=14ms, rmse=0.000000m
+Iteration 2/573: camera=11ms, odom(quality=356/771, kfs=1)=58ms, slam=16ms, rmse=0.002196m
+Iteration 3/573: camera=10ms, odom(quality=315/903, kfs=1)=34ms, slam=15ms, rmse=0.003678m
+Iteration 4/573: camera=11ms, odom(quality=313/905, kfs=1)=37ms, slam=17ms, rmse=0.004168m
+Iteration 5/573: camera=11ms, odom(quality=261/907, kfs=2)=39ms, slam=15ms, rmse=0.005125m
+Iteration 6/573: camera=10ms, odom(quality=353/913, kfs=2)=45ms, slam=16ms, rmse=0.003983m
+Iteration 7/573: camera=10ms, odom(quality=329/911, kfs=2)=44ms, slam=16ms, rmse=0.004041m
+Iteration 8/573: camera=11ms, odom(quality=312/918, kfs=2)=41ms, slam=15ms, rmse=0.003862m
+Iteration 9/573: camera=12ms, odom(quality=279/919, kfs=2)=48ms, slam=17ms, rmse=0.004054m
+Iteration 10/573: camera=11ms, odom(quality=287/931, kfs=2)=49ms, slam=18ms, rmse=0.004943m
+Iteration 11/573: camera=11ms, odom(quality=260/920, kfs=3)=48ms, slam=65ms, rmse=0.005779m
+Iteration 12/573: camera=11ms, odom(quality=349/908, kfs=3)=48ms, slam=63ms, rmse=0.006375m
+Iteration 13/573: camera=11ms, odom(quality=289/913, kfs=3)=54ms, slam=79ms, rmse=0.007086m
+Iteration 14/573: camera=11ms, odom(quality=305/909, kfs=3)=52ms, slam=75ms, rmse=0.007776m
+Iteration 15/573: camera=11ms, odom(quality=253/930, kfs=4)=55ms, slam=83ms, rmse=0.008514m
+Iteration 16/573: camera=11ms, odom(quality=276/933, kfs=5)=61ms, slam=93ms, rmse=0.009469m
+Iteration 17/573: camera=10ms, odom(quality=248/936, kfs=6)=62ms, slam=91ms, rmse=0.010786m
+Iteration 18/573: camera=11ms, odom(quality=289/927, kfs=6)=68ms, slam=93ms, rmse=0.011295m
+Iteration 19/573: camera=11ms, odom(quality=259/916, kfs=7)=61ms, slam=95ms, rmse=0.011518m
+Iteration 20/573: camera=11ms, odom(quality=260/921, kfs=8)=61ms, slam=89ms, rmse=0.011788m
+Iteration 21/573: camera=11ms, odom(quality=303/920, kfs=8)=53ms, slam=95ms, rmse=0.011758m
+Iteration 22/573: camera=10ms, odom(quality=282/910, kfs=8)=51ms, slam=92ms, rmse=0.011171m
+Iteration 23/573: camera=12ms, odom(quality=255/911, kfs=9)=64ms, slam=86ms, rmse=0.010884m
+Iteration 24/573: camera=11ms, odom(quality=277/888, kfs=9)=48ms, slam=87ms, rmse=0.010892m
+Iteration 25/573: camera=11ms, odom(quality=228/901, kfs=10)=55ms, slam=87ms, rmse=0.011070m
+Iteration 26/573: camera=11ms, odom(quality=265/889, kfs=11)=49ms, slam=89ms, rmse=0.011125m
+Iteration 27/573: camera=11ms, odom(quality=206/895, kfs=12)=53ms, slam=87ms, rmse=0.011012m
+Iteration 28/573: camera=10ms, odom(quality=216/898, kfs=13)=46ms, slam=89ms, rmse=0.010849m
+Iteration 29/573: camera=10ms, odom(quality=287/909, kfs=13)=43ms, slam=60ms, rmse=0.010780m
+Iteration 30/573: camera=11ms, odom(quality=236/905, kfs=14)=43ms, slam=58ms, rmse=0.010696m
+Iteration 31/573: camera=11ms, odom(quality=286/899, kfs=14)=42ms, slam=58ms, rmse=0.010630m
+Iteration 32/573: camera=10ms, odom(quality=278/894, kfs=14)=45ms, slam=64ms, rmse=0.010557m
+Iteration 33/573: camera=12ms, odom(quality=286/903, kfs=14)=41ms, slam=61ms, rmse=0.010427m
+Iteration 34/573: camera=11ms, odom(quality=171/896, kfs=15)=46ms, slam=61ms, rmse=0.010476m
+Iteration 35/573: camera=10ms, odom(quality=341/885, kfs=15)=42ms, slam=60ms, rmse=0.010516m
+Iteration 36/573: camera=11ms, odom(quality=285/883, kfs=15)=42ms, slam=58ms, rmse=0.010612m
+Iteration 37/573: camera=12ms, odom(quality=206/890, kfs=16)=44ms, slam=60ms, rmse=0.010556m
+Iteration 38/573: camera=11ms, odom(quality=276/907, kfs=16)=41ms, slam=62ms, rmse=0.010436m
+Iteration 39/573: camera=10ms, odom(quality=273/906, kfs=16)=38ms, slam=82ms, rmse=0.010472m
+Iteration 40/573: camera=11ms, odom(quality=208/910, kfs=17)=44ms, slam=61ms, rmse=0.010425m
+Iteration 41/573: camera=11ms, odom(quality=333/897, kfs=17)=41ms, slam=59ms, rmse=0.010346m
+Iteration 42/573: camera=11ms, odom(quality=265/904, kfs=18)=46ms, slam=83ms, rmse=0.010313m
+Iteration 43/573: camera=11ms, odom(quality=319/917, kfs=18)=40ms, slam=63ms, rmse=0.010522m
+Iteration 44/573: camera=11ms, odom(quality=275/910, kfs=18)=41ms, slam=71ms, rmse=0.010697m
+Iteration 45/573: camera=11ms, odom(quality=247/931, kfs=19)=46ms, slam=72ms, rmse=0.011082m *
+Iteration 46/573: camera=11ms, odom(quality=411/933, kfs=19)=46ms, slam=73ms, rmse=0.011645m *
+Iteration 47/573: camera=11ms, odom(quality=383/913, kfs=19)=43ms, slam=76ms, rmse=0.012141m *
+Iteration 48/573: camera=10ms, odom(quality=368/915, kfs=19)=44ms, slam=93ms, rmse=0.012599m *
+Iteration 49/573: camera=11ms, odom(quality=385/922, kfs=19)=51ms, slam=79ms, rmse=0.012727m *
+Iteration 50/573: camera=11ms, odom(quality=322/939, kfs=19)=52ms, slam=88ms, rmse=0.012805m *
+Iteration 51/573: camera=11ms, odom(quality=338/933, kfs=19)=44ms, slam=85ms, rmse=0.012898m *
+Iteration 52/573: camera=11ms, odom(quality=311/931, kfs=19)=41ms, slam=75ms, rmse=0.012979m
+Iteration 53/573: camera=10ms, odom(quality=289/926, kfs=19)=44ms, slam=74ms, rmse=0.013182m *
+Iteration 54/573: camera=11ms, odom(quality=306/934, kfs=19)=43ms, slam=72ms, rmse=0.013322m *
+Iteration 55/573: camera=10ms, odom(quality=286/939, kfs=19)=42ms, slam=75ms, rmse=0.013494m *
+Iteration 56/573: camera=11ms, odom(quality=243/940, kfs=20)=44ms, slam=78ms, rmse=0.013563m *
+Iteration 57/573: camera=11ms, odom(quality=471/934, kfs=20)=50ms, slam=78ms, rmse=0.013715m *
+Iteration 58/573: camera=11ms, odom(quality=389/943, kfs=20)=44ms, slam=80ms, rmse=0.013784m
+Iteration 59/573: camera=11ms, odom(quality=429/943, kfs=20)=47ms, slam=82ms, rmse=0.013861m *
+Iteration 60/573: camera=11ms, odom(quality=341/933, kfs=20)=46ms, slam=82ms, rmse=0.013842m *
+Iteration 61/573: camera=11ms, odom(quality=272/926, kfs=21)=45ms, slam=130ms, rmse=0.013911m *
+Iteration 62/573: camera=11ms, odom(quality=372/946, kfs=21)=47ms, slam=112ms, rmse=0.014030m *
+Iteration 63/573: camera=11ms, odom(quality=361/937, kfs=21)=45ms, slam=118ms, rmse=0.014210m *
+Iteration 64/573: camera=10ms, odom(quality=304/942, kfs=21)=45ms, slam=125ms, rmse=0.014336m *
+Iteration 65/573: camera=11ms, odom(quality=260/947, kfs=22)=49ms, slam=113ms, rmse=0.014580m
+Iteration 66/573: camera=11ms, odom(quality=351/949, kfs=22)=62ms, slam=115ms, rmse=0.015004m
+[ WARN] (2026-11-01 19:13:36.041) Rtabmap.cpp:3177::process() Rejected loop closure 28 -> 67: Not enough inliers 7/20 (matches=108) between 28 and 67
+Iteration 67/573: camera=10ms, odom(quality=293/948, kfs=22)=45ms, slam=132ms, rmse=0.015325m
+Iteration 68/573: camera=10ms, odom(quality=304/961, kfs=22)=43ms, slam=97ms, rmse=0.015522m
+Iteration 69/573: camera=10ms, odom(quality=235/959, kfs=23)=46ms, slam=97ms, rmse=0.015949m
+Iteration 70/573: camera=10ms, odom(quality=401/947, kfs=23)=53ms, slam=133ms, rmse=0.016133m
+Iteration 71/573: camera=12ms, odom(quality=407/944, kfs=23)=46ms, slam=130ms, rmse=0.016332m
+Iteration 72/573: camera=10ms, odom(quality=351/943, kfs=23)=46ms, slam=115ms, rmse=0.016656m
+Iteration 73/573: camera=10ms, odom(quality=348/950, kfs=23)=45ms, slam=123ms, rmse=0.017055m
+Iteration 74/573: camera=12ms, odom(quality=330/944, kfs=23)=46ms, slam=118ms, rmse=0.017397m
+Iteration 75/573: camera=11ms, odom(quality=316/947, kfs=23)=54ms, slam=138ms, rmse=0.017580m
+Iteration 76/573: camera=10ms, odom(quality=253/945, kfs=24)=48ms, slam=114ms, rmse=0.017759m
+Iteration 77/573: camera=11ms, odom(quality=417/943, kfs=24)=52ms, slam=119ms, rmse=0.017938m *
+Iteration 78/573: camera=11ms, odom(quality=410/939, kfs=24)=68ms, slam=139ms, rmse=0.018134m *
+Iteration 79/573: camera=15ms, odom(quality=378/940, kfs=24)=64ms, slam=132ms, rmse=0.018329m *
+Iteration 80/573: camera=12ms, odom(quality=376/948, kfs=24)=60ms, slam=129ms, rmse=0.018538m *
+Iteration 81/573: camera=12ms, odom(quality=303/941, kfs=24)=54ms, slam=138ms, rmse=0.018823m *
+Iteration 82/573: camera=11ms, odom(quality=312/941, kfs=24)=60ms, slam=137ms, rmse=0.018997m *
+Iteration 83/573: camera=11ms, odom(quality=314/945, kfs=24)=60ms, slam=135ms, rmse=0.019161m *
+Iteration 84/573: camera=13ms, odom(quality=289/948, kfs=24)=57ms, slam=139ms, rmse=0.019368m
+Iteration 85/573: camera=12ms, odom(quality=225/951, kfs=25)=75ms, slam=142ms, rmse=0.019661m *
+Iteration 86/573: camera=11ms, odom(quality=401/954, kfs=25)=65ms, slam=141ms, rmse=0.020067m
+Iteration 87/573: camera=13ms, odom(quality=393/952, kfs=25)=67ms, slam=150ms, rmse=0.020249m
+Iteration 88/573: camera=12ms, odom(quality=350/941, kfs=25)=65ms, slam=136ms, rmse=0.020452m *
+Iteration 89/573: camera=12ms, odom(quality=309/928, kfs=25)=59ms, slam=169ms, rmse=0.020670m
+Iteration 90/573: camera=19ms, odom(quality=251/930, kfs=26)=53ms, slam=121ms, rmse=0.020860m *
+Iteration 91/573: camera=12ms, odom(quality=346/925, kfs=26)=55ms, slam=121ms, rmse=0.020829m
+Iteration 92/573: camera=11ms, odom(quality=295/930, kfs=26)=50ms, slam=120ms, rmse=0.020765m *
+Iteration 93/573: camera=11ms, odom(quality=285/933, kfs=26)=51ms, slam=118ms, rmse=0.020790m
+Iteration 94/573: camera=11ms, odom(quality=259/937, kfs=27)=50ms, slam=123ms, rmse=0.020812m *
+Iteration 95/573: camera=12ms, odom(quality=328/935, kfs=27)=47ms, slam=150ms, rmse=0.021002m *
+Iteration 96/573: camera=11ms, odom(quality=325/966, kfs=27)=51ms, slam=134ms, rmse=0.020934m *
+Iteration 97/573: camera=10ms, odom(quality=254/953, kfs=28)=54ms, slam=134ms, rmse=0.020904m
+Iteration 98/573: camera=10ms, odom(quality=250/945, kfs=29)=59ms, slam=144ms, rmse=0.020821m
+Iteration 99/573: camera=11ms, odom(quality=321/946, kfs=29)=49ms, slam=102ms, rmse=0.020821m
+Iteration 100/573: camera=11ms, odom(quality=273/956, kfs=30)=52ms, slam=102ms, rmse=0.020742m
+Iteration 101/573: camera=12ms, odom(quality=447/947, kfs=30)=54ms, slam=70ms, rmse=0.020693m
+Iteration 102/573: camera=12ms, odom(quality=381/951, kfs=30)=52ms, slam=99ms, rmse=0.020740m
+Iteration 103/573: camera=11ms, odom(quality=429/951, kfs=30)=53ms, slam=-646ms, rmse=0.020749m
+Iteration 104/573: camera=11ms, odom(quality=394/950, kfs=30)=54ms, slam=125ms, rmse=0.020700m
+Iteration 105/573: camera=11ms, odom(quality=337/943, kfs=30)=49ms, slam=136ms, rmse=0.020750m
+Iteration 106/573: camera=11ms, odom(quality=335/948, kfs=30)=47ms, slam=133ms, rmse=0.020698m
+Iteration 107/573: camera=12ms, odom(quality=286/965, kfs=31)=61ms, slam=138ms, rmse=0.020654m
+Iteration 108/573: camera=11ms, odom(quality=465/963, kfs=31)=58ms, slam=132ms, rmse=0.020614m
+Iteration 109/573: camera=10ms, odom(quality=358/960, kfs=31)=50ms, slam=94ms, rmse=0.020607m
+Iteration 110/573: camera=11ms, odom(quality=371/960, kfs=31)=52ms, slam=124ms, rmse=0.020606m
+Iteration 111/573: camera=12ms, odom(quality=278/956, kfs=32)=53ms, slam=89ms, rmse=0.020614m
+Iteration 112/573: camera=11ms, odom(quality=384/957, kfs=32)=53ms, slam=123ms, rmse=0.020560m *
+Iteration 113/573: camera=11ms, odom(quality=329/966, kfs=32)=52ms, slam=103ms, rmse=0.020514m
+Iteration 114/573: camera=12ms, odom(quality=329/963, kfs=32)=52ms, slam=132ms, rmse=0.020490m
+Iteration 115/573: camera=11ms, odom(quality=324/961, kfs=32)=54ms, slam=100ms, rmse=0.020462m
+Iteration 116/573: camera=12ms, odom(quality=252/972, kfs=33)=56ms, slam=88ms, rmse=0.020424m
+Iteration 117/573: camera=11ms, odom(quality=465/976, kfs=33)=58ms, slam=94ms, rmse=0.020327m
+Iteration 118/573: camera=11ms, odom(quality=405/978, kfs=33)=68ms, slam=92ms, rmse=0.020243m
+Iteration 119/573: camera=11ms, odom(quality=443/976, kfs=33)=57ms, slam=94ms, rmse=0.020186m
+Iteration 120/573: camera=11ms, odom(quality=383/974, kfs=33)=52ms, slam=95ms, rmse=0.020133m
+Iteration 121/573: camera=11ms, odom(quality=297/972, kfs=33)=55ms, slam=99ms, rmse=0.020079m
+Iteration 122/573: camera=11ms, odom(quality=215/959, kfs=34)=65ms, slam=102ms, rmse=0.020112m *
+Iteration 123/573: camera=12ms, odom(quality=372/949, kfs=34)=55ms, slam=100ms, rmse=0.020092m
+Iteration 124/573: camera=12ms, odom(quality=348/950, kfs=34)=55ms, slam=99ms, rmse=0.020069m *
+Iteration 125/573: camera=11ms, odom(quality=294/916, kfs=34)=56ms, slam=97ms, rmse=0.020060m
+Iteration 126/573: camera=12ms, odom(quality=247/912, kfs=35)=53ms, slam=101ms, rmse=0.019978m
+Iteration 127/573: camera=11ms, odom(quality=322/921, kfs=35)=54ms, slam=94ms, rmse=0.019917m
+Iteration 128/573: camera=11ms, odom(quality=331/909, kfs=35)=53ms, slam=89ms, rmse=0.019861m *
+Iteration 129/573: camera=12ms, odom(quality=296/910, kfs=35)=51ms, slam=102ms, rmse=0.019812m
+Iteration 130/573: camera=12ms, odom(quality=244/905, kfs=36)=57ms, slam=107ms, rmse=0.019791m
+Iteration 131/573: camera=14ms, odom(quality=415/917, kfs=36)=56ms, slam=92ms, rmse=0.019725m
+Iteration 132/573: camera=12ms, odom(quality=374/911, kfs=36)=56ms, slam=91ms, rmse=0.019688m
+Iteration 133/573: camera=12ms, odom(quality=317/903, kfs=36)=51ms, slam=92ms, rmse=0.019776m
+Iteration 134/573: camera=12ms, odom(quality=253/905, kfs=37)=56ms, slam=95ms, rmse=0.019825m
+Iteration 135/573: camera=12ms, odom(quality=212/906, kfs=38)=64ms, slam=106ms, rmse=0.019794m
+Iteration 136/573: camera=11ms, odom(quality=302/899, kfs=38)=52ms, slam=104ms, rmse=0.019858m
+Iteration 137/573: camera=11ms, odom(quality=303/893, kfs=38)=54ms, slam=108ms, rmse=0.019926m *
+Iteration 138/573: camera=10ms, odom(quality=224/898, kfs=39)=57ms, slam=108ms, rmse=0.019896m *
+Iteration 139/573: camera=9ms, odom(quality=297/899, kfs=39)=50ms, slam=98ms, rmse=0.019949m
+Iteration 140/573: camera=10ms, odom(quality=238/918, kfs=40)=56ms, slam=93ms, rmse=0.019906m
+Iteration 141/573: camera=10ms, odom(quality=236/930, kfs=41)=54ms, slam=119ms, rmse=0.019867m *
+[ WARN] (2026-11-01 19:13:48.989) Rtabmap.cpp:3177::process() Rejected loop closure 127 -> 142: Not enough inliers 12/20 (matches=110) between 127 and 142
+Iteration 142/573: camera=9ms, odom(quality=271/927, kfs=42)=53ms, slam=115ms, rmse=0.019824m
+Iteration 143/573: camera=10ms, odom(quality=236/912, kfs=43)=58ms, slam=103ms, rmse=0.019840m *
+Iteration 144/573: camera=10ms, odom(quality=29/915, kfs=44)=52ms, slam=134ms, rmse=0.020778m *
+Iteration 145/573: camera=9ms, odom(quality=243/912, kfs=45)=69ms, slam=129ms, rmse=0.021273m
+Iteration 146/573: camera=9ms, odom(quality=260/926, kfs=46)=64ms, slam=117ms, rmse=0.020876m *
+Iteration 147/573: camera=10ms, odom(quality=252/923, kfs=47)=58ms, slam=102ms, rmse=0.021137m
+Iteration 148/573: camera=9ms, odom(quality=228/918, kfs=48)=63ms, slam=118ms, rmse=0.021457m *
+Iteration 149/573: camera=9ms, odom(quality=205/926, kfs=49)=62ms, slam=111ms, rmse=0.021648m *
+Iteration 150/573: camera=10ms, odom(quality=277/927, kfs=50)=53ms, slam=136ms, rmse=0.021845m
+Iteration 151/573: camera=9ms, odom(quality=259/922, kfs=51)=57ms, slam=137ms, rmse=0.022121m *
+Iteration 152/573: camera=10ms, odom(quality=248/923, kfs=52)=56ms, slam=132ms, rmse=0.022232m
+Iteration 153/573: camera=10ms, odom(quality=291/919, kfs=52)=51ms, slam=156ms, rmse=0.022474m
+[ WARN] (2026-11-01 19:13:51.343) Rtabmap.cpp:4055::process() Rejecting all added loop closures (1, first is 154 <-> 144) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.254767 (edge 143->144, type=0, abs error=0.061324 m, stddev=0.018841). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-01 19:13:51.343) Rtabmap.cpp:4140::process() Loop closure 154->144 rejected!
+Iteration 154/573: camera=9ms, odom(quality=210/920, kfs=53)=57ms, slam=147ms, rmse=0.022627m
+[ WARN] (2026-11-01 19:13:51.542) Rtabmap.cpp:4055::process() Rejecting all added loop closures (1, first is 155 <-> 145) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.107303 (edge 143->144, type=0, abs error=0.058546 m, stddev=0.018841). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-01 19:13:51.542) Rtabmap.cpp:4140::process() Loop closure 155->145 rejected!
+Iteration 155/573: camera=11ms, odom(quality=296/923, kfs=53)=52ms, slam=135ms, rmse=0.022709m
+[ WARN] (2026-11-01 19:13:51.751) Rtabmap.cpp:4055::process() Rejecting all added loop closures (1, first is 156 <-> 145) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.094903 (edge 143->144, type=0, abs error=0.058312 m, stddev=0.018841). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-01 19:13:51.751) Rtabmap.cpp:4140::process() Loop closure 156->145 rejected!
+Iteration 156/573: camera=10ms, odom(quality=206/925, kfs=54)=58ms, slam=140ms, rmse=0.022765m
+[ WARN] (2026-11-01 19:13:51.968) Rtabmap.cpp:4055::process() Rejecting all added loop closures (1, first is 157 <-> 145) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.125949 (edge 143->144, type=0, abs error=0.058897 m, stddev=0.018841). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-01 19:13:51.968) Rtabmap.cpp:4140::process() Loop closure 157->145 rejected!
+Iteration 157/573: camera=9ms, odom(quality=243/929, kfs=55)=54ms, slam=152ms, rmse=0.022908m
+Iteration 158/573: camera=10ms, odom(quality=226/940, kfs=56)=52ms, slam=187ms, rmse=0.023095m *
+Iteration 159/573: camera=10ms, odom(quality=127/909, kfs=57)=57ms, slam=122ms, rmse=0.023584m *
+Iteration 160/573: camera=10ms, odom(quality=178/919, kfs=58)=58ms, slam=147ms, rmse=0.023950m *
+Iteration 161/573: camera=9ms, odom(quality=180/912, kfs=59)=59ms, slam=166ms, rmse=0.024192m *
+Iteration 162/573: camera=10ms, odom(quality=162/931, kfs=60)=60ms, slam=152ms, rmse=0.024404m *
+[ WARN] (2026-11-01 19:13:53.326) Rtabmap.cpp:4055::process() Rejecting all added loop closures (1, first is 163 <-> 145) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.065418 (edge 143->144, type=0, abs error=0.057756 m, stddev=0.018841). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-01 19:13:53.326) Rtabmap.cpp:4140::process() Loop closure 163->145 rejected!
+Iteration 163/573: camera=9ms, odom(quality=249/934, kfs=61)=63ms, slam=169ms, rmse=0.024619m
+Iteration 164/573: camera=9ms, odom(quality=88/938, kfs=62)=53ms, slam=151ms, rmse=0.024795m
+Iteration 165/573: camera=9ms, odom(quality=186/942, kfs=63)=64ms, slam=115ms, rmse=0.025040m
+Iteration 166/573: camera=9ms, odom(quality=85/948, kfs=64)=57ms, slam=112ms, rmse=0.025635m
+Iteration 167/573: camera=9ms, odom(quality=127/967, kfs=65)=56ms, slam=115ms, rmse=0.026175m
+Iteration 168/573: camera=9ms, odom(quality=143/975, kfs=66)=60ms, slam=118ms, rmse=0.026578m
+Iteration 169/573: camera=9ms, odom(quality=57/933, kfs=67)=54ms, slam=84ms, rmse=0.027241m
+Iteration 170/573: camera=9ms, odom(quality=114/934, kfs=68)=56ms, slam=83ms, rmse=0.027900m
+Iteration 171/573: camera=9ms, odom(quality=234/935, kfs=69)=59ms, slam=82ms, rmse=0.028547m
+Iteration 172/573: camera=10ms, odom(quality=239/921, kfs=70)=52ms, slam=81ms, rmse=0.029020m
+Iteration 173/573: camera=9ms, odom(quality=310/931, kfs=70)=48ms, slam=81ms, rmse=0.029460m
+Iteration 174/573: camera=9ms, odom(quality=280/929, kfs=70)=46ms, slam=78ms, rmse=0.029912m
+Iteration 175/573: camera=9ms, odom(quality=286/916, kfs=70)=59ms, slam=84ms, rmse=0.030283m
+Iteration 176/573: camera=9ms, odom(quality=200/914, kfs=71)=57ms, slam=77ms, rmse=0.030688m
+Iteration 177/573: camera=9ms, odom(quality=330/917, kfs=71)=50ms, slam=77ms, rmse=0.031082m
+Iteration 178/573: camera=9ms, odom(quality=231/915, kfs=72)=53ms, slam=78ms, rmse=0.031534m
+Iteration 179/573: camera=9ms, odom(quality=318/921, kfs=72)=52ms, slam=76ms, rmse=0.031975m
+Iteration 180/573: camera=9ms, odom(quality=284/932, kfs=72)=49ms, slam=117ms, rmse=0.032421m
+Iteration 181/573: camera=10ms, odom(quality=239/939, kfs=73)=55ms, slam=119ms, rmse=0.032640m
+Iteration 182/573: camera=9ms, odom(quality=361/944, kfs=73)=52ms, slam=120ms, rmse=0.032866m
+Iteration 183/573: camera=9ms, odom(quality=325/952, kfs=73)=57ms, slam=115ms, rmse=0.033096m
+Iteration 184/573: camera=9ms, odom(quality=228/937, kfs=74)=59ms, slam=119ms, rmse=0.033406m
+Iteration 185/573: camera=9ms, odom(quality=247/938, kfs=75)=52ms, slam=119ms, rmse=0.033704m
+Iteration 186/573: camera=9ms, odom(quality=284/939, kfs=75)=53ms, slam=153ms, rmse=0.034121m *
+Iteration 187/573: camera=9ms, odom(quality=249/936, kfs=76)=53ms, slam=114ms, rmse=0.034411m *
+Iteration 188/573: camera=9ms, odom(quality=283/930, kfs=76)=52ms, slam=126ms, rmse=0.034641m
+Iteration 189/573: camera=11ms, odom(quality=276/945, kfs=77)=53ms, slam=77ms, rmse=0.034786m
+Iteration 190/573: camera=9ms, odom(quality=386/946, kfs=77)=56ms, slam=80ms, rmse=0.034925m
+Iteration 191/573: camera=10ms, odom(quality=300/946, kfs=77)=55ms, slam=112ms, rmse=0.035023m
+Iteration 192/573: camera=10ms, odom(quality=258/948, kfs=78)=57ms, slam=110ms, rmse=0.035167m
+Iteration 193/573: camera=11ms, odom(quality=324/938, kfs=78)=55ms, slam=131ms, rmse=0.035256m
+Iteration 194/573: camera=10ms, odom(quality=240/937, kfs=79)=71ms, slam=141ms, rmse=0.035374m *
+Iteration 195/573: camera=10ms, odom(quality=337/924, kfs=79)=53ms, slam=120ms, rmse=0.035480m *
+Iteration 196/573: camera=10ms, odom(quality=265/927, kfs=80)=57ms, slam=114ms, rmse=0.035526m *
+Iteration 197/573: camera=9ms, odom(quality=419/942, kfs=80)=59ms, slam=108ms, rmse=0.035617m *
+Iteration 198/573: camera=11ms, odom(quality=383/925, kfs=80)=53ms, slam=152ms, rmse=0.035671m *
+Iteration 199/573: camera=11ms, odom(quality=320/937, kfs=80)=60ms, slam=144ms, rmse=0.035845m *
+Iteration 200/573: camera=10ms, odom(quality=288/933, kfs=80)=53ms, slam=134ms, rmse=0.035992m *
+Iteration 201/573: camera=9ms, odom(quality=295/933, kfs=80)=52ms, slam=140ms, rmse=0.036154m
+Iteration 202/573: camera=10ms, odom(quality=255/933, kfs=81)=57ms, slam=144ms, rmse=0.036250m
+Iteration 203/573: camera=9ms, odom(quality=394/927, kfs=81)=65ms, slam=133ms, rmse=0.036370m *
+Iteration 204/573: camera=9ms, odom(quality=360/923, kfs=81)=61ms, slam=147ms, rmse=0.036506m
+Iteration 205/573: camera=9ms, odom(quality=365/931, kfs=81)=55ms, slam=137ms, rmse=0.036615m *
+Iteration 206/573: camera=9ms, odom(quality=353/921, kfs=81)=51ms, slam=135ms, rmse=0.036725m *
+Iteration 207/573: camera=9ms, odom(quality=334/913, kfs=81)=53ms, slam=141ms, rmse=0.036892m *
+Iteration 208/573: camera=10ms, odom(quality=274/931, kfs=82)=55ms, slam=140ms, rmse=0.037018m *
+Iteration 209/573: camera=10ms, odom(quality=348/934, kfs=82)=74ms, slam=141ms, rmse=0.037152m
+Iteration 210/573: camera=9ms, odom(quality=329/938, kfs=82)=54ms, slam=139ms, rmse=0.037329m
+Iteration 211/573: camera=10ms, odom(quality=310/946, kfs=82)=52ms, slam=138ms, rmse=0.037482m
+Iteration 212/573: camera=9ms, odom(quality=264/937, kfs=83)=54ms, slam=156ms, rmse=0.037617m
+Iteration 213/573: camera=9ms, odom(quality=387/935, kfs=83)=57ms, slam=138ms, rmse=0.037763m *
+Iteration 214/573: camera=10ms, odom(quality=352/932, kfs=83)=56ms, slam=136ms, rmse=0.037909m *
+Iteration 215/573: camera=9ms, odom(quality=382/933, kfs=83)=55ms, slam=140ms, rmse=0.038051m *
+Iteration 216/573: camera=10ms, odom(quality=350/933, kfs=83)=52ms, slam=134ms, rmse=0.038149m *
+Iteration 217/573: camera=10ms, odom(quality=298/938, kfs=83)=55ms, slam=137ms, rmse=0.038242m *
+Iteration 218/573: camera=9ms, odom(quality=294/922, kfs=83)=48ms, slam=135ms, rmse=0.038424m *
+Iteration 219/573: camera=11ms, odom(quality=275/936, kfs=84)=74ms, slam=154ms, rmse=0.038559m
+Iteration 220/573: camera=11ms, odom(quality=394/917, kfs=84)=57ms, slam=145ms, rmse=0.038717m *
+Iteration 221/573: camera=10ms, odom(quality=376/904, kfs=84)=53ms, slam=143ms, rmse=0.038890m *
+Iteration 222/573: camera=10ms, odom(quality=320/918, kfs=84)=53ms, slam=144ms, rmse=0.038994m *
+Iteration 223/573: camera=10ms, odom(quality=334/911, kfs=84)=54ms, slam=141ms, rmse=0.039112m *
+Iteration 224/573: camera=11ms, odom(quality=280/920, kfs=84)=52ms, slam=152ms, rmse=0.039165m *
+Iteration 225/573: camera=9ms, odom(quality=267/921, kfs=85)=59ms, slam=148ms, rmse=0.039230m *
+Iteration 226/573: camera=9ms, odom(quality=357/931, kfs=85)=55ms, slam=107ms, rmse=0.039310m *
+Iteration 227/573: camera=10ms, odom(quality=353/930, kfs=85)=55ms, slam=110ms, rmse=0.039376m
+Iteration 228/573: camera=9ms, odom(quality=300/920, kfs=85)=55ms, slam=104ms, rmse=0.039493m *
+Iteration 229/573: camera=9ms, odom(quality=316/935, kfs=85)=74ms, slam=147ms, rmse=0.039577m
+Iteration 230/573: camera=9ms, odom(quality=277/949, kfs=86)=55ms, slam=140ms, rmse=0.039677m
+Iteration 231/573: camera=9ms, odom(quality=385/948, kfs=86)=58ms, slam=108ms, rmse=0.039736m
+Iteration 232/573: camera=9ms, odom(quality=366/955, kfs=86)=57ms, slam=141ms, rmse=0.039792m
+Iteration 233/573: camera=9ms, odom(quality=278/952, kfs=87)=59ms, slam=113ms, rmse=0.039865m
+Iteration 234/573: camera=9ms, odom(quality=282/946, kfs=88)=59ms, slam=146ms, rmse=0.039966m
+Iteration 235/573: camera=9ms, odom(quality=294/941, kfs=88)=55ms, slam=145ms, rmse=0.040041m *
+Iteration 236/573: camera=9ms, odom(quality=238/951, kfs=89)=59ms, slam=150ms, rmse=0.040093m
+Iteration 237/573: camera=9ms, odom(quality=232/942, kfs=90)=60ms, slam=132ms, rmse=0.040177m *
+Iteration 238/573: camera=10ms, odom(quality=263/951, kfs=91)=60ms, slam=109ms, rmse=0.040260m *
+Iteration 239/573: camera=9ms, odom(quality=333/943, kfs=91)=56ms, slam=115ms, rmse=0.040357m *
+Iteration 240/573: camera=10ms, odom(quality=351/949, kfs=91)=58ms, slam=140ms, rmse=0.040416m
+Iteration 241/573: camera=9ms, odom(quality=281/955, kfs=92)=54ms, slam=131ms, rmse=0.040495m *
+Iteration 242/573: camera=9ms, odom(quality=314/955, kfs=92)=54ms, slam=136ms, rmse=0.040570m
+Iteration 243/573: camera=9ms, odom(quality=287/945, kfs=92)=53ms, slam=140ms, rmse=0.040640m
+Iteration 244/573: camera=9ms, odom(quality=306/949, kfs=92)=58ms, slam=138ms, rmse=0.040716m
+Iteration 245/573: camera=9ms, odom(quality=232/942, kfs=93)=55ms, slam=114ms, rmse=0.040711m
+Iteration 246/573: camera=9ms, odom(quality=313/949, kfs=93)=56ms, slam=117ms, rmse=0.040761m
+Iteration 247/573: camera=9ms, odom(quality=308/946, kfs=93)=51ms, slam=164ms, rmse=0.040787m
+Iteration 248/573: camera=9ms, odom(quality=267/931, kfs=94)=55ms, slam=175ms, rmse=0.040743m
+Iteration 249/573: camera=10ms, odom(quality=277/925, kfs=95)=52ms, slam=186ms, rmse=0.041159m
+Iteration 250/573: camera=9ms, odom(quality=262/921, kfs=96)=54ms, slam=155ms, rmse=0.041223m *
+Iteration 251/573: camera=9ms, odom(quality=209/907, kfs=97)=57ms, slam=172ms, rmse=0.041374m *
+Iteration 252/573: camera=9ms, odom(quality=221/890, kfs=98)=54ms, slam=189ms, rmse=0.041459m *
+Iteration 253/573: camera=9ms, odom(quality=170/879, kfs=99)=60ms, slam=189ms, rmse=0.041295m
+Iteration 254/573: camera=9ms, odom(quality=161/866, kfs=100)=58ms, slam=204ms, rmse=0.041449m
+Iteration 255/573: camera=9ms, odom(quality=194/853, kfs=101)=53ms, slam=180ms, rmse=0.041477m
+Iteration 256/573: camera=9ms, odom(quality=179/654, kfs=102)=48ms, slam=182ms, rmse=0.041847m
+Iteration 257/573: camera=9ms, odom(quality=189/668, kfs=103)=47ms, slam=180ms, rmse=0.041883m
+Iteration 258/573: camera=10ms, odom(quality=216/825, kfs=104)=59ms, slam=216ms, rmse=0.041758m
+Iteration 259/573: camera=9ms, odom(quality=222/765, kfs=105)=48ms, slam=200ms, rmse=0.041756m
+Iteration 260/573: camera=9ms, odom(quality=206/576, kfs=105)=48ms, slam=174ms, rmse=0.041753m
+Iteration 261/573: camera=9ms, odom(quality=132/547, kfs=106)=55ms, slam=136ms, rmse=0.041780m
+Iteration 262/573: camera=8ms, odom(quality=176/879, kfs=107)=56ms, slam=212ms, rmse=0.042310m
+Iteration 263/573: camera=9ms, odom(quality=179/897, kfs=108)=61ms, slam=201ms, rmse=0.042366m
+Iteration 264/573: camera=9ms, odom(quality=176/822, kfs=109)=60ms, slam=173ms, rmse=0.042443m
+Iteration 265/573: camera=10ms, odom(quality=203/665, kfs=109)=51ms, slam=176ms, rmse=0.042490m
+Iteration 266/573: camera=10ms, odom(quality=145/440, kfs=110)=55ms, slam=195ms, rmse=0.042544m
+Iteration 267/573: camera=9ms, odom(quality=186/731, kfs=111)=57ms, slam=165ms, rmse=0.042198m
+Iteration 268/573: camera=10ms, odom(quality=210/646, kfs=111)=-662ms, slam=181ms, rmse=0.042143m
+Iteration 269/573: camera=8ms, odom(quality=189/610, kfs=111)=50ms, slam=167ms, rmse=0.042068m
+Iteration 270/573: camera=10ms, odom(quality=187/588, kfs=111)=55ms, slam=167ms, rmse=0.041966m
+Iteration 271/573: camera=9ms, odom(quality=144/630, kfs=112)=54ms, slam=163ms, rmse=0.041925m
+Iteration 272/573: camera=9ms, odom(quality=190/665, kfs=113)=56ms, slam=186ms, rmse=0.041866m
+Iteration 273/573: camera=9ms, odom(quality=214/710, kfs=113)=52ms, slam=182ms, rmse=0.041829m
+Iteration 274/573: camera=9ms, odom(quality=213/714, kfs=114)=52ms, slam=186ms, rmse=0.041897m
+Iteration 275/573: camera=10ms, odom(quality=277/890, kfs=114)=54ms, slam=180ms, rmse=0.041833m
+Iteration 276/573: camera=9ms, odom(quality=213/728, kfs=115)=50ms, slam=140ms, rmse=0.041791m
+Iteration 277/573: camera=9ms, odom(quality=269/675, kfs=115)=49ms, slam=161ms, rmse=0.041737m
+Iteration 278/573: camera=9ms, odom(quality=264/751, kfs=115)=51ms, slam=166ms, rmse=0.041626m
+Iteration 279/573: camera=9ms, odom(quality=249/705, kfs=115)=53ms, slam=162ms, rmse=0.041620m
+Iteration 280/573: camera=9ms, odom(quality=233/796, kfs=116)=57ms, slam=173ms, rmse=0.041571m
+Iteration 281/573: camera=9ms, odom(quality=252/883, kfs=117)=56ms, slam=180ms, rmse=0.041556m
+Iteration 282/573: camera=9ms, odom(quality=276/896, kfs=117)=56ms, slam=174ms, rmse=0.041553m
+Iteration 283/573: camera=9ms, odom(quality=224/891, kfs=118)=59ms, slam=197ms, rmse=0.041089m
+Iteration 284/573: camera=9ms, odom(quality=286/905, kfs=118)=61ms, slam=210ms, rmse=0.041021m
+Iteration 285/573: camera=9ms, odom(quality=271/857, kfs=118)=56ms, slam=195ms, rmse=0.040946m
+Iteration 286/573: camera=10ms, odom(quality=241/925, kfs=119)=61ms, slam=224ms, rmse=0.040948m
+Iteration 287/573: camera=9ms, odom(quality=305/930, kfs=119)=58ms, slam=207ms, rmse=0.040787m
+Iteration 288/573: camera=9ms, odom(quality=256/937, kfs=120)=66ms, slam=193ms, rmse=0.040742m
+Iteration 289/573: camera=9ms, odom(quality=289/929, kfs=120)=60ms, slam=204ms, rmse=0.040670m *
+Iteration 290/573: camera=9ms, odom(quality=231/943, kfs=121)=64ms, slam=243ms, rmse=0.040607m
+Iteration 291/573: camera=11ms, odom(quality=333/948, kfs=121)=83ms, slam=196ms, rmse=0.040596m
+Iteration 292/573: camera=10ms, odom(quality=314/961, kfs=121)=55ms, slam=188ms, rmse=0.040547m
+Iteration 293/573: camera=11ms, odom(quality=286/966, kfs=122)=59ms, slam=212ms, rmse=0.040548m
+Iteration 294/573: camera=12ms, odom(quality=355/974, kfs=122)=61ms, slam=193ms, rmse=0.040518m
+Iteration 295/573: camera=9ms, odom(quality=292/974, kfs=123)=60ms, slam=182ms, rmse=0.040487m
+Iteration 296/573: camera=10ms, odom(quality=441/977, kfs=123)=63ms, slam=193ms, rmse=0.040468m
+Iteration 297/573: camera=9ms, odom(quality=395/978, kfs=123)=64ms, slam=201ms, rmse=0.040465m
+Iteration 298/573: camera=10ms, odom(quality=387/982, kfs=123)=59ms, slam=202ms, rmse=0.040413m
+Iteration 299/573: camera=10ms, odom(quality=301/974, kfs=123)=58ms, slam=201ms, rmse=0.040383m
+Iteration 300/573: camera=10ms, odom(quality=301/976, kfs=123)=53ms, slam=212ms, rmse=0.040386m
+Iteration 301/573: camera=11ms, odom(quality=282/976, kfs=124)=57ms, slam=209ms, rmse=0.040382m
+Iteration 302/573: camera=10ms, odom(quality=392/975, kfs=124)=60ms, slam=204ms, rmse=0.040358m
+Iteration 303/573: camera=10ms, odom(quality=295/981, kfs=124)=60ms, slam=212ms, rmse=0.040409m
+Iteration 304/573: camera=9ms, odom(quality=251/959, kfs=125)=60ms, slam=212ms, rmse=0.040462m
+Iteration 305/573: camera=9ms, odom(quality=339/938, kfs=125)=61ms, slam=156ms, rmse=0.040526m
+Iteration 306/573: camera=9ms, odom(quality=347/949, kfs=125)=57ms, slam=224ms, rmse=0.040550m
+Iteration 307/573: camera=9ms, odom(quality=309/952, kfs=125)=61ms, slam=210ms, rmse=0.040562m
+Iteration 308/573: camera=10ms, odom(quality=281/929, kfs=125)=58ms, slam=192ms, rmse=0.040534m
+Iteration 309/573: camera=10ms, odom(quality=220/932, kfs=126)=60ms, slam=230ms, rmse=0.033385m
+Iteration 310/573: camera=10ms, odom(quality=394/934, kfs=126)=59ms, slam=218ms, rmse=0.028151m
+Iteration 311/573: camera=10ms, odom(quality=376/924, kfs=126)=60ms, slam=210ms, rmse=0.027569m
+Iteration 312/573: camera=9ms, odom(quality=349/925, kfs=126)=60ms, slam=207ms, rmse=0.027590m
+[ WARN] (2026-11-01 19:14:25.716) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 313 <-> 145) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.013436 (edge 143->144, type=0, abs error=0.056777 m, stddev=0.018841). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-01 19:14:25.716) Rtabmap.cpp:4140::process() Loop closure 313->145 rejected!
+[ WARN] (2026-11-01 19:14:25.716) Rtabmap.cpp:4140::process() Loop closure 313->302 rejected!
+Iteration 313/573: camera=10ms, odom(quality=289/925, kfs=126)=54ms, slam=226ms, rmse=0.027553m
+Iteration 314/573: camera=10ms, odom(quality=247/933, kfs=127)=60ms, slam=226ms, rmse=0.027198m
+Iteration 315/573: camera=11ms, odom(quality=240/910, kfs=128)=66ms, slam=241ms, rmse=0.027349m *
+Iteration 316/573: camera=9ms, odom(quality=306/908, kfs=128)=55ms, slam=222ms, rmse=0.027341m
+Iteration 317/573: camera=11ms, odom(quality=264/908, kfs=129)=58ms, slam=218ms, rmse=0.027428m
+Iteration 318/573: camera=10ms, odom(quality=228/904, kfs=130)=70ms, slam=227ms, rmse=0.027279m *
+Iteration 319/573: camera=9ms, odom(quality=229/938, kfs=131)=60ms, slam=245ms, rmse=0.027079m
+Iteration 320/573: camera=10ms, odom(quality=228/925, kfs=132)=57ms, slam=240ms, rmse=0.026854m *
+Iteration 321/573: camera=10ms, odom(quality=238/908, kfs=133)=60ms, slam=227ms, rmse=0.026793m *
+Iteration 322/573: camera=9ms, odom(quality=227/892, kfs=134)=58ms, slam=206ms, rmse=0.026826m *
+Iteration 323/573: camera=9ms, odom(quality=224/908, kfs=135)=54ms, slam=202ms, rmse=0.027002m
+Iteration 324/573: camera=9ms, odom(quality=257/897, kfs=136)=56ms, slam=211ms, rmse=0.027130m *
+Iteration 325/573: camera=9ms, odom(quality=245/911, kfs=137)=61ms, slam=200ms, rmse=0.026943m *
+Iteration 326/573: camera=10ms, odom(quality=237/901, kfs=138)=56ms, slam=224ms, rmse=0.026884m
+Iteration 327/573: camera=9ms, odom(quality=330/901, kfs=138)=57ms, slam=209ms, rmse=0.026875m
+Iteration 328/573: camera=10ms, odom(quality=286/891, kfs=138)=65ms, slam=216ms, rmse=0.026796m
+Iteration 329/573: camera=10ms, odom(quality=222/895, kfs=139)=57ms, slam=161ms, rmse=0.026797m
+Iteration 330/573: camera=10ms, odom(quality=137/887, kfs=140)=60ms, slam=156ms, rmse=0.026960m
+Iteration 331/573: camera=10ms, odom(quality=234/884, kfs=141)=58ms, slam=158ms, rmse=0.027054m
+Iteration 332/573: camera=10ms, odom(quality=261/876, kfs=142)=56ms, slam=153ms, rmse=0.027127m
+Iteration 333/573: camera=10ms, odom(quality=292/879, kfs=142)=56ms, slam=153ms, rmse=0.027142m
+Iteration 334/573: camera=10ms, odom(quality=240/880, kfs=143)=55ms, slam=152ms, rmse=0.027153m
+Iteration 335/573: camera=9ms, odom(quality=251/871, kfs=144)=55ms, slam=210ms, rmse=0.027106m
+Iteration 336/573: camera=9ms, odom(quality=310/889, kfs=144)=57ms, slam=156ms, rmse=0.027111m
+Iteration 337/573: camera=12ms, odom(quality=261/893, kfs=145)=61ms, slam=209ms, rmse=0.027095m
+Iteration 338/573: camera=9ms, odom(quality=290/894, kfs=145)=56ms, slam=226ms, rmse=0.026994m
+Iteration 339/573: camera=9ms, odom(quality=246/889, kfs=146)=61ms, slam=202ms, rmse=0.026944m
+Iteration 340/573: camera=11ms, odom(quality=364/906, kfs=146)=61ms, slam=214ms, rmse=0.026973m *
+Iteration 341/573: camera=9ms, odom(quality=277/901, kfs=146)=60ms, slam=243ms, rmse=0.027058m *
+Iteration 342/573: camera=10ms, odom(quality=203/904, kfs=147)=62ms, slam=237ms, rmse=0.027142m
+Iteration 343/573: camera=9ms, odom(quality=324/914, kfs=147)=60ms, slam=281ms, rmse=0.027363m
+Iteration 344/573: camera=11ms, odom(quality=266/920, kfs=148)=69ms, slam=250ms, rmse=0.027549m
+Iteration 345/573: camera=11ms, odom(quality=367/916, kfs=148)=59ms, slam=219ms, rmse=0.027669m
+Iteration 346/573: camera=11ms, odom(quality=355/914, kfs=148)=59ms, slam=231ms, rmse=0.027502m
+Iteration 347/573: camera=10ms, odom(quality=321/914, kfs=148)=56ms, slam=219ms, rmse=0.027544m
+Iteration 348/573: camera=9ms, odom(quality=282/925, kfs=148)=59ms, slam=221ms, rmse=0.027551m *
+Iteration 349/573: camera=10ms, odom(quality=253/921, kfs=149)=59ms, slam=230ms, rmse=0.027557m *
+Iteration 350/573: camera=9ms, odom(quality=401/928, kfs=149)=66ms, slam=229ms, rmse=0.027600m *
+Iteration 351/573: camera=11ms, odom(quality=333/928, kfs=149)=61ms, slam=230ms, rmse=0.027615m *
+Iteration 352/573: camera=10ms, odom(quality=248/911, kfs=150)=62ms, slam=258ms, rmse=0.027662m *
+Iteration 353/573: camera=9ms, odom(quality=265/910, kfs=151)=60ms, slam=227ms, rmse=0.027724m *
+Iteration 354/573: camera=9ms, odom(quality=242/912, kfs=152)=65ms, slam=225ms, rmse=0.027763m
+Iteration 355/573: camera=9ms, odom(quality=274/905, kfs=152)=63ms, slam=252ms, rmse=0.027676m
+Iteration 356/573: camera=9ms, odom(quality=260/906, kfs=153)=65ms, slam=246ms, rmse=0.027536m *
+Iteration 357/573: camera=10ms, odom(quality=320/898, kfs=153)=57ms, slam=258ms, rmse=0.027317m
+Iteration 358/573: camera=10ms, odom(quality=219/887, kfs=154)=66ms, slam=212ms, rmse=0.027353m
+Iteration 359/573: camera=9ms, odom(quality=261/898, kfs=155)=64ms, slam=230ms, rmse=0.027382m
+Iteration 360/573: camera=9ms, odom(quality=286/919, kfs=155)=62ms, slam=250ms, rmse=0.027435m
+Iteration 361/573: camera=9ms, odom(quality=249/928, kfs=156)=68ms, slam=244ms, rmse=0.027678m
+Iteration 362/573: camera=9ms, odom(quality=358/945, kfs=156)=67ms, slam=259ms, rmse=0.027649m
+Iteration 363/573: camera=9ms, odom(quality=240/947, kfs=157)=72ms, slam=132ms, rmse=0.027635m
+Iteration 364/573: camera=10ms, odom(quality=342/958, kfs=157)=73ms, slam=258ms, rmse=0.027711m
+Iteration 365/573: camera=10ms, odom(quality=250/968, kfs=158)=68ms, slam=250ms, rmse=0.027684m
+Iteration 366/573: camera=10ms, odom(quality=309/966, kfs=158)=63ms, slam=216ms, rmse=0.026975m
+Iteration 367/573: camera=9ms, odom(quality=258/967, kfs=159)=68ms, slam=169ms, rmse=0.026993m
+Iteration 368/573: camera=9ms, odom(quality=368/957, kfs=159)=61ms, slam=239ms, rmse=0.027002m
+Iteration 369/573: camera=10ms, odom(quality=267/958, kfs=160)=66ms, slam=236ms, rmse=0.026984m
+Iteration 370/573: camera=9ms, odom(quality=385/967, kfs=160)=66ms, slam=241ms, rmse=0.027071m
+Iteration 371/573: camera=12ms, odom(quality=336/962, kfs=160)=66ms, slam=253ms, rmse=0.026978m
+Iteration 372/573: camera=11ms, odom(quality=316/945, kfs=160)=69ms, slam=251ms, rmse=0.027417m
+Iteration 373/573: camera=9ms, odom(quality=278/960, kfs=161)=64ms, slam=252ms, rmse=0.027418m
+Iteration 374/573: camera=10ms, odom(quality=309/954, kfs=161)=63ms, slam=247ms, rmse=0.027389m
+Iteration 375/573: camera=9ms, odom(quality=226/955, kfs=162)=74ms, slam=226ms, rmse=0.027438m
+Iteration 376/573: camera=10ms, odom(quality=268/962, kfs=163)=70ms, slam=238ms, rmse=0.027378m
+Iteration 377/573: camera=10ms, odom(quality=348/960, kfs=163)=84ms, slam=267ms, rmse=0.027156m
+Iteration 378/573: camera=9ms, odom(quality=275/959, kfs=164)=69ms, slam=189ms, rmse=0.027157m
+Iteration 379/573: camera=10ms, odom(quality=402/957, kfs=164)=67ms, slam=231ms, rmse=0.027068m
+Iteration 380/573: camera=10ms, odom(quality=281/949, kfs=165)=67ms, slam=203ms, rmse=0.027199m
+Iteration 381/573: camera=10ms, odom(quality=342/959, kfs=165)=63ms, slam=230ms, rmse=0.027067m
+Iteration 382/573: camera=11ms, odom(quality=322/949, kfs=165)=63ms, slam=-495ms, rmse=0.026713m
+Iteration 383/573: camera=9ms, odom(quality=332/960, kfs=165)=70ms, slam=242ms, rmse=0.026733m
+Iteration 384/573: camera=9ms, odom(quality=275/955, kfs=166)=74ms, slam=212ms, rmse=0.026672m
+Iteration 385/573: camera=9ms, odom(quality=391/959, kfs=166)=66ms, slam=239ms, rmse=0.026942m
+Iteration 386/573: camera=10ms, odom(quality=352/955, kfs=166)=68ms, slam=234ms, rmse=0.026850m
+Iteration 387/573: camera=10ms, odom(quality=316/960, kfs=166)=65ms, slam=206ms, rmse=0.026835m
+Iteration 388/573: camera=9ms, odom(quality=303/947, kfs=166)=66ms, slam=221ms, rmse=0.026777m
+Iteration 389/573: camera=9ms, odom(quality=253/956, kfs=167)=70ms, slam=247ms, rmse=0.026592m
+Iteration 390/573: camera=10ms, odom(quality=418/962, kfs=167)=74ms, slam=252ms, rmse=0.026507m
+Iteration 391/573: camera=10ms, odom(quality=380/950, kfs=167)=69ms, slam=238ms, rmse=0.026485m *
+Iteration 392/573: camera=10ms, odom(quality=340/954, kfs=167)=62ms, slam=252ms, rmse=0.026433m *
+Iteration 393/573: camera=9ms, odom(quality=329/951, kfs=167)=65ms, slam=227ms, rmse=0.026440m
+Iteration 394/573: camera=9ms, odom(quality=308/955, kfs=167)=63ms, slam=237ms, rmse=0.026380m *
+Iteration 395/573: camera=9ms, odom(quality=300/958, kfs=167)=61ms, slam=248ms, rmse=0.026035m *
+Iteration 396/573: camera=9ms, odom(quality=246/955, kfs=168)=62ms, slam=211ms, rmse=0.026053m
+Iteration 397/573: camera=10ms, odom(quality=448/954, kfs=168)=67ms, slam=258ms, rmse=0.025886m
+Iteration 398/573: camera=9ms, odom(quality=321/954, kfs=168)=62ms, slam=218ms, rmse=0.025873m *
+Iteration 399/573: camera=10ms, odom(quality=327/952, kfs=168)=67ms, slam=240ms, rmse=0.025963m
+Iteration 400/573: camera=9ms, odom(quality=362/945, kfs=168)=64ms, slam=250ms, rmse=0.025841m
+Iteration 401/573: camera=9ms, odom(quality=308/945, kfs=168)=59ms, slam=243ms, rmse=0.025908m *
+Iteration 402/573: camera=11ms, odom(quality=239/941, kfs=169)=67ms, slam=220ms, rmse=0.025895m *
+Iteration 403/573: camera=9ms, odom(quality=341/945, kfs=169)=64ms, slam=221ms, rmse=0.025861m *
+Iteration 404/573: camera=10ms, odom(quality=311/941, kfs=169)=77ms, slam=214ms, rmse=0.025833m *
+Iteration 405/573: camera=9ms, odom(quality=324/942, kfs=169)=64ms, slam=214ms, rmse=0.025814m *
+Iteration 406/573: camera=9ms, odom(quality=250/950, kfs=170)=69ms, slam=245ms, rmse=0.025787m *
+Iteration 407/573: camera=9ms, odom(quality=338/926, kfs=170)=66ms, slam=211ms, rmse=0.025761m
+Iteration 408/573: camera=9ms, odom(quality=326/942, kfs=170)=68ms, slam=212ms, rmse=0.025736m *
+Iteration 409/573: camera=9ms, odom(quality=298/932, kfs=170)=64ms, slam=218ms, rmse=0.025713m
+Iteration 410/573: camera=9ms, odom(quality=277/934, kfs=171)=68ms, slam=234ms, rmse=0.025692m *
+Iteration 411/573: camera=12ms, odom(quality=371/943, kfs=171)=86ms, slam=215ms, rmse=0.025674m *
+Iteration 412/573: camera=10ms, odom(quality=303/954, kfs=171)=66ms, slam=222ms, rmse=0.025652m *
+Iteration 413/573: camera=9ms, odom(quality=283/940, kfs=171)=62ms, slam=216ms, rmse=0.025622m *
+Iteration 414/573: camera=9ms, odom(quality=298/931, kfs=171)=65ms, slam=210ms, rmse=0.025593m
+Iteration 415/573: camera=11ms, odom(quality=254/941, kfs=172)=65ms, slam=213ms, rmse=0.025565m *
+Iteration 416/573: camera=9ms, odom(quality=337/922, kfs=172)=68ms, slam=214ms, rmse=0.025541m *
+Iteration 417/573: camera=10ms, odom(quality=296/934, kfs=172)=66ms, slam=211ms, rmse=0.025526m
+Iteration 418/573: camera=10ms, odom(quality=311/940, kfs=172)=75ms, slam=231ms, rmse=0.025509m
+Iteration 419/573: camera=10ms, odom(quality=295/934, kfs=172)=61ms, slam=236ms, rmse=0.025485m *
+Iteration 420/573: camera=9ms, odom(quality=245/931, kfs=173)=67ms, slam=250ms, rmse=0.025332m *
+Iteration 421/573: camera=11ms, odom(quality=364/935, kfs=173)=62ms, slam=242ms, rmse=0.025331m
+Iteration 422/573: camera=9ms, odom(quality=356/942, kfs=173)=68ms, slam=245ms, rmse=0.025240m *
+Iteration 423/573: camera=10ms, odom(quality=334/947, kfs=173)=65ms, slam=277ms, rmse=0.025262m *
+Iteration 424/573: camera=9ms, odom(quality=278/948, kfs=174)=65ms, slam=290ms, rmse=0.025232m *
+Iteration 425/573: camera=10ms, odom(quality=381/946, kfs=174)=72ms, slam=243ms, rmse=0.024885m *
+Iteration 426/573: camera=10ms, odom(quality=341/952, kfs=174)=64ms, slam=259ms, rmse=0.024866m *
+Iteration 427/573: camera=9ms, odom(quality=241/943, kfs=175)=77ms, slam=302ms, rmse=0.024860m
+Iteration 428/573: camera=10ms, odom(quality=341/938, kfs=175)=73ms, slam=257ms, rmse=0.024869m *
+Iteration 429/573: camera=9ms, odom(quality=294/945, kfs=175)=65ms, slam=250ms, rmse=0.024849m *
+Iteration 430/573: camera=9ms, odom(quality=265/942, kfs=176)=65ms, slam=282ms, rmse=0.024829m *
+Iteration 431/573: camera=9ms, odom(quality=377/948, kfs=176)=71ms, slam=230ms, rmse=0.024897m
+Iteration 432/573: camera=10ms, odom(quality=344/941, kfs=176)=64ms, slam=245ms, rmse=0.024864m
+Iteration 433/573: camera=9ms, odom(quality=289/949, kfs=176)=63ms, slam=270ms, rmse=0.024826m
+Iteration 434/573: camera=10ms, odom(quality=226/949, kfs=177)=70ms, slam=252ms, rmse=0.024903m
+Iteration 435/573: camera=11ms, odom(quality=311/937, kfs=177)=65ms, slam=255ms, rmse=0.024891m *
+Iteration 436/573: camera=10ms, odom(quality=285/933, kfs=177)=63ms, slam=281ms, rmse=0.024859m
+Iteration 437/573: camera=9ms, odom(quality=269/930, kfs=178)=65ms, slam=285ms, rmse=0.024839m *
+Iteration 438/573: camera=9ms, odom(quality=378/929, kfs=178)=72ms, slam=258ms, rmse=0.024837m
+Iteration 439/573: camera=10ms, odom(quality=334/928, kfs=178)=63ms, slam=242ms, rmse=0.024748m
+Iteration 440/573: camera=10ms, odom(quality=337/937, kfs=178)=64ms, slam=233ms, rmse=0.024714m *
+Iteration 441/573: camera=9ms, odom(quality=255/937, kfs=179)=64ms, slam=242ms, rmse=0.024877m *
+Iteration 442/573: camera=9ms, odom(quality=359/923, kfs=179)=71ms, slam=264ms, rmse=0.024751m *
+Iteration 443/573: camera=11ms, odom(quality=272/940, kfs=180)=65ms, slam=232ms, rmse=0.024558m *
+Iteration 444/573: camera=11ms, odom(quality=365/915, kfs=180)=71ms, slam=280ms, rmse=0.024535m *
+Iteration 445/573: camera=11ms, odom(quality=345/923, kfs=180)=61ms, slam=237ms, rmse=0.024552m *
+Iteration 446/573: camera=9ms, odom(quality=278/929, kfs=181)=65ms, slam=236ms, rmse=0.024476m *
+Iteration 447/573: camera=9ms, odom(quality=205/933, kfs=182)=74ms, slam=259ms, rmse=0.024553m *
+Iteration 448/573: camera=10ms, odom(quality=320/925, kfs=182)=66ms, slam=240ms, rmse=0.024575m *
+Iteration 449/573: camera=9ms, odom(quality=291/927, kfs=182)=74ms, slam=285ms, rmse=0.024580m *
+Iteration 450/573: camera=10ms, odom(quality=228/924, kfs=183)=72ms, slam=255ms, rmse=0.024542m *
+Iteration 451/573: camera=10ms, odom(quality=322/929, kfs=183)=69ms, slam=248ms, rmse=0.024564m *
+Iteration 452/573: camera=10ms, odom(quality=259/935, kfs=184)=68ms, slam=244ms, rmse=0.024568m *
+Iteration 453/573: camera=9ms, odom(quality=344/934, kfs=184)=63ms, slam=236ms, rmse=0.024585m *
+Iteration 454/573: camera=10ms, odom(quality=275/926, kfs=185)=60ms, slam=233ms, rmse=0.024586m *
+Iteration 455/573: camera=9ms, odom(quality=384/924, kfs=185)=71ms, slam=240ms, rmse=0.024574m *
+Iteration 456/573: camera=10ms, odom(quality=380/917, kfs=185)=60ms, slam=228ms, rmse=0.024546m *
+Iteration 457/573: camera=10ms, odom(quality=349/916, kfs=185)=61ms, slam=225ms, rmse=0.024541m
+Iteration 458/573: camera=9ms, odom(quality=273/897, kfs=185)=59ms, slam=247ms, rmse=0.024538m
+Iteration 459/573: camera=9ms, odom(quality=192/878, kfs=186)=61ms, slam=244ms, rmse=0.024375m *
+Iteration 460/573: camera=10ms, odom(quality=298/880, kfs=186)=58ms, slam=247ms, rmse=0.024360m *
+Iteration 461/573: camera=9ms, odom(quality=262/871, kfs=186)=56ms, slam=227ms, rmse=0.024343m
+Iteration 462/573: camera=9ms, odom(quality=228/874, kfs=187)=59ms, slam=234ms, rmse=0.024327m
+Iteration 463/573: camera=9ms, odom(quality=322/887, kfs=187)=58ms, slam=246ms, rmse=0.024244m *
+Iteration 464/573: camera=9ms, odom(quality=293/887, kfs=187)=53ms, slam=231ms, rmse=0.024231m *
+Iteration 465/573: camera=11ms, odom(quality=228/888, kfs=188)=59ms, slam=245ms, rmse=0.024193m
+Iteration 466/573: camera=9ms, odom(quality=311/889, kfs=188)=59ms, slam=238ms, rmse=0.024167m *
+Iteration 467/573: camera=9ms, odom(quality=275/899, kfs=188)=54ms, slam=224ms, rmse=0.024135m *
+Iteration 468/573: camera=10ms, odom(quality=281/902, kfs=188)=54ms, slam=230ms, rmse=0.024101m
+Iteration 469/573: camera=10ms, odom(quality=244/907, kfs=189)=76ms, slam=260ms, rmse=0.024080m *
+Iteration 470/573: camera=9ms, odom(quality=345/906, kfs=189)=56ms, slam=245ms, rmse=0.024048m *
+Iteration 471/573: camera=9ms, odom(quality=269/917, kfs=190)=60ms, slam=267ms, rmse=0.024036m *
+Iteration 472/573: camera=9ms, odom(quality=353/916, kfs=190)=58ms, slam=245ms, rmse=0.024030m
+Iteration 473/573: camera=9ms, odom(quality=316/910, kfs=190)=56ms, slam=248ms, rmse=0.024014m
+Iteration 474/573: camera=9ms, odom(quality=287/906, kfs=190)=52ms, slam=246ms, rmse=0.024003m
+Iteration 475/573: camera=9ms, odom(quality=206/906, kfs=191)=60ms, slam=298ms, rmse=0.023915m
+Iteration 476/573: camera=9ms, odom(quality=321/905, kfs=191)=58ms, slam=272ms, rmse=0.023853m
+Iteration 477/573: camera=9ms, odom(quality=291/895, kfs=191)=54ms, slam=293ms, rmse=0.023816m
+Iteration 478/573: camera=9ms, odom(quality=239/883, kfs=192)=73ms, slam=314ms, rmse=0.023791m
+Iteration 479/573: camera=9ms, odom(quality=333/893, kfs=192)=59ms, slam=265ms, rmse=0.023771m
+Iteration 480/573: camera=9ms, odom(quality=296/886, kfs=192)=54ms, slam=257ms, rmse=0.023764m
+Iteration 481/573: camera=9ms, odom(quality=264/897, kfs=193)=54ms, slam=260ms, rmse=0.023756m
+Iteration 482/573: camera=10ms, odom(quality=319/919, kfs=193)=58ms, slam=300ms, rmse=0.023776m
+Iteration 483/573: camera=-752ms, odom(quality=268/936, kfs=194)=57ms, slam=243ms, rmse=0.023759m
+Iteration 484/573: camera=9ms, odom(quality=311/923, kfs=194)=56ms, slam=240ms, rmse=0.023738m
+Iteration 485/573: camera=9ms, odom(quality=321/921, kfs=194)=56ms, slam=254ms, rmse=0.023784m *
+Iteration 486/573: camera=9ms, odom(quality=289/909, kfs=194)=52ms, slam=331ms, rmse=0.023803m
+Iteration 487/573: camera=9ms, odom(quality=241/917, kfs=195)=53ms, slam=268ms, rmse=0.023851m
+Iteration 488/573: camera=10ms, odom(quality=345/918, kfs=195)=61ms, slam=266ms, rmse=0.023874m
+Iteration 489/573: camera=10ms, odom(quality=268/913, kfs=196)=55ms, slam=261ms, rmse=0.023874m *
+Iteration 490/573: camera=9ms, odom(quality=301/935, kfs=196)=54ms, slam=289ms, rmse=0.023874m
+Iteration 491/573: camera=9ms, odom(quality=295/931, kfs=196)=58ms, slam=318ms, rmse=0.023865m
+Iteration 492/573: camera=9ms, odom(quality=262/922, kfs=197)=54ms, slam=273ms, rmse=0.023828m
+Iteration 493/573: camera=9ms, odom(quality=295/919, kfs=197)=55ms, slam=277ms, rmse=0.024012m
+Iteration 494/573: camera=9ms, odom(quality=270/919, kfs=198)=55ms, slam=273ms, rmse=0.024131m *
+Iteration 495/573: camera=10ms, odom(quality=351/918, kfs=198)=56ms, slam=291ms, rmse=0.024113m *
+Iteration 496/573: camera=10ms, odom(quality=333/910, kfs=198)=53ms, slam=242ms, rmse=0.024002m *
+Iteration 497/573: camera=11ms, odom(quality=298/892, kfs=198)=51ms, slam=268ms, rmse=0.023980m
+Iteration 498/573: camera=9ms, odom(quality=273/882, kfs=198)=53ms, slam=265ms, rmse=0.023956m
+Iteration 499/573: camera=9ms, odom(quality=221/886, kfs=199)=55ms, slam=293ms, rmse=0.023952m *
+Iteration 500/573: camera=10ms, odom(quality=246/718, kfs=199)=48ms, slam=272ms, rmse=0.023939m
+Iteration 501/573: camera=9ms, odom(quality=275/675, kfs=199)=45ms, slam=238ms, rmse=0.023934m *
+Iteration 502/573: camera=9ms, odom(quality=237/890, kfs=200)=58ms, slam=294ms, rmse=0.023935m *
+Iteration 503/573: camera=10ms, odom(quality=280/898, kfs=200)=51ms, slam=237ms, rmse=0.023925m
+Iteration 504/573: camera=9ms, odom(quality=279/898, kfs=200)=47ms, slam=281ms, rmse=0.023914m *
+Iteration 505/573: camera=9ms, odom(quality=188/899, kfs=201)=59ms, slam=280ms, rmse=0.023909m *
+Iteration 506/573: camera=9ms, odom(quality=219/900, kfs=202)=74ms, slam=259ms, rmse=0.023907m *
+Iteration 507/573: camera=9ms, odom(quality=266/920, kfs=203)=62ms, slam=289ms, rmse=0.025041m
+Iteration 508/573: camera=10ms, odom(quality=306/939, kfs=203)=54ms, slam=281ms, rmse=0.025171m
+Iteration 509/573: camera=9ms, odom(quality=294/938, kfs=203)=52ms, slam=259ms, rmse=0.025115m
+Iteration 510/573: camera=9ms, odom(quality=297/945, kfs=203)=53ms, slam=254ms, rmse=0.025090m
+Iteration 511/573: camera=9ms, odom(quality=288/941, kfs=203)=55ms, slam=266ms, rmse=0.025126m
+Iteration 512/573: camera=9ms, odom(quality=255/947, kfs=204)=62ms, slam=279ms, rmse=0.025315m
+Iteration 513/573: camera=9ms, odom(quality=389/960, kfs=204)=56ms, slam=321ms, rmse=0.025186m
+Iteration 514/573: camera=10ms, odom(quality=364/959, kfs=204)=56ms, slam=266ms, rmse=0.025140m
+Iteration 515/573: camera=9ms, odom(quality=383/955, kfs=204)=63ms, slam=275ms, rmse=0.024854m
+Iteration 516/573: camera=10ms, odom(quality=377/960, kfs=204)=58ms, slam=261ms, rmse=0.024858m
+Iteration 517/573: camera=9ms, odom(quality=327/958, kfs=204)=58ms, slam=327ms, rmse=0.024825m *
+Iteration 518/573: camera=11ms, odom(quality=264/959, kfs=205)=64ms, slam=278ms, rmse=0.024811m *
+Iteration 519/573: camera=9ms, odom(quality=381/947, kfs=205)=59ms, slam=280ms, rmse=0.024788m *
+Iteration 520/573: camera=9ms, odom(quality=360/948, kfs=205)=61ms, slam=267ms, rmse=0.024771m *
+Iteration 521/573: camera=9ms, odom(quality=391/947, kfs=205)=61ms, slam=280ms, rmse=0.024752m *
+Iteration 522/573: camera=11ms, odom(quality=350/947, kfs=205)=54ms, slam=268ms, rmse=0.024850m *
+Iteration 523/573: camera=10ms, odom(quality=347/943, kfs=205)=58ms, slam=272ms, rmse=0.024883m *
+Iteration 524/573: camera=11ms, odom(quality=344/954, kfs=205)=70ms, slam=273ms, rmse=0.024869m *
+Iteration 525/573: camera=9ms, odom(quality=346/958, kfs=205)=58ms, slam=270ms, rmse=0.024892m *
+Iteration 526/573: camera=9ms, odom(quality=322/950, kfs=205)=51ms, slam=312ms, rmse=0.024854m *
+Iteration 527/573: camera=9ms, odom(quality=308/951, kfs=205)=55ms, slam=285ms, rmse=0.024835m
+Iteration 528/573: camera=9ms, odom(quality=309/957, kfs=205)=53ms, slam=277ms, rmse=0.024811m
+Iteration 529/573: camera=10ms, odom(quality=300/951, kfs=205)=52ms, slam=312ms, rmse=0.024784m *
+Iteration 530/573: camera=11ms, odom(quality=307/951, kfs=205)=60ms, slam=266ms, rmse=0.024762m
+Iteration 531/573: camera=10ms, odom(quality=289/938, kfs=205)=50ms, slam=340ms, rmse=0.024741m
+Iteration 532/573: camera=10ms, odom(quality=242/915, kfs=206)=53ms, slam=355ms, rmse=0.024735m
+Iteration 533/573: camera=10ms, odom(quality=384/922, kfs=206)=56ms, slam=284ms, rmse=0.024723m
+Iteration 534/573: camera=9ms, odom(quality=402/920, kfs=206)=59ms, slam=304ms, rmse=0.024708m
+Iteration 535/573: camera=13ms, odom(quality=349/918, kfs=206)=71ms, slam=314ms, rmse=0.024689m
+Iteration 536/573: camera=9ms, odom(quality=327/931, kfs=206)=50ms, slam=251ms, rmse=0.024674m
+Iteration 537/573: camera=11ms, odom(quality=311/921, kfs=206)=56ms, slam=255ms, rmse=0.024655m
+Iteration 538/573: camera=10ms, odom(quality=298/925, kfs=206)=51ms, slam=276ms, rmse=0.024641m
+Iteration 539/573: camera=9ms, odom(quality=287/919, kfs=206)=49ms, slam=244ms, rmse=0.024619m
+Iteration 540/573: camera=10ms, odom(quality=272/917, kfs=207)=53ms, slam=247ms, rmse=0.024597m *
+Iteration 541/573: camera=10ms, odom(quality=342/909, kfs=207)=58ms, slam=253ms, rmse=0.024577m
+Iteration 542/573: camera=10ms, odom(quality=374/910, kfs=207)=56ms, slam=280ms, rmse=0.024556m
+Iteration 543/573: camera=10ms, odom(quality=360/915, kfs=207)=59ms, slam=263ms, rmse=0.024952m
+Iteration 544/573: camera=9ms, odom(quality=375/920, kfs=207)=55ms, slam=275ms, rmse=0.025323m
+Iteration 545/573: camera=9ms, odom(quality=347/919, kfs=207)=67ms, slam=286ms, rmse=0.025414m
+Iteration 546/573: camera=9ms, odom(quality=309/914, kfs=207)=57ms, slam=281ms, rmse=0.025116m
+Iteration 547/573: camera=10ms, odom(quality=369/918, kfs=207)=53ms, slam=297ms, rmse=0.025045m *
+Iteration 548/573: camera=9ms, odom(quality=369/916, kfs=207)=58ms, slam=277ms, rmse=0.024997m
+Iteration 549/573: camera=9ms, odom(quality=332/925, kfs=207)=55ms, slam=286ms, rmse=0.024963m
+Iteration 550/573: camera=10ms, odom(quality=344/919, kfs=207)=57ms, slam=278ms, rmse=0.025000m
+Iteration 551/573: camera=10ms, odom(quality=380/926, kfs=207)=53ms, slam=296ms, rmse=0.025092m *
+Iteration 552/573: camera=9ms, odom(quality=344/920, kfs=207)=58ms, slam=288ms, rmse=0.025199m
+Iteration 553/573: camera=9ms, odom(quality=332/917, kfs=207)=53ms, slam=335ms, rmse=0.025155m
+Iteration 554/573: camera=10ms, odom(quality=291/917, kfs=207)=54ms, slam=277ms, rmse=0.025009m *
+Iteration 555/573: camera=9ms, odom(quality=350/913, kfs=207)=51ms, slam=306ms, rmse=0.024840m
+Iteration 556/573: camera=10ms, odom(quality=324/917, kfs=207)=54ms, slam=291ms, rmse=0.024742m *
+Iteration 557/573: camera=10ms, odom(quality=335/926, kfs=207)=59ms, slam=294ms, rmse=0.024713m
+Iteration 558/573: camera=9ms, odom(quality=313/915, kfs=207)=53ms, slam=283ms, rmse=0.024667m
+Iteration 559/573: camera=9ms, odom(quality=347/924, kfs=207)=52ms, slam=318ms, rmse=0.024669m
+Iteration 560/573: camera=10ms, odom(quality=312/923, kfs=207)=55ms, slam=303ms, rmse=0.024634m
+Iteration 561/573: camera=9ms, odom(quality=296/924, kfs=207)=53ms, slam=301ms, rmse=0.024556m
+Iteration 562/573: camera=9ms, odom(quality=325/922, kfs=207)=51ms, slam=294ms, rmse=0.024480m
+Iteration 563/573: camera=10ms, odom(quality=306/921, kfs=207)=51ms, slam=299ms, rmse=0.024490m
+Iteration 564/573: camera=10ms, odom(quality=310/929, kfs=207)=56ms, slam=321ms, rmse=0.024447m
+Iteration 565/573: camera=10ms, odom(quality=287/930, kfs=207)=59ms, slam=296ms, rmse=0.024447m
+Iteration 566/573: camera=9ms, odom(quality=311/923, kfs=207)=52ms, slam=297ms, rmse=0.024442m
+Iteration 567/573: camera=9ms, odom(quality=281/924, kfs=207)=56ms, slam=300ms, rmse=0.024453m
+Iteration 568/573: camera=9ms, odom(quality=300/921, kfs=207)=49ms, slam=315ms, rmse=0.024432m
+Iteration 569/573: camera=9ms, odom(quality=292/934, kfs=207)=56ms, slam=338ms, rmse=0.024422m
+Iteration 570/573: camera=9ms, odom(quality=322/924, kfs=207)=59ms, slam=328ms, rmse=0.024379m
+Iteration 571/573: camera=10ms, odom(quality=283/928, kfs=207)=57ms, slam=285ms, rmse=0.024350m
+Iteration 572/573: camera=10ms, odom(quality=299/930, kfs=207)=54ms, slam=311ms, rmse=0.024319m
+Iteration 573/573: camera=10ms, odom(quality=292/923, kfs=207)=57ms, slam=333ms, rmse=0.024039m
+Total time=141.386203s
+Saving trajectory...
+Saving /output/allframes/fr1_desk/rtabmap_poses.txt... done!
+   translational_rmse=   0.024039 m
+   rotational_rmse=      2.168404 deg
+Saving rtabmap database (with all statistics) to "/output/allframes/fr1_desk/rtabmap.db"
+Do:
+ $ rtabmap-databaseViewer /output/allframes/fr1_desk/rtabmap.db
+
