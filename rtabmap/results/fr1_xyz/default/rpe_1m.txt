@@ -1,0 +1,40 @@
+--------------------------------------------------------------------------------
+Loaded 3000 stamps and poses from: /home/david/datasets/tum/rgbd_dataset_freiburg1_xyz/groundtruth.txt
+Loaded 23 stamps and poses from: results/fr1_xyz/default/rtabmap_poses.txt
+--------------------------------------------------------------------------------
+Synchronizing trajectories...
+Found 23 of max. 23 possible matching timestamps between...
+	/home/david/datasets/tum/rgbd_dataset_freiburg1_xyz/groundtruth.txt
+and:	results/fr1_xyz/default/rtabmap_poses.txt
+..with max. time diff.: 0.01 (s) and time offset: 0.0 (s).
+--------------------------------------------------------------------------------
+Aligning using Umeyama's method...
+Rotation of alignment:
+[[-0.06679728  0.77417847 -0.62943294]
+ [-0.99760534 -0.06316065  0.02818363]
+ [-0.01793624  0.62980825  0.77654353]]
+Translation of alignment:
+[1.34851207 0.61985725 1.65597626]
+Scale correction: 1.0
+--------------------------------------------------------------------------------
+Found 5 pairs with delta 1.0 (m) among 23 poses using consecutive pairs.
+Compared 5 relative pose pairs, delta = 1.0 (m) with consecutive pairs.
+Calculating RPE for translation part pose relation...
+--------------------------------------------------------------------------------
+RPE w.r.t. translation part (m)
+for delta = 1.0 (m) using consecutive pairs
+(with SE(3) Umeyama alignment)
+
+       max	0.033513
+      mean	0.018055
+    median	0.016930
+       min	0.009105
+      rmse	0.019856
+       sse	0.001971
+       std	0.008263
+
+--------------------------------------------------------------------------------
+Plotting results... 
+Plots saved to results/fr1_xyz/default/rpe_1m_plot.pdf
+--------------------------------------------------------------------------------
+Saving results to results/fr1_xyz/default/rpe_1m.zip...

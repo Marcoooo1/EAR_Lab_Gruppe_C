@@ -1,0 +1,38 @@
+--------------------------------------------------------------------------------
+Loaded 3000 stamps and poses from: /home/david/datasets/tum/rgbd_dataset_freiburg1_xyz/groundtruth.txt
+Loaded 792 stamps and poses from: results/fr1_xyz/rtabmap_poses.txt
+--------------------------------------------------------------------------------
+Synchronizing trajectories...
+Found 790 of max. 792 possible matching timestamps between...
+	/home/david/datasets/tum/rgbd_dataset_freiburg1_xyz/groundtruth.txt
+and:	results/fr1_xyz/rtabmap_poses.txt
+..with max. time diff.: 0.01 (s) and time offset: 0.0 (s).
+--------------------------------------------------------------------------------
+Aligning using Umeyama's method...
+Rotation of alignment:
+[[-0.06885688  0.77135649 -0.63266729]
+ [-0.99758317 -0.0591509   0.03645523]
+ [-0.00930286  0.63364843  0.7735652 ]]
+Translation of alignment:
+[1.34892433 0.6187587  1.65494727]
+Scale correction: 1.0
+--------------------------------------------------------------------------------
+Compared 790 absolute pose pairs.
+Calculating APE for translation part pose relation...
+--------------------------------------------------------------------------------
+APE w.r.t. translation part (m)
+(with SE(3) Umeyama alignment)
+
+       max	0.035843
+      mean	0.010303
+    median	0.008882
+       min	0.001123
+      rmse	0.011988
+       sse	0.113533
+       std	0.006128
+
+--------------------------------------------------------------------------------
+Plotting results... 
+Plots saved to results/fr1_xyz/ape_plot.pdf
+--------------------------------------------------------------------------------
+Saving results to results/fr1_xyz/ape.zip...

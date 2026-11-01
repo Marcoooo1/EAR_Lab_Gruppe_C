@@ -1,0 +1,13 @@
+Ground truth comparison:
+  translational_rmse=   0.029105
+  translational_mean=   0.025865
+  translational_median= 0.013476
+  translational_std=    0.013692
+  translational_min=    0.008759
+  translational_max=    0.056049
+  rotational_rmse=      3.084445
+  rotational_mean=      2.815262
+  rotational_median=    0.556023
+  rotational_std=       1.292936
+  rotational_min=       0.556023
+  rotational_max=       5.093007
