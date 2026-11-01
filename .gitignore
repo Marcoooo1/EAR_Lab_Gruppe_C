@@ -1,0 +1,8 @@
+# Datensätze und große Binärdateien nicht ins Repo
+*.tgz
+*.db
+*.ply
+*.pcd
+datasets/
+rgb_sync/
+depth_sync/

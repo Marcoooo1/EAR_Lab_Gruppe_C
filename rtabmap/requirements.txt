@@ -1,0 +1,5 @@
+# Python-Auswertung (evo-Metriken, Plots, Kartenrendering), getestet mit Python 3.12
+evo==1.37.1
+matplotlib==3.11.2
+numpy==2.5.4
+open3d==0.20.0

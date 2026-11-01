@@ -1,0 +1,17 @@
+# RTAB-Map headless im offiziellen Image.
+# Tag "noble" (Ubuntu 24.04) zusätzlich per Digest fixiert, da die Tags laufend neu gebaut werden
+# und "latest" inzwischen auf eine andere Ubuntu-/ROS-Version zeigt.
+services:
+  rtabmap:
+    image: introlab3it/rtabmap:noble@sha256:c7f7579047772373d5d3979c3df28d7f480de84b5093867d9b36b824879a1c85
+    user: "${HOST_UID:-1000}:${HOST_GID:-1000}"
+    environment:
+      - QT_QPA_PLATFORM=offscreen
+      - HOME=/tmp
+    volumes:
+      # Datensätze (mit rgb_sync/ und depth_sync/, siehe scripts/prepare_dataset.sh)
+      - ${DATASET_DIR:-${HOME}/datasets/tum}:/data
+      # Rohausgaben (rtabmap.db, Posen, Logs); liegt außerhalb des Repos, da die .db groß ist
+      - ${OUTPUT_DIR:-${HOME}/rtabmap_out}:/output
+    working_dir: /output
+    command: ["rtabmap-rgbd_dataset", "--help"]
