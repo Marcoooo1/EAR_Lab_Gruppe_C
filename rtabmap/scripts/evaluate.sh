@@ -12,7 +12,8 @@
 #   rpe_plot.pdf, rpe.zip, rpe.txt       evo_rpe  (delta = 1 Pose, Gruppenvorgabe)
 #   rpe_1m_plot.pdf, rpe_1m.zip, ...     evo_rpe  mit --delta 1 --delta_unit m (Vorschlag, s. README)
 #   ape_rot.txt                          Rotations-ATE in Grad, nur zur Plausibilitätsprüfung
-#   trajectory_overlay.pdf, traj.txt     evo_traj gegen Ground Truth
+#   trajectory_overlay.pdf, traj.txt     evo_traj gegen Ground Truth, SE(3)-ausgerichtet, 3D
+#   trajectory_overlay_xy.pdf            dasselbe als 2D-Draufsicht (x-y-Ebene der Ground Truth)
 #
 # Voraussetzung: venv mit requirements.txt, z. B.
 #   python3 -m venv ~/venvs/ear_rtabmap && ~/venvs/ear_rtabmap/bin/pip install -r requirements.txt
@@ -40,7 +41,7 @@ for seq in fr1_xyz fr1_desk; do
         sed 's/\x1b\[[0-9;]*m//g' "${OUTPUT_DIR}/${variant}/${seq}/run_log.txt" > "${res}/run_log.txt"
         python3 -I scripts/loop_stats.py "${OUTPUT_DIR}/${variant}/${seq}/rtabmap.db" > "${res}/loop_stats.txt"
         # evo fragt sonst interaktiv nach, ob vorhandene Dateien überschrieben werden sollen
-        rm -f "${res}"/{ape,rpe,rpe_1m}.zip "${res}"/{ape,rpe,rpe_1m}_plot.pdf "${res}/trajectory_overlay.pdf"
+        rm -f "${res}"/{ape,rpe,rpe_1m}.zip "${res}"/{ape,rpe,rpe_1m}_plot.pdf "${res}"/trajectory_overlay{,_xy}.pdf
         traj="${res}/rtabmap_poses.txt"
         echo "== ${seq} / ${variant}"
 
@@ -51,8 +52,12 @@ for seq in fr1_xyz fr1_desk; do
         evo evo_rpe tum "${gt}" "${traj}" -va --delta 1 --delta_unit m --plot_mode xyz \
             --save_plot "${res}/rpe_1m_plot.pdf" --save_results "${res}/rpe_1m.zip" > "${res}/rpe_1m.txt"
         evo evo_ape tum "${gt}" "${traj}" -va -r angle_deg > "${res}/ape_rot.txt"
-        evo evo_traj tum "${traj}" --ref="${gt}" --plot_mode xyz --full_check \
+        # --align --sync: Schätzung per SE(3)-Umeyama (ohne Skalierung, wie -va bei evo_ape) in den
+        # Rahmen der Ground Truth legen. Nur für die Darstellung, die Metriken oben sind davon unabhängig.
+        evo evo_traj tum "${traj}" --ref="${gt}" --align --sync --plot_mode xyz --full_check \
             --save_plot "${res}/trajectory_overlay.pdf" > "${res}/traj.txt"
+        evo evo_traj tum "${traj}" --ref="${gt}" --align --sync --plot_mode xy \
+            --save_plot "${res}/trajectory_overlay_xy.pdf" > /dev/null
 
         grep -E "rmse" "${res}/ape.txt" "${res}/rpe.txt" "${res}/rpe_1m.txt" "${res}/ape_rot.txt"
     done

@@ -3,9 +3,9 @@ name:	rtabmap_poses
 infos:
 	duration (s)	24.4720721244812
 	nr. of poses	23
-	path length (m)	6.089296088933275
-	pos_end (m)	[ 0.04277  -0.155942 -0.132872]
-	pos_start (m)	[-0. -0. -0.]
+	path length (m)	6.089296088933273
+	pos_end (m)	[1.30856223 0.58329425 1.45381467]
+	pos_start (m)	[1.34851207 0.61985725 1.65597626]
 	t_end (s)	1305031126.647376
 	t_start (s)	1305031102.175304
 checks:

@@ -92,15 +92,32 @@ Pfade lassen sich über die Umgebungsvariablen `DATASET_DIR`, `OUTPUT_DIR` und `
 
 Hinweis: `evaluate.sh` setzt die globale evo-Konfiguration (`~/.evo/settings.json`) auf das Agg-Backend und Serifenschrift.
 
-Die evo-Befehle in `evaluate.sh` entsprechen exakt der Gruppenvorgabe:
+Die evo-Befehle in `evaluate.sh`. `evo_ape` und `evo_rpe` entsprechen exakt der Gruppenvorgabe, `evo_traj` ist um die Ausrichtung ergänzt (siehe unten):
 
 ```bash
 evo_ape  tum <groundtruth.txt> rtabmap_poses.txt -va --plot_mode xyz --save_plot ape_plot.pdf --save_results ape.zip
 evo_rpe  tum <groundtruth.txt> rtabmap_poses.txt -va --plot_mode xyz --save_plot rpe_plot.pdf --save_results rpe.zip
-evo_traj tum rtabmap_poses.txt --ref=<groundtruth.txt> --plot_mode xyz --save_plot trajectory_overlay.pdf
+evo_traj tum rtabmap_poses.txt --ref=<groundtruth.txt> --align --sync --plot_mode xyz --save_plot trajectory_overlay.pdf
+evo_traj tum rtabmap_poses.txt --ref=<groundtruth.txt> --align --sync --plot_mode xy  --save_plot trajectory_overlay_xy.pdf
 ```
 
 `-va` bedeutet SE(3)-Umeyama-Alignment **ohne** Skalierung. Das ist korrekt, weil RTAB-Map über die Tiefe den metrischen Maßstab kennt.
+
+### Ausrichtung bei `evo_traj` (nur für die Darstellung)
+
+RTAB-Map gibt die Trajektorie in einem eigenen Weltrahmen aus: Er beginnt im Ursprung, mit der ersten Kamerapose als Bezug. Die Ground Truth liegt dagegen im Rahmen des Motion-Capture-Systems.
+
+- **Ohne Ausrichtung** (Befehl aus der Gruppenvorgabe) zeichnet `evo_traj` beide Trajektorien gegeneinander verschoben und verdreht. Der Plot ist dann nicht interpretierbar.
+- **Mit `--align --sync`** werden die Posen zuerst über die Zeitstempel zugeordnet (max. 0,01 s Differenz, 572 von 573 bzw. 790 von 792 Posen). Danach wird die Schätzung mit derselben SE(3)-Umeyama-Transformation ohne Skalierung in den Rahmen der Ground Truth gelegt, die `evo_ape -va` intern verwendet. Die Ground Truth selbst bleibt vollständig und unverändert.
+- **Die ATE-/RPE-Werte ändert das nicht.** `evo_ape` und `evo_rpe` richten mit `-va` ohnehin selbst aus, und `evo_traj` berechnet keine Fehlermetrik. Nach der Neuerzeugung sind alle ATE-Werte identisch geblieben.
+- `trajectory_overlay_xy.pdf` ist die 2D-Draufsicht auf die x-y-Ebene der Ground Truth.
+
+**Die Seiten mit roll/pitch/yaw nicht fürs Paper verwenden.** Jedes `evo_traj`-PDF enthält vier Seiten: Trajektorie, x/y/z über die Zeit, roll/pitch/yaw über die Zeit und Geschwindigkeit.
+
+- **Ohne Ausrichtung** passen die roll/pitch/yaw-Kurven nicht zusammen. Ursache ist **nicht** eine andere Konvention der Körperkoordinaten: Nach der Ausrichtung weichen die Kamerarahmen von Schätzung und Ground Truth im Mittel nur um 1,9° (fr1_xyz) bzw. 2,1° (fr1_desk) voneinander ab. Das entspricht dem Rotations-ATE. Bei einer anderen Körperkonvention bliebe ein großer konstanter Versatz übrig. Die Ursache sind die unterschiedlichen **Weltrahmen**: Euler-Winkel werden gegen den Weltrahmen gemessen.
+- **Mit Ausrichtung** stimmen die Kurven bis auf wenige Grad überein. Die Werte hängen aber weiterhin von der gewählten Ausrichtung und der Euler-Konvention (`sxyz`) ab. Ein Roll-Winkel um −130° spiegelt zum Beispiel nur die Lage der Kameraachsen im Mocap-Rahmen wider.
+- Für einen Vergleich zwischen Systemen sind diese Winkel daher ungeeignet. Den Rotationsfehler beschreibt das Rotations-ATE (`ape_rot.txt`) unabhängig vom Weltrahmen.
+- Fürs Paper geeignet sind die erste Seite (Trajektorie) und ggf. die x/y/z-Seite.
 
 Zusätzlich berechnet das Skript ein RPE pro Meter Wegstrecke (`--delta 1 --delta_unit m`, Datei `rpe_1m_*`) und ein Rotations-ATE (`-r angle_deg`, Datei `ape_rot.txt`).
 
@@ -123,7 +140,8 @@ Hauptergebnis: Variante allframes, 792 Posen, Pfadlänge 8,94 m, Dauer 26,6 s.
 Dateien in `results/fr1_xyz/` (Variante default analog in `results/fr1_xyz/default/`):
 
 - `rtabmap_poses.txt`: optimierte Trajektorie im TUM-Format
-- `ape_plot.pdf`, `rpe_plot.pdf`, `trajectory_overlay.pdf`, `ape.zip`, `rpe.zip`: evo-Plots und -Ergebnisse (Gruppenvorgabe)
+- `ape_plot.pdf`, `rpe_plot.pdf`, `ape.zip`, `rpe.zip`: evo-Plots und -Ergebnisse (Gruppenvorgabe)
+- `trajectory_overlay.pdf` (3D) und `trajectory_overlay_xy.pdf` (Draufsicht): geschätzte Trajektorie SE(3)-ausgerichtet gegen Ground Truth. Seite mit roll/pitch/yaw nicht fürs Paper verwenden (siehe oben).
 - `rpe_1m_plot.pdf`, `rpe_1m.zip`: RPE pro Meter (Vorschlag, siehe unten)
 - `ape.txt`, `rpe.txt`, `rpe_1m.txt`, `ape_rot.txt`, `traj.txt`: evo-Textausgaben
 - `rtabmap_rmse.txt`: RTAB-Maps eigene ATE-Berechnung (nur Plausibilitätsprüfung)
@@ -170,7 +188,7 @@ Einschränkung: Mit den standardmäßig nicht überlappenden Paaren beruht der W
 
 ## Beobachtung / Interpretation (ENTWURF, wird noch überarbeitet)
 
-> **Entwurf.** Die endgültige Interpretation formuliert David. Die folgenden Punkte stützen sich nur auf die eigenen Zahlen oben.
+> **Entwurf.** Die endgültige Interpretation folgt. Die folgenden Punkte stützen sich nur auf die eigenen Zahlen oben.
 
 - **fr1_desk hat den größeren Fehler.** Das ATE ist mit 0.0241 m etwa doppelt so groß wie bei fr1_xyz (0.0120 m), das Rotations-ATE ebenfalls höher (2.31° vs. 1.93°). Laut Datensatzbeschreibung hat fr1_desk schnellere Bewegungen und Rotationen, eigene Messungen dazu gibt es nicht. Das passt zu einer schwierigeren Odometrie, bei der sich mehr Drift aufbaut, bevor eine Loop Closure korrigieren kann. Ob die Bewegungsunschärfe der Grund ist, wurde nicht untersucht.
 - **Echte Loop Closures gibt es auf beiden Sequenzen.** Im Standardlauf auf fr1_desk schließen die letzten Knoten (19, 20) an Knoten 4 an, also eine Rückkehr in die Nähe des Startbereichs nach ~16 s. Das ist die Situation, für die Graph SLAM mit Loop Closure gedacht ist: Die zusätzliche Kante zwingt die Pose-Graph-Optimierung, den akkumulierten Drift entlang der Schleife zu verteilen. Auch auf fr1_xyz wird eine Loop Closure gefunden (12,3 s Abstand), weil die Kamera dort wiederholt dieselbe Szene vor sich hat.

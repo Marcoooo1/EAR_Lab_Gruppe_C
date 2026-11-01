@@ -2,10 +2,10 @@
 name:	rtabmap_poses
 infos:
 	duration (s)	19.836385011672974
-	nr. of poses	573
-	path length (m)	10.310881831774335
-	pos_end (m)	[ 0.778855  0.233253 -0.533842]
-	pos_start (m)	[ 1.e-05 -2.e-06  6.e-06]
+	nr. of poses	572
+	path length (m)	10.310170614418382
+	pos_end (m)	[ 0.94911342 -0.00136802  1.28482188]
+	pos_start (m)	[1.35967525 0.83792773 1.55504909]
 	t_end (s)	1305031473.196069
 	t_start (s)	1305031453.359684
 checks:
@@ -15,11 +15,11 @@ checks:
 	quaternions	ok
 	timestamps	ok
 stats:
-	dt_avg (s)	0.034679
+	dt_avg (s)	0.034740
 	dt_max (s)	0.067987
 	dt_min (s)	0.029009
-	v_avg (km/h)	1.875916
-	v_avg (m/s)	0.521088
+	v_avg (km/h)	1.876172
+	v_avg (m/s)	0.521159
 	v_max (km/h)	5.363732
 	v_max (m/s)	1.489926
 	v_min (km/h)	0.083969
