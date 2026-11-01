@@ -21,7 +21,7 @@ Beide Sequenzen mit dem eigenen Algorithmus laufen lassen, nicht nur eine.
 | Person | Algorithmus | Status |
 | --- | --- | --- |
 | Marco | ORB-SLAM3 | fertig, siehe orb_slam3/ |
-| ? | RTAB-Map | offen |
+| David | RTAB-Map | fertig, siehe rtabmap/ (Branch David) |
 | ? | DSO | offen |
 | ? | ElasticFusion | offen |
 
