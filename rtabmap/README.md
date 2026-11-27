@@ -52,6 +52,9 @@ Quellen:
    - Die Variante allframes ist damit **kein Echtzeitbetrieb**. Für die Genauigkeit spielt das keine Rolle, weil kein Frame verworfen wird. Bei einem Laufzeitvergleich zwischen Systemen muss es aber berücksichtigt werden.
    - Gemessen wurde unter WSL2 im Docker-Container auf der oben genannten CPU. Die Zeiten stammen aus den Iterationszeilen der Logs (Summe aus camera, odom und slam). Vereinzelte negative Odometriezeiten im Log (Uhrartefakt) sind enthalten.
 7. **Koordinatenrahmen:** Die Plausibilitätsprüfung von evo gegen `rtabmap_rmse.txt` ergibt beim Translations-ATE Abweichungen ≤ 0,0003 m in allen vier Läufen. Beim Rotations-ATE liegen die Abweichungen zwischen 0 und 0,5° (allframes fr1_xyz: 1,934° vs. 1,934°). Ein falscher Rahmen (base_link statt optical frame) hätte Fehler im Bereich von 90° erzeugt. Die Trajektorie in `rtabmap_poses.txt` ist also direkt mit der Ground Truth vergleichbar.
+   - **Achtung bei der Karte:** `rtabmap_poses.txt` liegt **nicht** im selben Rahmen wie die exportierte Punktwolke. Die Punktwolke liegt im ROS-Kartenrahmen von RTAB-Map. Die Positionen in `rtabmap_poses.txt` sind demgegenüber um 90° um z gedreht (x_Datei = y_Karte, y_Datei = −x_Karte), geprüft durch Vergleich mit `rtabmap-export --poses`. In einer früheren Version von `map.png` war die Trajektorie deshalb gegenüber der Karte verdreht eingezeichnet. Das ist korrigiert.
+   - **Karte im Weltrahmen:** `export_map.sh` exportiert zusätzlich die Posen im Kartenrahmen (`map_poses.txt`). `render_map.py` richtet sie wie `evo_ape -va` per Umeyama auf die Ground Truth aus und wendet dieselbe Transformation auf die Punktwolke an. Damit liegen Karte, Schätzung und Ground Truth im Weltrahmen des Motion-Capture-Systems, so wie die evo-Trajektorienplots.
+   - **Kontrolle:** Die Ausrichtung reproduziert das evo-ATE exakt (0.0120 / 0.0241 m). Im Weltrahmen liegt die größte horizontale Ebene (Boden) bei z = 0,03 m, die Tischplatte bei z = 0,74–0,78 m, die Ebenennormalen weichen nur 1–3° von der z-Achse ab. Der GT-Rahmen hat also z nach oben und den Ursprung auf Bodenhöhe. Der Schreibtisch liegt in den Karten beider Sequenzen an derselben Stelle (x ≈ 0…1 m, y ≈ 0…1 m).
 8. **ROS auf dem Host:** Ein gesetzter `PYTHONPATH` von ROS 2 Jazzy mischt fremde Pakete in die venv. `evaluate.sh` ruft evo deshalb mit `env -u PYTHONPATH` auf.
 
 ## Ausführung (von Null)
@@ -80,11 +83,12 @@ scripts/run_rtabmap.sh default       # Zusatzzeile
 python3 -m venv ~/venvs/ear_rtabmap && ~/venvs/ear_rtabmap/bin/pip install -r requirements.txt
 scripts/evaluate.sh
 
-# 5) Dichte Karte exportieren und rendern
+# 5) Dichte Karte und Posen im Kartenrahmen exportieren, im GT-Weltrahmen als Draufsicht rendern
 scripts/export_map.sh
 for s in fr1_xyz fr1_desk; do
   env -u PYTHONPATH ~/venvs/ear_rtabmap/bin/python -I scripts/render_map.py \
-    ~/rtabmap_out/allframes/$s/map_cloud.ply results/$s/rtabmap_poses.txt results/$s/map.png "RTAB-Map, $s"
+    ~/rtabmap_out/allframes/$s/map_cloud.ply ~/rtabmap_out/allframes/$s/map_poses.txt \
+    ~/datasets/tum/rgbd_dataset_freiburg1_${s#fr1_}/groundtruth.txt results/$s/map.png "RTAB-Map, $s"
 done
 ```
 
@@ -146,7 +150,7 @@ Dateien in `results/fr1_xyz/` (Variante default analog in `results/fr1_xyz/defau
 - `ape.txt`, `rpe.txt`, `rpe_1m.txt`, `ape_rot.txt`, `traj.txt`: evo-Textausgaben
 - `rtabmap_rmse.txt`: RTAB-Maps eigene ATE-Berechnung (nur Plausibilitätsprüfung)
 - `run_log.txt`, `loop_stats.txt`: Konsolen-Log und Graphstatistik
-- `map.png`: dichte Punktwolke, Schrägansicht und Draufsicht mit Kameratrajektorie, 300 DPI
+- `map.png`: dichte Punktwolke als 2D-Draufsicht im Weltrahmen der Ground Truth, mit geschätzter Trajektorie (schwarz) und Ground Truth (grau gestrichelt), 300 DPI
 
 ## Ergebnisse: Sequenz fr1_desk
 
