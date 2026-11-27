@@ -1,0 +1,33 @@
+--------------------------------------------------------------------------------
+Loaded 1554 stamps and poses from: /home/david/datasets/tum/rgbd_dataset_freiburg3_nostructure_texture_far/groundtruth.txt
+Loaded 404 stamps and poses from: results/fr3_nostructure_texture_far/rtabmap_poses.txt
+--------------------------------------------------------------------------------
+Synchronizing trajectories...
+Found 400 of max. 404 possible matching timestamps between...
+	/home/david/datasets/tum/rgbd_dataset_freiburg3_nostructure_texture_far/groundtruth.txt
+and:	results/fr3_nostructure_texture_far/rtabmap_poses.txt
+..with max. time diff.: 0.01 (s) and time offset: 0.0 (s).
+--------------------------------------------------------------------------------
+Aligning using Umeyama's method... (with scale correction)
+Rotation of alignment:
+[[-0.98107632  0.19021952  0.03613572]
+ [-0.09884613 -0.65253     0.75128826]
+ [ 0.16648933  0.73349924  0.65898419]]
+Translation of alignment:
+[-2.29210193 -2.33418706  1.94877176]
+Scale correction: 1.0074906197938946
+--------------------------------------------------------------------------------
+Compared 400 absolute pose pairs.
+Calculating APE for translation part pose relation...
+--------------------------------------------------------------------------------
+APE w.r.t. translation part (m)
+(with Sim(3) Umeyama alignment)
+
+       max	0.238664
+      mean	0.032557
+    median	0.024256
+       min	0.003719
+      rmse	0.042866
+       sse	0.735013
+       std	0.027885
+

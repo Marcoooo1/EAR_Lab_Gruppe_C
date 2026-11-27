@@ -1,0 +1,47 @@
+--------------------------------------------------------------------------------
+name:	rtabmap_poses
+infos:
+	duration (s)	98.82234787940979
+	nr. of poses	2174
+	path length (m)	21.544370339426404
+	pos_end (m)	[ 0.59285897 -2.38643073  1.61014477]
+	pos_start (m)	[-0.24795571 -1.48570702  1.48356705]
+	t_end (s)	1311868263.185529
+	t_start (s)	1311868164.363181
+checks:
+	SE(3) conform	yes
+	array shapes	ok
+	nr. of stamps	ok
+	quaternions	ok
+	timestamps	ok
+stats:
+	dt_avg (s)	0.045477
+	dt_max (s)	14.234865
+	dt_min (s)	0.023974
+	v_avg (km/h)	0.872731
+	v_avg (m/s)	0.242425
+	v_max (km/h)	2.204901
+	v_max (m/s)	0.612472
+	v_min (km/h)	0.042781
+	v_min (m/s)	0.011884
+--------------------------------------------------------------------------------
+name:	groundtruth
+infos:
+	duration (s)	99.36450004577637
+	nr. of poses	20957
+	path length (m)	20.339009122209234
+	pos_end (m)	[ 0.6311 -2.2596  1.6017]
+	pos_start (m)	[-0.1357 -1.4217  1.4764]
+	t_end (s)	1311868263.2342
+	t_start (s)	1311868163.8697
+checks:
+	SE(3) conform	yes
+	array shapes	ok
+	nr. of stamps	ok
+	quaternions	invalid (must be unit quaternions)
+	timestamps	wrong, not ascending or duplicates
+[WARNING] Failed to compute all trajectory stats: bad timestamps: 1311868229.576 & 1311868229.576
+stats:
+[WARNING] Can't plot speeds of groundtruth: bad timestamps: 1311868229.576 & 1311868229.576
+--------------------------------------------------------------------------------
+Plots saved to results/fr2_desk/trajectory_overlay.pdf

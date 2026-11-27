@@ -13,11 +13,11 @@
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+source "${SCRIPT_DIR}/sequences.sh"
 DATASET_DIR="${1:-${HOME}/datasets/tum}"
-SEQUENCES=(rgbd_dataset_freiburg1_xyz rgbd_dataset_freiburg1_desk)
 
 for seq in "${SEQUENCES[@]}"; do
-    dir="${DATASET_DIR}/${seq}"
+    dir="${DATASET_DIR}/$(seq_dir "${seq}")"
     if [[ ! -f "${dir}/rgb.txt" || ! -f "${dir}/depth.txt" ]]; then
         echo "FEHLER: ${dir} unvollständig (rgb.txt/depth.txt fehlt)" >&2
         exit 1

@@ -1,0 +1,8 @@
+Knoten: 98
+Kanten Typ 0 (Nachbar (Odometrie)): 86
+Kanten Typ 1 (globale Loop Closure): 5
+Kanten Typ 2 (Proximity (räumlich)): 4
+globale Loop Closures mit Zeitabstand > 2 s: 5
+globale Loop Closures mit Zeitabstand > 5 s: 5
+globale Loop Closures mit Zeitabstand > 10 s: 5
+größter Zeitabstand: Knoten 89 -> 1, 89.4 s

@@ -1,0 +1,739 @@
+Paths:
+   Dataset name:    rgbd_dataset_freiburg3_nostructure_texture_far
+   Dataset path:    /data/rgbd_dataset_freiburg3_nostructure_texture_far
+   RGB path:        /data/rgbd_dataset_freiburg3_nostructure_texture_far/rgb_sync
+   Depth path:      /data/rgbd_dataset_freiburg3_nostructure_texture_far/depth_sync
+   Output:          /output/allframes/fr3_nostructure_texture_far
+   Output name:     rtabmap
+   Skip frames:     0
+   Max time diff:   0.020000
+   groundtruth.txt: /data/rgbd_dataset_freiburg3_nostructure_texture_far/groundtruth.txt
+Parameters:
+   RGBD/AngularUpdate=0
+   RGBD/LinearUpdate=0
+   Rtabmap/DetectionRate=0
+   Rtabmap/PublishRAMUsage=true
+   Rtabmap/WorkingDirectory=/output/allframes/fr3_nostructure_texture_far
+RTAB-Map version: 0.24.2
+[ WARN] (2026-11-27 18:12:01.680) CameraModel.cpp:287::load() Missing "distorsion_coefficients" field in "/data/rgbd_dataset_freiburg3_nostructure_texture_far/rtabmap_calib.yaml"
+[ WARN] (2026-11-27 18:12:01.681) CameraModel.cpp:308::load() Missing "distortion_model" field in "/data/rgbd_dataset_freiburg3_nostructure_texture_far/rtabmap_calib.yaml"
+[ WARN] (2026-11-27 18:12:01.681) CameraModel.cpp:324::load() Missing "rectification_matrix" field in "/data/rgbd_dataset_freiburg3_nostructure_texture_far/rtabmap_calib.yaml"
+[ WARN] (2026-11-27 18:12:01.681) CameraModel.cpp:340::load() Missing "projection_matrix" field in "/data/rgbd_dataset_freiburg3_nostructure_texture_far/rtabmap_calib.yaml"
+[ WARN] (2026-11-27 18:12:01.681) CameraImages.cpp:409::init() Using local transform from calibration file (xyz=0.000000,0.000000,0.000000 rpy=-1.570796,-0.000000,-1.570796) instead of the parameter one (xyz=0.000000,0.000000,0.000000 rpy=-1.570796,-0.000000,-1.570796).
+[ WARN] (2026-11-27 18:12:01.703) CameraImages.cpp:687::readPoses() 447/451 valid poses of 451 stamps
+Processing 451 images...
+Iteration 1/451: camera=12ms, odom(quality=0/957, kfs=1)=32ms, slam=23ms
+Iteration 2/451: camera=15ms, odom(quality=589/893, kfs=1)=96ms, slam=24ms
+Iteration 3/451: camera=10ms, odom(quality=580/957, kfs=1)=103ms, slam=26ms
+Iteration 4/451: camera=15ms, odom(quality=652/967, kfs=1)=161ms, slam=31ms
+Iteration 5/451: camera=19ms, odom(quality=652/965, kfs=1)=146ms, slam=32ms, rmse=0.000000m
+Iteration 6/451: camera=9ms, odom(quality=631/961, kfs=1)=58ms, slam=35ms, rmse=0.012714m
+Iteration 7/451: camera=16ms, odom(quality=579/956, kfs=1)=128ms, slam=44ms, rmse=0.023478m
+Iteration 8/451: camera=25ms, odom(quality=619/961, kfs=1)=96ms, slam=21ms, rmse=0.022584m
+Iteration 9/451: camera=9ms, odom(quality=621/958, kfs=1)=79ms, slam=24ms, rmse=0.020506m
+Iteration 10/451: camera=12ms, odom(quality=633/952, kfs=1)=139ms, slam=29ms, rmse=0.012044m
+Iteration 11/451: camera=18ms, odom(quality=613/949, kfs=1)=151ms, slam=155ms, rmse=0.011606m
+Iteration 12/451: camera=13ms, odom(quality=630/954, kfs=1)=81ms, slam=111ms, rmse=0.011232m
+Iteration 13/451: camera=14ms, odom(quality=644/953, kfs=1)=129ms, slam=241ms, rmse=0.011423m
+Iteration 14/451: camera=15ms, odom(quality=619/947, kfs=1)=86ms, slam=144ms, rmse=0.011870m
+Iteration 15/451: camera=11ms, odom(quality=581/951, kfs=1)=78ms, slam=150ms, rmse=0.011495m
+Iteration 16/451: camera=11ms, odom(quality=602/942, kfs=1)=47ms, slam=83ms, rmse=0.011755m
+Iteration 17/451: camera=12ms, odom(quality=618/952, kfs=1)=60ms, slam=104ms, rmse=0.013090m
+Iteration 18/451: camera=11ms, odom(quality=612/953, kfs=1)=61ms, slam=83ms, rmse=0.012813m
+Iteration 19/451: camera=8ms, odom(quality=602/947, kfs=1)=57ms, slam=82ms, rmse=0.012533m
+Iteration 20/451: camera=8ms, odom(quality=602/955, kfs=1)=44ms, slam=90ms, rmse=0.012225m
+Iteration 21/451: camera=9ms, odom(quality=566/948, kfs=1)=59ms, slam=89ms, rmse=0.012495m
+Iteration 22/451: camera=8ms, odom(quality=590/954, kfs=1)=44ms, slam=82ms, rmse=0.013233m
+Iteration 23/451: camera=9ms, odom(quality=613/947, kfs=1)=49ms, slam=86ms, rmse=0.012872m
+Iteration 24/451: camera=9ms, odom(quality=602/948, kfs=1)=47ms, slam=98ms, rmse=0.012960m
+Iteration 25/451: camera=9ms, odom(quality=613/947, kfs=1)=49ms, slam=92ms, rmse=0.012792m
+Iteration 26/451: camera=9ms, odom(quality=627/946, kfs=1)=60ms, slam=87ms, rmse=0.012651m
+Iteration 27/451: camera=8ms, odom(quality=630/944, kfs=1)=48ms, slam=85ms, rmse=0.013160m
+Iteration 28/451: camera=9ms, odom(quality=615/953, kfs=1)=50ms, slam=93ms, rmse=0.013035m
+Iteration 29/451: camera=8ms, odom(quality=610/946, kfs=1)=45ms, slam=84ms, rmse=0.013345m
+Iteration 30/451: camera=10ms, odom(quality=608/939, kfs=1)=50ms, slam=88ms, rmse=0.013322m
+Iteration 31/451: camera=10ms, odom(quality=592/944, kfs=1)=46ms, slam=88ms, rmse=0.013341m
+Iteration 32/451: camera=9ms, odom(quality=588/949, kfs=1)=48ms, slam=100ms, rmse=0.013862m
+Iteration 33/451: camera=10ms, odom(quality=628/943, kfs=1)=53ms, slam=106ms, rmse=0.013750m
+Iteration 34/451: camera=10ms, odom(quality=610/948, kfs=1)=68ms, slam=155ms, rmse=0.013874m
+Iteration 35/451: camera=9ms, odom(quality=605/952, kfs=1)=48ms, slam=118ms, rmse=0.013654m
+Iteration 36/451: camera=9ms, odom(quality=636/939, kfs=1)=52ms, slam=98ms, rmse=0.013565m
+Iteration 37/451: camera=9ms, odom(quality=605/947, kfs=1)=53ms, slam=105ms, rmse=0.013620m
+Iteration 38/451: camera=9ms, odom(quality=593/943, kfs=1)=80ms, slam=115ms, rmse=0.013475m
+Iteration 39/451: camera=9ms, odom(quality=625/939, kfs=1)=67ms, slam=154ms, rmse=0.014146m
+Iteration 40/451: camera=11ms, odom(quality=586/943, kfs=1)=70ms, slam=187ms, rmse=0.013983m
+Iteration 41/451: camera=15ms, odom(quality=578/946, kfs=1)=207ms, slam=179ms, rmse=0.014042m
+Iteration 42/451: camera=9ms, odom(quality=551/939, kfs=1)=47ms, slam=99ms, rmse=0.013940m
+Iteration 43/451: camera=9ms, odom(quality=571/939, kfs=1)=49ms, slam=95ms, rmse=0.013822m
+Iteration 44/451: camera=11ms, odom(quality=580/945, kfs=1)=64ms, slam=137ms, rmse=0.013691m
+Iteration 45/451: camera=9ms, odom(quality=577/939, kfs=1)=48ms, slam=90ms, rmse=0.013765m
+Iteration 46/451: camera=9ms, odom(quality=578/948, kfs=1)=47ms, slam=117ms, rmse=0.013691m
+Iteration 47/451: camera=12ms, odom(quality=579/947, kfs=1)=81ms, slam=252ms, rmse=0.013693m
+Iteration 48/451: camera=26ms, odom(quality=524/948, kfs=1)=115ms, slam=223ms, rmse=0.014133m
+Iteration 49/451: camera=16ms, odom(quality=534/949, kfs=1)=93ms, slam=239ms, rmse=0.014184m
+Iteration 50/451: camera=16ms, odom(quality=591/958, kfs=1)=99ms, slam=129ms, rmse=0.014308m
+Iteration 51/451: camera=9ms, odom(quality=582/951, kfs=1)=64ms, slam=102ms, rmse=0.014281m
+Iteration 52/451: camera=10ms, odom(quality=557/946, kfs=1)=56ms, slam=147ms, rmse=0.014471m
+Iteration 53/451: camera=10ms, odom(quality=553/951, kfs=1)=68ms, slam=105ms, rmse=0.014360m
+Iteration 54/451: camera=9ms, odom(quality=593/949, kfs=1)=90ms, slam=178ms, rmse=0.014361m
+Iteration 55/451: camera=9ms, odom(quality=560/957, kfs=1)=75ms, slam=130ms, rmse=0.014416m
+Iteration 56/451: camera=10ms, odom(quality=550/941, kfs=1)=97ms, slam=175ms, rmse=0.014594m
+Iteration 57/451: camera=9ms, odom(quality=484/946, kfs=1)=64ms, slam=154ms, rmse=0.014970m
+Iteration 58/451: camera=12ms, odom(quality=573/954, kfs=1)=98ms, slam=160ms, rmse=0.014904m
+Iteration 59/451: camera=12ms, odom(quality=561/955, kfs=1)=88ms, slam=145ms, rmse=0.014855m
+Iteration 60/451: camera=12ms, odom(quality=535/949, kfs=1)=76ms, slam=122ms, rmse=0.014769m
+Iteration 61/451: camera=11ms, odom(quality=529/957, kfs=1)=72ms, slam=241ms, rmse=0.014738m
+Iteration 62/451: camera=11ms, odom(quality=473/942, kfs=1)=86ms, slam=196ms, rmse=0.015108m
+Iteration 63/451: camera=12ms, odom(quality=541/959, kfs=1)=90ms, slam=206ms, rmse=0.014995m
+Iteration 64/451: camera=9ms, odom(quality=511/961, kfs=1)=68ms, slam=232ms, rmse=0.015029m
+Iteration 65/451: camera=13ms, odom(quality=470/965, kfs=1)=132ms, slam=443ms, rmse=0.015212m
+Iteration 66/451: camera=10ms, odom(quality=508/969, kfs=1)=79ms, slam=377ms, rmse=0.015127m
+Iteration 67/451: camera=15ms, odom(quality=506/965, kfs=1)=142ms, slam=255ms, rmse=0.015051m
+Iteration 68/451: camera=11ms, odom(quality=501/968, kfs=1)=73ms, slam=268ms, rmse=0.015019m
+Iteration 69/451: camera=12ms, odom(quality=519/954, kfs=1)=115ms, slam=352ms, rmse=0.015054m
+Iteration 70/451: camera=14ms, odom(quality=501/970, kfs=1)=93ms, slam=241ms, rmse=0.014948m
+Iteration 71/451: camera=10ms, odom(quality=513/968, kfs=1)=73ms, slam=264ms, rmse=0.014853m
+Iteration 72/451: camera=9ms, odom(quality=471/961, kfs=1)=114ms, slam=403ms, rmse=0.014798m
+Iteration 73/451: camera=28ms, odom(quality=482/962, kfs=1)=169ms, slam=473ms, rmse=0.014690m
+Iteration 74/451: camera=19ms, odom(quality=472/959, kfs=1)=106ms, slam=445ms, rmse=0.014718m
+Iteration 75/451: camera=23ms, odom(quality=470/963, kfs=1)=184ms, slam=589ms, rmse=0.014674m
+Iteration 76/451: camera=14ms, odom(quality=453/959, kfs=1)=153ms, slam=995ms, rmse=0.014612m
+Iteration 77/451: camera=14ms, odom(quality=461/953, kfs=1)=84ms, slam=280ms, rmse=0.014547m
+Iteration 78/451: camera=15ms, odom(quality=438/958, kfs=1)=108ms, slam=437ms, rmse=0.014509m
+Iteration 79/451: camera=15ms, odom(quality=474/951, kfs=1)=129ms, slam=393ms, rmse=0.014601m
+Iteration 80/451: camera=13ms, odom(quality=429/961, kfs=1)=89ms, slam=287ms, rmse=0.014725m
+Iteration 81/451: camera=12ms, odom(quality=450/951, kfs=1)=85ms, slam=217ms, rmse=0.014716m
+Iteration 82/451: camera=12ms, odom(quality=351/941, kfs=1)=63ms, slam=234ms, rmse=0.015129m
+Iteration 83/451: camera=14ms, odom(quality=396/957, kfs=1)=111ms, slam=391ms, rmse=0.015189m *
+Iteration 84/451: camera=14ms, odom(quality=428/961, kfs=1)=134ms, slam=257ms, rmse=0.015108m
+Iteration 85/451: camera=16ms, odom(quality=361/946, kfs=1)=107ms, slam=230ms, rmse=0.015183m
+Iteration 86/451: camera=12ms, odom(quality=368/963, kfs=1)=102ms, slam=247ms, rmse=0.015163m
+Iteration 87/451: camera=10ms, odom(quality=392/958, kfs=1)=74ms, slam=399ms, rmse=0.015267m
+Iteration 88/451: camera=17ms, odom(quality=388/952, kfs=1)=98ms, slam=329ms, rmse=0.015301m
+Iteration 89/451: camera=11ms, odom(quality=338/957, kfs=1)=66ms, slam=205ms, rmse=0.015404m *
+Iteration 90/451: camera=10ms, odom(quality=310/973, kfs=1)=56ms, slam=255ms, rmse=0.015592m
+Iteration 91/451: camera=13ms, odom(quality=327/955, kfs=1)=139ms, slam=275ms, rmse=0.015901m
+Iteration 92/451: camera=10ms, odom(quality=326/962, kfs=1)=82ms, slam=340ms, rmse=0.015953m
+Iteration 93/451: camera=15ms, odom(quality=300/958, kfs=1)=100ms, slam=413ms, rmse=0.016051m *
+Iteration 94/451: camera=17ms, odom(quality=314/972, kfs=1)=107ms, slam=443ms, rmse=0.016099m
+Iteration 95/451: camera=13ms, odom(quality=284/972, kfs=2)=76ms, slam=387ms, rmse=0.016122m
+Iteration 96/451: camera=12ms, odom(quality=523/958, kfs=2)=98ms, slam=190ms, rmse=0.016220m
+Iteration 97/451: camera=9ms, odom(quality=424/959, kfs=2)=78ms, slam=234ms, rmse=0.017238m
+Iteration 98/451: camera=10ms, odom(quality=536/964, kfs=2)=91ms, slam=191ms, rmse=0.017244m
+Iteration 99/451: camera=9ms, odom(quality=512/963, kfs=2)=94ms, slam=172ms, rmse=0.017281m *
+Iteration 100/451: camera=9ms, odom(quality=491/956, kfs=2)=87ms, slam=165ms, rmse=0.017561m *
+Iteration 101/451: camera=9ms, odom(quality=468/946, kfs=2)=76ms, slam=180ms, rmse=0.017791m
+Iteration 102/451: camera=9ms, odom(quality=506/956, kfs=2)=77ms, slam=175ms, rmse=0.017792m
+Iteration 103/451: camera=10ms, odom(quality=496/957, kfs=2)=69ms, slam=166ms, rmse=0.017749m
+Iteration 104/451: camera=10ms, odom(quality=506/958, kfs=2)=76ms, slam=170ms, rmse=0.017667m
+Iteration 105/451: camera=10ms, odom(quality=428/940, kfs=2)=80ms, slam=185ms, rmse=0.017706m
+Iteration 106/451: camera=10ms, odom(quality=489/955, kfs=2)=125ms, slam=197ms, rmse=0.017633m
+Iteration 107/451: camera=10ms, odom(quality=474/952, kfs=2)=63ms, slam=166ms, rmse=0.017567m
+Iteration 108/451: camera=11ms, odom(quality=458/951, kfs=2)=83ms, slam=299ms, rmse=0.017499m
+Iteration 109/451: camera=12ms, odom(quality=462/950, kfs=2)=112ms, slam=262ms, rmse=0.017449m
+Iteration 110/451: camera=10ms, odom(quality=423/951, kfs=2)=80ms, slam=226ms, rmse=0.017412m
+Iteration 111/451: camera=15ms, odom(quality=462/949, kfs=2)=125ms, slam=340ms, rmse=0.017374m
+Iteration 112/451: camera=10ms, odom(quality=403/948, kfs=2)=77ms, slam=217ms, rmse=0.017306m
+Iteration 113/451: camera=9ms, odom(quality=430/949, kfs=2)=78ms, slam=228ms, rmse=0.017270m
+Iteration 114/451: camera=9ms, odom(quality=380/953, kfs=2)=84ms, slam=242ms, rmse=0.017221m
+Iteration 115/451: camera=8ms, odom(quality=365/943, kfs=2)=53ms, slam=276ms, rmse=0.017246m
+Iteration 116/451: camera=9ms, odom(quality=382/958, kfs=2)=64ms, slam=243ms, rmse=0.017194m
+Iteration 117/451: camera=11ms, odom(quality=346/952, kfs=2)=79ms, slam=235ms, rmse=0.017390m
+Iteration 118/451: camera=9ms, odom(quality=403/960, kfs=2)=61ms, slam=322ms, rmse=0.017328m
+Iteration 119/451: camera=9ms, odom(quality=357/949, kfs=2)=55ms, slam=249ms, rmse=0.017331m
+Iteration 120/451: camera=9ms, odom(quality=316/951, kfs=2)=62ms, slam=231ms, rmse=0.017395m
+Iteration 121/451: camera=15ms, odom(quality=258/970, kfs=3)=89ms, slam=224ms, rmse=0.017953m
+Iteration 122/451: camera=9ms, odom(quality=377/974, kfs=3)=64ms, slam=229ms, rmse=0.017983m
+Iteration 123/451: camera=11ms, odom(quality=255/960, kfs=4)=86ms, slam=170ms, rmse=0.018244m
+Iteration 124/451: camera=10ms, odom(quality=380/970, kfs=4)=73ms, slam=234ms, rmse=0.018444m
+Iteration 125/451: camera=10ms, odom(quality=391/962, kfs=4)=90ms, slam=215ms, rmse=0.018527m *
+Iteration 126/451: camera=10ms, odom(quality=383/957, kfs=4)=69ms, slam=185ms, rmse=0.018540m
+Iteration 127/451: camera=9ms, odom(quality=334/965, kfs=4)=67ms, slam=165ms, rmse=0.018637m *
+Iteration 128/451: camera=11ms, odom(quality=343/965, kfs=4)=71ms, slam=164ms, rmse=0.018666m *
+Iteration 129/451: camera=9ms, odom(quality=330/968, kfs=4)=80ms, slam=180ms, rmse=0.018667m
+Iteration 130/451: camera=12ms, odom(quality=359/968, kfs=4)=88ms, slam=175ms, rmse=0.018643m
+Iteration 131/451: camera=9ms, odom(quality=335/976, kfs=4)=73ms, slam=175ms, rmse=0.018665m
+Iteration 132/451: camera=9ms, odom(quality=312/974, kfs=4)=70ms, slam=212ms, rmse=0.018585m
+Iteration 133/451: camera=9ms, odom(quality=322/971, kfs=4)=113ms, slam=213ms, rmse=0.018564m
+Iteration 134/451: camera=10ms, odom(quality=292/964, kfs=4)=63ms, slam=194ms, rmse=0.018606m
+Iteration 135/451: camera=9ms, odom(quality=301/968, kfs=4)=61ms, slam=181ms, rmse=0.018585m
+Iteration 136/451: camera=10ms, odom(quality=268/973, kfs=5)=65ms, slam=222ms, rmse=0.018565m *
+Iteration 137/451: camera=11ms, odom(quality=443/966, kfs=5)=103ms, slam=288ms, rmse=0.018617m *
+Iteration 138/451: camera=18ms, odom(quality=422/968, kfs=5)=138ms, slam=236ms, rmse=0.018597m *
+Iteration 139/451: camera=11ms, odom(quality=465/979, kfs=5)=111ms, slam=329ms, rmse=0.018558m *
+Iteration 140/451: camera=12ms, odom(quality=443/983, kfs=5)=98ms, slam=226ms, rmse=0.018495m
+Iteration 141/451: camera=10ms, odom(quality=401/964, kfs=5)=97ms, slam=225ms, rmse=0.018623m
+Iteration 142/451: camera=13ms, odom(quality=406/970, kfs=5)=116ms, slam=201ms, rmse=0.018624m
+Iteration 143/451: camera=10ms, odom(quality=351/963, kfs=5)=70ms, slam=210ms, rmse=0.019053m
+Iteration 144/451: camera=9ms, odom(quality=396/967, kfs=5)=77ms, slam=205ms, rmse=0.018967m
+Iteration 145/451: camera=12ms, odom(quality=346/957, kfs=5)=70ms, slam=249ms, rmse=0.019043m
+Iteration 146/451: camera=12ms, odom(quality=403/961, kfs=5)=77ms, slam=222ms, rmse=0.018940m *
+Iteration 147/451: camera=10ms, odom(quality=400/965, kfs=5)=73ms, slam=210ms, rmse=0.018905m *
+Iteration 148/451: camera=10ms, odom(quality=382/953, kfs=5)=68ms, slam=188ms, rmse=0.018887m
+Iteration 149/451: camera=10ms, odom(quality=405/963, kfs=5)=88ms, slam=224ms, rmse=0.018859m
+Iteration 150/451: camera=11ms, odom(quality=374/964, kfs=5)=110ms, slam=237ms, rmse=0.018845m
+Iteration 151/451: camera=10ms, odom(quality=316/943, kfs=5)=75ms, slam=245ms, rmse=0.018922m *
+Iteration 152/451: camera=12ms, odom(quality=377/955, kfs=5)=80ms, slam=217ms, rmse=0.018882m
+Iteration 153/451: camera=11ms, odom(quality=375/955, kfs=5)=84ms, slam=232ms, rmse=0.018853m
+Iteration 154/451: camera=11ms, odom(quality=312/945, kfs=5)=81ms, slam=223ms, rmse=0.018931m
+Iteration 155/451: camera=11ms, odom(quality=384/956, kfs=5)=86ms, slam=203ms, rmse=0.018907m
+Iteration 156/451: camera=10ms, odom(quality=303/950, kfs=5)=63ms, slam=181ms, rmse=0.018986m *
+Iteration 157/451: camera=9ms, odom(quality=323/947, kfs=5)=61ms, slam=197ms, rmse=0.019003m *
+Iteration 158/451: camera=10ms, odom(quality=318/958, kfs=5)=62ms, slam=209ms, rmse=0.019055m
+Iteration 159/451: camera=10ms, odom(quality=150/947, kfs=6)=75ms, slam=191ms, rmse=0.020016m
+Iteration 160/451: camera=11ms, odom(quality=233/955, kfs=7)=72ms, slam=216ms, rmse=0.020137m
+Iteration 161/451: camera=9ms, odom(quality=310/970, kfs=7)=74ms, slam=186ms, rmse=0.020666m *
+Iteration 162/451: camera=11ms, odom(quality=303/965, kfs=7)=76ms, slam=189ms, rmse=0.020892m
+Iteration 163/451: camera=12ms, odom(quality=321/961, kfs=7)=70ms, slam=186ms, rmse=0.021115m
+Iteration 164/451: camera=9ms, odom(quality=301/956, kfs=7)=61ms, slam=224ms, rmse=0.021242m
+Iteration 165/451: camera=9ms, odom(quality=389/946, kfs=7)=70ms, slam=199ms, rmse=0.021291m *
+Iteration 166/451: camera=10ms, odom(quality=335/968, kfs=7)=61ms, slam=214ms, rmse=0.021489m *
+Iteration 167/451: camera=10ms, odom(quality=317/953, kfs=7)=81ms, slam=204ms, rmse=0.021623m *
+Iteration 168/451: camera=11ms, odom(quality=317/960, kfs=7)=74ms, slam=244ms, rmse=0.021705m *
+Iteration 169/451: camera=10ms, odom(quality=358/954, kfs=7)=65ms, slam=211ms, rmse=0.021629m *
+Iteration 170/451: camera=11ms, odom(quality=343/955, kfs=7)=92ms, slam=214ms, rmse=0.021552m
+Iteration 171/451: camera=10ms, odom(quality=344/960, kfs=7)=60ms, slam=223ms, rmse=0.021523m
+Iteration 172/451: camera=9ms, odom(quality=336/946, kfs=7)=69ms, slam=177ms, rmse=0.021527m *
+Iteration 173/451: camera=10ms, odom(quality=295/964, kfs=7)=55ms, slam=737ms, rmse=0.021486m
+Iteration 174/451: camera=9ms, odom(quality=371/948, kfs=7)=61ms, slam=181ms, rmse=0.021437m *
+Iteration 175/451: camera=9ms, odom(quality=344/951, kfs=7)=87ms, slam=196ms, rmse=0.021581m *
+Iteration 176/451: camera=9ms, odom(quality=325/976, kfs=7)=56ms, slam=190ms, rmse=0.021522m *
+Iteration 177/451: camera=10ms, odom(quality=273/947, kfs=8)=70ms, slam=226ms, rmse=0.021554m
+Iteration 178/451: camera=11ms, odom(quality=405/946, kfs=8)=81ms, slam=261ms, rmse=0.021641m *
+Iteration 179/451: camera=9ms, odom(quality=362/969, kfs=8)=64ms, slam=266ms, rmse=0.021596m *
+Iteration 180/451: camera=10ms, odom(quality=422/936, kfs=8)=90ms, slam=198ms, rmse=0.021544m
+Iteration 181/451: camera=10ms, odom(quality=401/945, kfs=8)=69ms, slam=253ms, rmse=0.021563m
+Iteration 182/451: camera=11ms, odom(quality=310/967, kfs=8)=71ms, slam=219ms, rmse=0.021593m *
+Iteration 183/451: camera=11ms, odom(quality=374/944, kfs=8)=73ms, slam=238ms, rmse=0.021596m *
+Iteration 184/451: camera=10ms, odom(quality=415/946, kfs=8)=95ms, slam=267ms, rmse=0.021564m *
+Iteration 185/451: camera=9ms, odom(quality=336/958, kfs=8)=63ms, slam=195ms, rmse=0.021522m
+Iteration 186/451: camera=10ms, odom(quality=361/946, kfs=8)=78ms, slam=205ms, rmse=0.021483m *
+Iteration 187/451: camera=9ms, odom(quality=370/957, kfs=8)=67ms, slam=230ms, rmse=0.021479m *
+Iteration 188/451: camera=10ms, odom(quality=380/946, kfs=8)=81ms, slam=230ms, rmse=0.021620m *
+Iteration 189/451: camera=13ms, odom(quality=335/938, kfs=8)=62ms, slam=211ms, rmse=0.021618m
+Iteration 190/451: camera=10ms, odom(quality=274/959, kfs=9)=63ms, slam=191ms, rmse=0.021550m *
+Iteration 191/451: camera=11ms, odom(quality=314/939, kfs=9)=83ms, slam=216ms, rmse=0.021678m *
+Iteration 192/451: camera=11ms, odom(quality=444/953, kfs=9)=90ms, slam=211ms, rmse=0.021725m *
+Iteration 193/451: camera=10ms, odom(quality=443/939, kfs=9)=96ms, slam=202ms, rmse=0.021689m *
+Iteration 194/451: camera=10ms, odom(quality=380/948, kfs=9)=69ms, slam=197ms, rmse=0.021670m *
+Iteration 195/451: camera=10ms, odom(quality=411/942, kfs=9)=78ms, slam=224ms, rmse=0.021629m
+Iteration 196/451: camera=11ms, odom(quality=424/945, kfs=9)=81ms, slam=217ms, rmse=0.021587m *
+Iteration 197/451: camera=10ms, odom(quality=426/941, kfs=9)=73ms, slam=218ms, rmse=0.021539m *
+Iteration 198/451: camera=11ms, odom(quality=433/951, kfs=9)=100ms, slam=205ms, rmse=0.021496m *
+Iteration 199/451: camera=10ms, odom(quality=418/956, kfs=9)=81ms, slam=234ms, rmse=0.021480m
+Iteration 200/451: camera=11ms, odom(quality=419/949, kfs=9)=89ms, slam=253ms, rmse=0.021434m
+Iteration 201/451: camera=17ms, odom(quality=259/949, kfs=10)=132ms, slam=317ms, rmse=0.021551m *
+Iteration 202/451: camera=9ms, odom(quality=319/939, kfs=10)=67ms, slam=211ms, rmse=0.021512m *
+Iteration 203/451: camera=11ms, odom(quality=293/946, kfs=10)=87ms, slam=298ms, rmse=0.021531m
+Iteration 204/451: camera=11ms, odom(quality=241/939, kfs=11)=77ms, slam=247ms, rmse=0.021762m *
+Iteration 205/451: camera=9ms, odom(quality=365/937, kfs=11)=87ms, slam=213ms, rmse=0.021758m *
+Iteration 206/451: camera=11ms, odom(quality=339/937, kfs=11)=82ms, slam=246ms, rmse=0.021709m *
+Iteration 207/451: camera=9ms, odom(quality=310/944, kfs=11)=83ms, slam=199ms, rmse=0.021758m *
+Iteration 208/451: camera=9ms, odom(quality=354/933, kfs=11)=72ms, slam=214ms, rmse=0.021718m *
+Iteration 209/451: camera=9ms, odom(quality=334/943, kfs=11)=73ms, slam=220ms, rmse=0.021670m
+Iteration 210/451: camera=10ms, odom(quality=337/948, kfs=11)=65ms, slam=266ms, rmse=0.021669m
+Iteration 211/451: camera=9ms, odom(quality=339/947, kfs=11)=67ms, slam=252ms, rmse=0.021662m *
+Iteration 212/451: camera=13ms, odom(quality=303/936, kfs=11)=80ms, slam=243ms, rmse=0.021655m
+Iteration 213/451: camera=9ms, odom(quality=334/943, kfs=11)=72ms, slam=230ms, rmse=0.021650m *
+Iteration 214/451: camera=9ms, odom(quality=258/944, kfs=12)=69ms, slam=227ms, rmse=0.021846m *
+Iteration 215/451: camera=9ms, odom(quality=384/942, kfs=12)=76ms, slam=278ms, rmse=0.021831m *
+Iteration 216/451: camera=10ms, odom(quality=339/942, kfs=12)=76ms, slam=380ms, rmse=0.021881m *
+Iteration 217/451: camera=10ms, odom(quality=306/952, kfs=12)=67ms, slam=231ms, rmse=0.021895m *
+Iteration 218/451: camera=12ms, odom(quality=321/951, kfs=12)=70ms, slam=239ms, rmse=0.021848m *
+Iteration 219/451: camera=10ms, odom(quality=330/942, kfs=12)=71ms, slam=243ms, rmse=0.021872m *
+Iteration 220/451: camera=10ms, odom(quality=329/956, kfs=12)=75ms, slam=251ms, rmse=0.021816m
+Iteration 221/451: camera=8ms, odom(quality=297/947, kfs=12)=62ms, slam=212ms, rmse=0.021822m *
+Iteration 222/451: camera=11ms, odom(quality=315/951, kfs=12)=78ms, slam=250ms, rmse=0.021808m
+Iteration 223/451: camera=10ms, odom(quality=303/944, kfs=12)=64ms, slam=255ms, rmse=0.021844m *
+Iteration 224/451: camera=10ms, odom(quality=311/956, kfs=12)=61ms, slam=251ms, rmse=0.021761m *
+Iteration 225/451: camera=9ms, odom(quality=320/947, kfs=12)=65ms, slam=289ms, rmse=0.021767m
+Iteration 226/451: camera=10ms, odom(quality=316/951, kfs=12)=66ms, slam=363ms, rmse=0.021750m
+Iteration 227/451: camera=10ms, odom(quality=302/943, kfs=12)=87ms, slam=319ms, rmse=0.021756m *
+Iteration 228/451: camera=9ms, odom(quality=295/946, kfs=12)=63ms, slam=292ms, rmse=0.021757m *
+Iteration 229/451: camera=9ms, odom(quality=287/947, kfs=12)=76ms, slam=244ms, rmse=0.021715m *
+Iteration 230/451: camera=11ms, odom(quality=304/943, kfs=12)=73ms, slam=271ms, rmse=0.021748m *
+Iteration 231/451: camera=9ms, odom(quality=275/935, kfs=13)=68ms, slam=306ms, rmse=0.021687m
+Iteration 232/451: camera=9ms, odom(quality=407/939, kfs=13)=89ms, slam=248ms, rmse=0.021698m *
+Iteration 233/451: camera=10ms, odom(quality=424/946, kfs=13)=110ms, slam=222ms, rmse=0.021668m
+Iteration 234/451: camera=10ms, odom(quality=366/929, kfs=13)=106ms, slam=249ms, rmse=0.021764m *
+Iteration 235/451: camera=12ms, odom(quality=274/931, kfs=14)=68ms, slam=253ms, rmse=0.022124m *
+Iteration 236/451: camera=9ms, odom(quality=317/921, kfs=14)=73ms, slam=246ms, rmse=0.022182m *
+Iteration 237/451: camera=10ms, odom(quality=378/922, kfs=14)=82ms, slam=251ms, rmse=0.022115m *
+Iteration 238/451: camera=10ms, odom(quality=347/921, kfs=14)=81ms, slam=242ms, rmse=0.022100m *
+Iteration 239/451: camera=9ms, odom(quality=329/921, kfs=14)=100ms, slam=265ms, rmse=0.022069m *
+Iteration 240/451: camera=9ms, odom(quality=347/919, kfs=14)=73ms, slam=289ms, rmse=0.022037m *
+Iteration 241/451: camera=12ms, odom(quality=323/914, kfs=14)=80ms, slam=257ms, rmse=0.021993m *
+Iteration 242/451: camera=9ms, odom(quality=340/915, kfs=14)=75ms, slam=252ms, rmse=0.022138m *
+Iteration 243/451: camera=11ms, odom(quality=329/909, kfs=14)=88ms, slam=256ms, rmse=0.022172m
+Iteration 244/451: camera=10ms, odom(quality=299/916, kfs=14)=68ms, slam=234ms, rmse=0.022125m *
+Iteration 245/451: camera=10ms, odom(quality=262/834, kfs=14)=62ms, slam=250ms, rmse=0.022161m
+Iteration 246/451: camera=9ms, odom(quality=272/891, kfs=14)=85ms, slam=274ms, rmse=0.022143m *
+Iteration 247/451: camera=9ms, odom(quality=287/891, kfs=14)=64ms, slam=246ms, rmse=0.022130m *
+Iteration 248/451: camera=9ms, odom(quality=278/904, kfs=14)=63ms, slam=237ms, rmse=0.022137m *
+Iteration 249/451: camera=11ms, odom(quality=278/897, kfs=14)=66ms, slam=276ms, rmse=0.022102m *
+Iteration 250/451: camera=9ms, odom(quality=255/905, kfs=15)=61ms, slam=257ms, rmse=0.022062m *
+Iteration 251/451: camera=10ms, odom(quality=459/912, kfs=15)=95ms, slam=253ms, rmse=0.021990m *
+Iteration 252/451: camera=9ms, odom(quality=419/857, kfs=15)=92ms, slam=328ms, rmse=0.021979m *
+Iteration 253/451: camera=9ms, odom(quality=329/905, kfs=15)=80ms, slam=252ms, rmse=0.022433m *
+Iteration 254/451: camera=11ms, odom(quality=408/903, kfs=15)=99ms, slam=310ms, rmse=0.022486m *
+Iteration 255/451: camera=11ms, odom(quality=388/830, kfs=15)=180ms, slam=348ms, rmse=0.022381m
+Iteration 256/451: camera=9ms, odom(quality=383/853, kfs=15)=86ms, slam=285ms, rmse=0.022335m *
+Iteration 257/451: camera=10ms, odom(quality=439/910, kfs=15)=120ms, slam=333ms, rmse=0.022308m *
+Iteration 258/451: camera=13ms, odom(quality=401/885, kfs=15)=148ms, slam=337ms, rmse=0.022310m
+Iteration 259/451: camera=12ms, odom(quality=352/906, kfs=15)=105ms, slam=303ms, rmse=0.022404m *
+Iteration 260/451: camera=10ms, odom(quality=363/908, kfs=15)=107ms, slam=297ms, rmse=0.022458m *
+Iteration 261/451: camera=11ms, odom(quality=372/862, kfs=15)=83ms, slam=270ms, rmse=0.022417m *
+[ WARN] (2026-11-27 18:13:24.916) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 262 <-> 252) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.663675 (edge 252->262, type=1, abs error=0.066729 m, stddev=0.018214). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:24.916) Rtabmap.cpp:4140::process() Loop closure 262->252 rejected!
+[ WARN] (2026-11-27 18:13:24.916) Rtabmap.cpp:4140::process() Loop closure 262->202 rejected!
+Iteration 262/451: camera=9ms, odom(quality=292/911, kfs=15)=80ms, slam=277ms, rmse=0.022455m
+Iteration 263/451: camera=9ms, odom(quality=367/857, kfs=15)=88ms, slam=257ms, rmse=0.022460m
+Iteration 264/451: camera=12ms, odom(quality=428/881, kfs=15)=93ms, slam=272ms, rmse=0.022386m *
+Iteration 265/451: camera=8ms, odom(quality=361/809, kfs=15)=88ms, slam=271ms, rmse=0.022332m *
+Iteration 266/451: camera=9ms, odom(quality=354/799, kfs=15)=68ms, slam=266ms, rmse=0.022316m *
+Iteration 267/451: camera=10ms, odom(quality=341/784, kfs=15)=79ms, slam=810ms, rmse=0.022265m *
+Iteration 268/451: camera=9ms, odom(quality=297/787, kfs=15)=67ms, slam=245ms, rmse=0.022267m *
+Iteration 269/451: camera=9ms, odom(quality=293/801, kfs=15)=64ms, slam=282ms, rmse=0.022211m
+Iteration 270/451: camera=10ms, odom(quality=309/777, kfs=15)=83ms, slam=252ms, rmse=0.022169m *
+Iteration 271/451: camera=10ms, odom(quality=323/777, kfs=15)=64ms, slam=281ms, rmse=0.022135m *
+Iteration 272/451: camera=9ms, odom(quality=238/822, kfs=16)=62ms, slam=268ms, rmse=0.022201m *
+Iteration 273/451: camera=12ms, odom(quality=292/726, kfs=16)=77ms, slam=219ms, rmse=0.022236m *
+Iteration 274/451: camera=10ms, odom(quality=276/774, kfs=16)=61ms, slam=271ms, rmse=0.022365m *
+Iteration 275/451: camera=12ms, odom(quality=211/801, kfs=17)=60ms, slam=251ms, rmse=0.022708m
+[ WARN] (2026-11-27 18:13:30.309) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 276 <-> 266) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.000912 (edge 215->275, type=2, abs error=0.059238 m, stddev=0.019740). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:30.309) Rtabmap.cpp:4140::process() Loop closure 276->266 rejected!
+[ WARN] (2026-11-27 18:13:30.309) Rtabmap.cpp:4140::process() Loop closure 276->215 rejected!
+Iteration 276/451: camera=11ms, odom(quality=219/719, kfs=17)=69ms, slam=261ms, rmse=0.022675m
+Iteration 277/451: camera=10ms, odom(quality=229/708, kfs=17)=77ms, slam=254ms, rmse=0.022708m *
+Iteration 278/451: camera=31ms, odom(quality=228/734, kfs=17)=90ms, slam=238ms, rmse=0.022725m *
+Iteration 279/451: camera=9ms, odom(quality=202/667, kfs=17)=55ms, slam=232ms, rmse=0.022892m *
+Iteration 280/451: camera=11ms, odom(quality=230/619, kfs=17)=77ms, slam=258ms, rmse=0.022856m *
+Iteration 281/451: camera=9ms, odom(quality=209/706, kfs=18)=76ms, slam=251ms, rmse=0.022833m *
+Iteration 282/451: camera=11ms, odom(quality=267/602, kfs=18)=65ms, slam=214ms, rmse=0.022863m *
+Iteration 283/451: camera=9ms, odom(quality=294/617, kfs=18)=65ms, slam=222ms, rmse=0.022818m *
+Iteration 284/451: camera=9ms, odom(quality=182/611, kfs=19)=66ms, slam=248ms, rmse=0.022994m *
+Iteration 285/451: camera=9ms, odom(quality=161/765, kfs=20)=73ms, slam=290ms, rmse=0.023786m
+[ WARN] (2026-11-27 18:13:33.630) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 286 <-> 273) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.334129 (edge 224->285, type=2, abs error=0.080570 m, stddev=0.024165). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:33.630) Rtabmap.cpp:4140::process() Loop closure 286->273 rejected!
+[ WARN] (2026-11-27 18:13:33.630) Rtabmap.cpp:4140::process() Loop closure 286->224 rejected!
+Iteration 286/451: camera=8ms, odom(quality=190/606, kfs=20)=56ms, slam=283ms, rmse=0.023820m
+[ WARN] (2026-11-27 18:13:33.964) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 287 <-> 276) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.270713 (edge 276->287, type=1, abs error=0.062973 m, stddev=0.019254). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:33.964) Rtabmap.cpp:4140::process() Loop closure 287->276 rejected!
+[ WARN] (2026-11-27 18:13:33.964) Rtabmap.cpp:4140::process() Loop closure 287->224 rejected!
+Iteration 287/451: camera=9ms, odom(quality=174/735, kfs=21)=70ms, slam=255ms, rmse=0.023805m
+[ WARN] (2026-11-27 18:13:34.271) Rtabmap.cpp:4055::process() Rejecting all added loop closures (1, first is 288 <-> 278) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.004334 (edge 224->285, type=2, abs error=0.072600 m, stddev=0.024165). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:34.271) Rtabmap.cpp:4140::process() Loop closure 288->278 rejected!
+Iteration 288/451: camera=9ms, odom(quality=148/634, kfs=22)=60ms, slam=234ms, rmse=0.024224m
+Iteration 289/451: camera=9ms, odom(quality=226/586, kfs=22)=53ms, slam=254ms, rmse=0.024429m *
+[ WARN] (2026-11-27 18:13:34.908) Rtabmap.cpp:4055::process() Rejecting all added loop closures (1, first is 290 <-> 279) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 4.351874 (edge 279->290, type=1, abs error=0.070397 m, stddev=0.016176). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:34.908) Rtabmap.cpp:4140::process() Loop closure 290->279 rejected!
+Iteration 290/451: camera=8ms, odom(quality=220/734, kfs=23)=66ms, slam=243ms, rmse=0.026551m
+[ WARN] (2026-11-27 18:13:35.238) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 291 <-> 281) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 4.156358 (edge 281->291, type=1, abs error=0.062283 m, stddev=0.014985). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:35.239) Rtabmap.cpp:4140::process() Loop closure 291->281 rejected!
+[ WARN] (2026-11-27 18:13:35.239) Rtabmap.cpp:4140::process() Loop closure 291->231 rejected!
+Iteration 291/451: camera=11ms, odom(quality=162/578, kfs=24)=51ms, slam=267ms, rmse=0.027113m
+[ WARN] (2026-11-27 18:13:35.562) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 292 <-> 281) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.013366 (edge 224->285, type=2, abs error=0.072819 m, stddev=0.024165). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:35.562) Rtabmap.cpp:4140::process() Loop closure 292->281 rejected!
+[ WARN] (2026-11-27 18:13:35.562) Rtabmap.cpp:4140::process() Loop closure 292->232 rejected!
+Iteration 292/451: camera=9ms, odom(quality=212/559, kfs=24)=53ms, slam=258ms, rmse=0.027556m
+Iteration 293/451: camera=9ms, odom(quality=238/525, kfs=24)=58ms, slam=241ms, rmse=0.027157m *
+[ WARN] (2026-11-27 18:13:36.181) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 294 <-> 284) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.380716 (edge 284->294, type=1, abs error=0.058794 m, stddev=0.017391). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:36.181) Rtabmap.cpp:4140::process() Loop closure 294->284 rejected!
+[ WARN] (2026-11-27 18:13:36.181) Rtabmap.cpp:4140::process() Loop closure 294->234 rejected!
+Iteration 294/451: camera=9ms, odom(quality=194/619, kfs=24)=54ms, slam=245ms, rmse=0.027755m
+Iteration 295/451: camera=8ms, odom(quality=248/547, kfs=24)=62ms, slam=239ms, rmse=0.027533m *
+Iteration 296/451: camera=9ms, odom(quality=208/595, kfs=24)=57ms, slam=235ms, rmse=0.028168m *
+Iteration 297/451: camera=10ms, odom(quality=258/552, kfs=24)=59ms, slam=252ms, rmse=0.028321m
+Iteration 298/451: camera=9ms, odom(quality=235/600, kfs=24)=59ms, slam=282ms, rmse=0.028368m
+Iteration 299/451: camera=16ms, odom(quality=241/591, kfs=24)=56ms, slam=270ms, rmse=0.028290m
+Iteration 300/451: camera=10ms, odom(quality=238/579, kfs=24)=91ms, slam=262ms, rmse=0.028380m
+Iteration 301/451: camera=9ms, odom(quality=235/596, kfs=24)=58ms, slam=240ms, rmse=0.028417m *
+Iteration 302/451: camera=9ms, odom(quality=210/619, kfs=24)=82ms, slam=248ms, rmse=0.028297m
+Iteration 303/451: camera=9ms, odom(quality=222/558, kfs=24)=54ms, slam=247ms, rmse=0.028046m *
+Iteration 304/451: camera=9ms, odom(quality=200/622, kfs=24)=54ms, slam=256ms, rmse=0.028304m *
+Iteration 305/451: camera=9ms, odom(quality=249/565, kfs=24)=71ms, slam=248ms, rmse=0.028328m *
+[ WARN] (2026-11-27 18:13:40.136) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 306 <-> 295) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 4.296675 (edge 245->306, type=2, abs error=0.082754 m, stddev=0.019260). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:40.136) Rtabmap.cpp:4140::process() Loop closure 306->295 rejected!
+[ WARN] (2026-11-27 18:13:40.136) Rtabmap.cpp:4140::process() Loop closure 306->245 rejected!
+Iteration 306/451: camera=9ms, odom(quality=195/721, kfs=25)=69ms, slam=266ms, rmse=0.028713m
+Iteration 307/451: camera=9ms, odom(quality=242/594, kfs=25)=74ms, slam=318ms, rmse=0.028664m *
+Iteration 308/451: camera=10ms, odom(quality=232/553, kfs=25)=58ms, slam=255ms, rmse=0.028878m
+[ WARN] (2026-11-27 18:13:41.181) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 309 <-> 299) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.914493 (edge 299->309, type=2, abs error=0.047035 m, stddev=0.012016). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:41.181) Rtabmap.cpp:4140::process() Loop closure 309->299 rejected!
+[ WARN] (2026-11-27 18:13:41.181) Rtabmap.cpp:4140::process() Loop closure 309->249 rejected!
+Iteration 309/451: camera=9ms, odom(quality=225/575, kfs=25)=74ms, slam=234ms, rmse=0.028892m
+Iteration 310/451: camera=10ms, odom(quality=217/573, kfs=25)=52ms, slam=321ms, rmse=0.029008m *
+Iteration 311/451: camera=12ms, odom(quality=216/555, kfs=25)=63ms, slam=284ms, rmse=0.029101m
+[ WARN] (2026-11-27 18:13:42.332) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 312 <-> 301) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.439901 (edge 300->310, type=1, abs error=0.031331 m, stddev=0.009108). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:42.332) Rtabmap.cpp:4140::process() Loop closure 312->301 rejected!
+[ WARN] (2026-11-27 18:13:42.332) Rtabmap.cpp:4140::process() Loop closure 312->252 rejected!
+Iteration 312/451: camera=8ms, odom(quality=232/607, kfs=25)=64ms, slam=329ms, rmse=0.029078m
+[ WARN] (2026-11-27 18:13:42.696) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 313 <-> 303) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.065925 (edge 300->310, type=1, abs error=0.027925 m, stddev=0.009108). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:42.696) Rtabmap.cpp:4140::process() Loop closure 313->303 rejected!
+[ WARN] (2026-11-27 18:13:42.696) Rtabmap.cpp:4140::process() Loop closure 313->252 rejected!
+Iteration 313/451: camera=9ms, odom(quality=232/596, kfs=25)=56ms, slam=297ms, rmse=0.029117m
+[ WARN] (2026-11-27 18:13:43.066) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 314 <-> 303) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.259598 (edge 300->310, type=1, abs error=0.029689 m, stddev=0.009108). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:43.066) Rtabmap.cpp:4140::process() Loop closure 314->303 rejected!
+[ WARN] (2026-11-27 18:13:43.066) Rtabmap.cpp:4140::process() Loop closure 314->252 rejected!
+Iteration 314/451: camera=9ms, odom(quality=209/576, kfs=25)=96ms, slam=265ms, rmse=0.029156m
+Iteration 315/451: camera=11ms, odom(quality=176/523, kfs=25)=54ms, slam=257ms, rmse=0.029089m *
+Iteration 316/451: camera=10ms, odom(quality=158/580, kfs=26)=70ms, slam=256ms, rmse=0.029224m *
+[ WARN] (2026-11-27 18:13:44.084) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 317 <-> 305) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.008504 (edge 300->310, type=1, abs error=0.027402 m, stddev=0.009108). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:44.084) Rtabmap.cpp:4140::process() Loop closure 317->305 rejected!
+[ WARN] (2026-11-27 18:13:44.084) Rtabmap.cpp:4140::process() Loop closure 317->256 rejected!
+Iteration 317/451: camera=8ms, odom(quality=212/523, kfs=26)=57ms, slam=288ms, rmse=0.029438m
+Iteration 318/451: camera=9ms, odom(quality=217/522, kfs=26)=73ms, slam=289ms, rmse=0.029184m
+[ WARN] (2026-11-27 18:13:44.789) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 319 <-> 294) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.045871 (edge 308->318, type=2, abs error=0.031716 m, stddev=0.010413). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:44.789) Rtabmap.cpp:4140::process() Loop closure 319->294 rejected!
+[ WARN] (2026-11-27 18:13:44.789) Rtabmap.cpp:4140::process() Loop closure 319->256 rejected!
+Iteration 319/451: camera=9ms, odom(quality=186/552, kfs=26)=50ms, slam=270ms, rmse=0.029208m
+Iteration 320/451: camera=11ms, odom(quality=195/499, kfs=26)=65ms, slam=270ms, rmse=0.029145m
+[ WARN] (2026-11-27 18:13:45.429) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 321 <-> 311) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.733738 (edge 308->318, type=2, abs error=0.038878 m, stddev=0.010413). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:45.429) Rtabmap.cpp:4140::process() Loop closure 321->311 rejected!
+[ WARN] (2026-11-27 18:13:45.429) Rtabmap.cpp:4140::process() Loop closure 321->259 rejected!
+Iteration 321/451: camera=9ms, odom(quality=202/493, kfs=26)=44ms, slam=238ms, rmse=0.029170m
+[ WARN] (2026-11-27 18:13:45.795) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 322 <-> 310) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.782208 (edge 308->318, type=2, abs error=0.039383 m, stddev=0.010413). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:45.795) Rtabmap.cpp:4140::process() Loop closure 322->310 rejected!
+[ WARN] (2026-11-27 18:13:45.795) Rtabmap.cpp:4140::process() Loop closure 322->262 rejected!
+Iteration 322/451: camera=9ms, odom(quality=188/478, kfs=26)=47ms, slam=309ms, rmse=0.029173m
+[ WARN] (2026-11-27 18:13:46.160) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 323 <-> 313) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.420050 (edge 308->318, type=2, abs error=0.035612 m, stddev=0.010413). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:46.160) Rtabmap.cpp:4140::process() Loop closure 323->313 rejected!
+[ WARN] (2026-11-27 18:13:46.160) Rtabmap.cpp:4140::process() Loop closure 323->263 rejected!
+Iteration 323/451: camera=10ms, odom(quality=189/471, kfs=26)=44ms, slam=309ms, rmse=0.029206m
+Iteration 324/451: camera=10ms, odom(quality=213/554, kfs=26)=105ms, slam=372ms, rmse=0.029221m *
+Iteration 325/451: camera=9ms, odom(quality=183/498, kfs=26)=48ms, slam=338ms, rmse=0.029126m
+[ WARN] (2026-11-27 18:13:47.342) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 326 <-> 313) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.112528 (edge 313->324, type=1, abs error=0.029948 m, stddev=0.009622). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:47.342) Rtabmap.cpp:4140::process() Loop closure 326->313 rejected!
+[ WARN] (2026-11-27 18:13:47.342) Rtabmap.cpp:4140::process() Loop closure 326->266 rejected!
+Iteration 326/451: camera=10ms, odom(quality=200/522, kfs=26)=48ms, slam=241ms, rmse=0.029088m
+Iteration 327/451: camera=9ms, odom(quality=170/510, kfs=26)=46ms, slam=315ms, rmse=0.029151m *
+Iteration 328/451: camera=11ms, odom(quality=191/496, kfs=26)=73ms, slam=353ms, rmse=0.029269m
+Iteration 329/451: camera=9ms, odom(quality=186/501, kfs=26)=60ms, slam=281ms, rmse=0.029156m
+Iteration 330/451: camera=9ms, odom(quality=157/466, kfs=26)=51ms, slam=258ms, rmse=0.029285m
+Iteration 331/451: camera=10ms, odom(quality=169/498, kfs=26)=44ms, slam=252ms, rmse=0.029175m
+[ WARN] (2026-11-27 18:13:49.441) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 332 <-> 322) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.410349 (edge 322->332, type=1, abs error=0.043661 m, stddev=0.012803). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:49.441) Rtabmap.cpp:4140::process() Loop closure 332->322 rejected!
+[ WARN] (2026-11-27 18:13:49.441) Rtabmap.cpp:4140::process() Loop closure 332->272 rejected!
+Iteration 332/451: camera=8ms, odom(quality=156/499, kfs=26)=44ms, slam=256ms, rmse=0.029211m
+Iteration 333/451: camera=9ms, odom(quality=154/498, kfs=26)=42ms, slam=278ms, rmse=0.029334m *
+[ WARN] (2026-11-27 18:13:49.839) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 0/20 (matches=58) between -1 and 334" (guess=xyz=-0.010145,-0.009993,-0.097694 rpy=-0.095889,-0.049322,-0.094740)
+[ WARN] (2026-11-27 18:13:49.839) OdometryF2M.cpp:325::computeTransform() Failed to find a transformation with the provided guess (xyz=-0.010145,-0.009993,-0.097694 rpy=-0.095889,-0.049322,-0.094740), trying again without a guess.
+[ WARN] (2026-11-27 18:13:49.921) OdometryF2M.cpp:652::computeTransform() Trial with no guess succeeded!
+Iteration 334/451: camera=10ms, odom(quality=161/439, kfs=26)=134ms, slam=252ms, rmse=0.029502m *
+Iteration 335/451: camera=10ms, odom(quality=146/477, kfs=27)=46ms, slam=255ms, rmse=0.029643m
+[ WARN] (2026-11-27 18:13:50.830) Rtabmap.cpp:4055::process() Rejecting all added loop closures (1, first is 336 <-> 325) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.080109 (edge 272->334, type=2, abs error=0.041179 m, stddev=0.013369). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:50.830) Rtabmap.cpp:4140::process() Loop closure 336->325 rejected!
+Iteration 336/451: camera=9ms, odom(quality=227/455, kfs=27)=66ms, slam=272ms, rmse=0.029607m
+Iteration 337/451: camera=9ms, odom(quality=216/479, kfs=27)=51ms, slam=285ms, rmse=0.029575m
+Iteration 338/451: camera=9ms, odom(quality=201/466, kfs=27)=74ms, slam=275ms, rmse=0.029707m
+Iteration 339/451: camera=9ms, odom(quality=216/492, kfs=27)=42ms, slam=263ms, rmse=0.029673m
+[ WARN] (2026-11-27 18:13:52.166) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 340 <-> 330) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.547624 (edge 279->340, type=2, abs error=0.055189 m, stddev=0.015557). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:52.166) Rtabmap.cpp:4140::process() Loop closure 340->330 rejected!
+[ WARN] (2026-11-27 18:13:52.166) Rtabmap.cpp:4140::process() Loop closure 340->279 rejected!
+Iteration 340/451: camera=9ms, odom(quality=168/445, kfs=27)=36ms, slam=265ms, rmse=0.029659m
+Iteration 341/451: camera=9ms, odom(quality=206/435, kfs=27)=49ms, slam=261ms, rmse=0.029820m *
+[ WARN] (2026-11-27 18:13:52.804) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 342 <-> 332) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.336092 (edge 279->342, type=2, abs error=0.057214 m, stddev=0.017150). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:52.804) Rtabmap.cpp:4140::process() Loop closure 342->332 rejected!
+[ WARN] (2026-11-27 18:13:52.804) Rtabmap.cpp:4140::process() Loop closure 342->279 rejected!
+Iteration 342/451: camera=9ms, odom(quality=191/430, kfs=27)=60ms, slam=247ms, rmse=0.029894m
+[ WARN] (2026-11-27 18:13:53.100) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 343 <-> 333) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.325137 (edge 279->343, type=2, abs error=0.059016 m, stddev=0.017748). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:53.100) Rtabmap.cpp:4140::process() Loop closure 343->333 rejected!
+[ WARN] (2026-11-27 18:13:53.100) Rtabmap.cpp:4140::process() Loop closure 343->279 rejected!
+Iteration 343/451: camera=8ms, odom(quality=182/482, kfs=27)=39ms, slam=246ms, rmse=0.029879m
+Iteration 344/451: camera=9ms, odom(quality=179/483, kfs=27)=37ms, slam=250ms, rmse=0.029746m *
+Iteration 345/451: camera=10ms, odom(quality=190/458, kfs=27)=54ms, slam=264ms, rmse=0.029839m
+Iteration 346/451: camera=10ms, odom(quality=189/460, kfs=27)=54ms, slam=275ms, rmse=0.029848m
+[ WARN] (2026-11-27 18:13:54.430) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 347 <-> 337) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.819966 (edge 337->347, type=2, abs error=0.045314 m, stddev=0.011862). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:54.430) Rtabmap.cpp:4140::process() Loop closure 347->337 rejected!
+[ WARN] (2026-11-27 18:13:54.430) Rtabmap.cpp:4140::process() Loop closure 347->284 rejected!
+Iteration 347/451: camera=9ms, odom(quality=147/434, kfs=28)=42ms, slam=312ms, rmse=0.029842m
+Iteration 348/451: camera=9ms, odom(quality=171/446, kfs=28)=50ms, slam=330ms, rmse=0.029853m *
+Iteration 349/451: camera=9ms, odom(quality=174/436, kfs=28)=52ms, slam=283ms, rmse=0.029833m *
+Iteration 350/451: camera=9ms, odom(quality=194/439, kfs=28)=45ms, slam=263ms, rmse=0.029843m *
+Iteration 351/451: camera=8ms, odom(quality=151/441, kfs=28)=42ms, slam=253ms, rmse=0.029935m
+Iteration 352/451: camera=9ms, odom(quality=161/385, kfs=28)=39ms, slam=262ms, rmse=0.029914m *
+[ WARN] (2026-11-27 18:13:56.154) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 0/20 (matches=61) between -1 and 353" (guess=xyz=-0.008028,-0.067630,-0.100473 rpy=-0.105664,-0.048833,-0.075085)
+[ WARN] (2026-11-27 18:13:56.155) OdometryF2M.cpp:325::computeTransform() Failed to find a transformation with the provided guess (xyz=-0.008028,-0.067630,-0.100473 rpy=-0.105664,-0.048833,-0.075085), trying again without a guess.
+[ WARN] (2026-11-27 18:13:56.223) OdometryF2M.cpp:652::computeTransform() Trial with no guess succeeded!
+[ WARN] (2026-11-27 18:13:56.490) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 353 <-> 340) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 7.484960 (edge 340->353, type=1, abs error=0.112923 m, stddev=0.015087). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:56.490) Rtabmap.cpp:4140::process() Loop closure 353->340 rejected!
+[ WARN] (2026-11-27 18:13:56.490) Rtabmap.cpp:4140::process() Loop closure 353->292 rejected!
+Iteration 353/451: camera=9ms, odom(quality=125/423, kfs=29)=111ms, slam=268ms, rmse=0.030329m
+[ WARN] (2026-11-27 18:13:56.847) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 354 <-> 340) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.969409 (edge 340->354, type=1, abs error=0.053766 m, stddev=0.013545). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:56.847) Rtabmap.cpp:4140::process() Loop closure 354->340 rejected!
+[ WARN] (2026-11-27 18:13:56.847) Rtabmap.cpp:4140::process() Loop closure 354->293 rejected!
+Iteration 354/451: camera=9ms, odom(quality=120/382, kfs=30)=39ms, slam=308ms, rmse=0.030460m
+[ WARN] (2026-11-27 18:13:57.144) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 355 <-> 344) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.002362 (edge 300->310, type=1, abs error=0.027346 m, stddev=0.009108). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:57.144) Rtabmap.cpp:4140::process() Loop closure 355->344 rejected!
+[ WARN] (2026-11-27 18:13:57.144) Rtabmap.cpp:4140::process() Loop closure 355->293 rejected!
+Iteration 355/451: camera=10ms, odom(quality=130/378, kfs=31)=45ms, slam=239ms, rmse=0.030787m
+[ WARN] (2026-11-27 18:13:57.431) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 356 <-> 346) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.001808 (edge 300->310, type=1, abs error=0.027341 m, stddev=0.009108). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:57.431) Rtabmap.cpp:4140::process() Loop closure 356->346 rejected!
+[ WARN] (2026-11-27 18:13:57.431) Rtabmap.cpp:4140::process() Loop closure 356->296 rejected!
+Iteration 356/451: camera=9ms, odom(quality=158/360, kfs=31)=42ms, slam=238ms, rmse=0.030833m
+Iteration 357/451: camera=8ms, odom(quality=116/453, kfs=32)=45ms, slam=231ms, rmse=0.031358m *
+Iteration 358/451: camera=9ms, odom(quality=121/310, kfs=33)=45ms, slam=232ms, rmse=0.030811m *
+[ WARN] (2026-11-27 18:13:58.279) Rtabmap.cpp:4055::process() Rejecting all added loop closures (1, first is 359 <-> 349) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.913159 (edge 348->358, type=1, abs error=0.057452 m, stddev=0.014682). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:58.279) Rtabmap.cpp:4140::process() Loop closure 359->349 rejected!
+Iteration 359/451: camera=8ms, odom(quality=115/307, kfs=34)=42ms, slam=220ms, rmse=0.030811m
+Iteration 360/451: camera=12ms, odom(quality=126/285, kfs=35)=54ms, slam=217ms, rmse=0.030827m *
+[ WARN] (2026-11-27 18:13:58.869) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 361 <-> 351) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.526589 (edge 351->361, type=1, abs error=0.055659 m, stddev=0.015783). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:58.869) Rtabmap.cpp:4140::process() Loop closure 361->351 rejected!
+[ WARN] (2026-11-27 18:13:58.869) Rtabmap.cpp:4140::process() Loop closure 361->296 rejected!
+Iteration 361/451: camera=8ms, odom(quality=94/342, kfs=36)=60ms, slam=239ms, rmse=0.030847m
+[ WARN] (2026-11-27 18:13:59.139) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 362 <-> 351) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.088837 (edge 300->310, type=1, abs error=0.028134 m, stddev=0.009108). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:13:59.139) Rtabmap.cpp:4140::process() Loop closure 362->351 rejected!
+[ WARN] (2026-11-27 18:13:59.139) Rtabmap.cpp:4140::process() Loop closure 362->300 rejected!
+Iteration 362/451: camera=9ms, odom(quality=100/279, kfs=37)=35ms, slam=222ms, rmse=0.031010m
+Iteration 363/451: camera=12ms, odom(quality=96/249, kfs=38)=40ms, slam=763ms, rmse=0.031102m
+[ WARN] (2026-11-27 18:14:00.246) Rtabmap.cpp:4055::process() Rejecting all added loop closures (1, first is 364 <-> 354) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 4.537786 (edge 354->364, type=2, abs error=0.063739 m, stddev=0.014046). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:14:00.246) Rtabmap.cpp:4140::process() Loop closure 364->354 rejected!
+Iteration 364/451: camera=9ms, odom(quality=109/249, kfs=39)=37ms, slam=244ms, rmse=0.031370m
+[ WARN] (2026-11-27 18:14:00.549) Rtabmap.cpp:4055::process() Rejecting all added loop closures (1, first is 365 <-> 350) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 4.213470 (edge 350->365, type=2, abs error=0.090499 m, stddev=0.021479). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:14:00.549) Rtabmap.cpp:4140::process() Loop closure 365->350 rejected!
+Iteration 365/451: camera=8ms, odom(quality=103/249, kfs=40)=38ms, slam=256ms, rmse=0.031733m
+[ WARN] (2026-11-27 18:14:00.603) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 0/20 (matches=35) between -1 and 366" (guess=xyz=0.069641,-0.099161,0.130706 rpy=-0.101569,0.045490,-0.066629)
+[ WARN] (2026-11-27 18:14:00.603) OdometryF2M.cpp:325::computeTransform() Failed to find a transformation with the provided guess (xyz=0.069641,-0.099161,0.130706 rpy=-0.101569,0.045490,-0.066629), trying again without a guess.
+[ WARN] (2026-11-27 18:14:00.657) OdometryF2M.cpp:652::computeTransform() Trial with no guess succeeded!
+Iteration 366/451: camera=9ms, odom(quality=81/204, kfs=41)=96ms, slam=193ms, rmse=0.032216m *
+Iteration 367/451: camera=9ms, odom(quality=82/205, kfs=42)=44ms, slam=241ms, rmse=0.032280m *
+Iteration 368/451: camera=8ms, odom(quality=76/209, kfs=43)=36ms, slam=226ms, rmse=0.032664m
+[ WARN] (2026-11-27 18:14:01.749) Rtabmap.cpp:4055::process() Rejecting all added loop closures (1, first is 369 <-> 359) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 10.809629 (edge 359->369, type=1, abs error=0.176352 m, stddev=0.016314). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:14:01.750) Rtabmap.cpp:4140::process() Loop closure 369->359 rejected!
+Iteration 369/451: camera=9ms, odom(quality=72/194, kfs=44)=42ms, slam=279ms, rmse=0.033379m
+Iteration 370/451: camera=9ms, odom(quality=52/365, kfs=45)=50ms, slam=240ms, rmse=0.035838m *
+[ WARN] (2026-11-27 18:14:02.363) Rtabmap.cpp:4055::process() Rejecting all added loop closures (1, first is 371 <-> 360) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 8.693612 (edge 360->371, type=1, abs error=0.137679 m, stddev=0.015837). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:14:02.363) Rtabmap.cpp:4140::process() Loop closure 371->360 rejected!
+Iteration 371/451: camera=9ms, odom(quality=57/142, kfs=46)=43ms, slam=259ms, rmse=0.036585m
+[ WARN] (2026-11-27 18:14:02.655) Rtabmap.cpp:4055::process() Rejecting all added loop closures (1, first is 372 <-> 362) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 4.448537 (edge 362->372, type=1, abs error=0.171521 m, stddev=0.038557). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:14:02.655) Rtabmap.cpp:4140::process() Loop closure 372->362 rejected!
+Iteration 372/451: camera=9ms, odom(quality=57/202, kfs=47)=57ms, slam=230ms, rmse=0.037530m
+Iteration 373/451: camera=8ms, odom(quality=56/177, kfs=48)=42ms, slam=220ms, rmse=0.038042m *
+[ WARN] (2026-11-27 18:14:03.255) Rtabmap.cpp:4055::process() Rejecting all added loop closures (1, first is 374 <-> 360) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 6.241122 (edge 360->374, type=1, abs error=0.095846 m, stddev=0.015357). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:14:03.255) Rtabmap.cpp:4140::process() Loop closure 374->360 rejected!
+Iteration 374/451: camera=8ms, odom(quality=46/143, kfs=49)=51ms, slam=265ms, rmse=0.038002m
+Iteration 375/451: camera=9ms, odom(quality=45/159, kfs=50)=41ms, slam=194ms, rmse=0.038932m *
+[ WARN] (2026-11-27 18:14:03.864) Rtabmap.cpp:4055::process() Rejecting all added loop closures (1, first is 376 <-> 366) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 5.750103 (edge 375->376, type=0, abs error=0.173717 m, stddev=0.030211). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:14:03.864) Rtabmap.cpp:4140::process() Loop closure 376->366 rejected!
+Iteration 376/451: camera=9ms, odom(quality=39/308, kfs=51)=45ms, slam=307ms, rmse=0.038952m
+Iteration 377/451: camera=8ms, odom(quality=35/161, kfs=52)=49ms, slam=179ms, rmse=0.039148m *
+Iteration 378/451: camera=8ms, odom(quality=48/162, kfs=53)=41ms, slam=191ms, rmse=0.039023m *
+Iteration 379/451: camera=8ms, odom(quality=36/177, kfs=54)=55ms, slam=215ms, rmse=0.039082m *
+Iteration 380/451: camera=9ms, odom(quality=39/132, kfs=55)=45ms, slam=210ms, rmse=0.039859m *
+Iteration 381/451: camera=9ms, odom(quality=38/134, kfs=56)=41ms, slam=251ms, rmse=0.040295m
+Iteration 382/451: camera=8ms, odom(quality=37/122, kfs=57)=40ms, slam=193ms, rmse=0.040673m *
+Iteration 383/451: camera=9ms, odom(quality=30/112, kfs=58)=39ms, slam=204ms, rmse=0.040754m *
+[ WARN] (2026-11-27 18:14:05.943) Rtabmap.cpp:4055::process() Rejecting all added loop closures (1, first is 384 <-> 374) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.138827 (edge 369->380, type=1, abs error=0.091562 m, stddev=0.029171). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:14:05.943) Rtabmap.cpp:4140::process() Loop closure 384->374 rejected!
+Iteration 384/451: camera=9ms, odom(quality=45/134, kfs=59)=38ms, slam=207ms, rmse=0.040967m
+[ WARN] (2026-11-27 18:14:06.210) Rtabmap.cpp:4055::process() Rejecting all added loop closures (1, first is 385 <-> 375) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.070687 (edge 369->380, type=1, abs error=0.089575 m, stddev=0.029171). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:14:06.210) Rtabmap.cpp:4140::process() Loop closure 385->375 rejected!
+Iteration 385/451: camera=8ms, odom(quality=45/129, kfs=60)=39ms, slam=216ms, rmse=0.041014m
+[ WARN] (2026-11-27 18:14:06.314) Rtabmap.cpp:3177::process() Rejected loop closure 374 -> 386: Not enough inliers 18/20 (matches=29) between 374 and 386
+Iteration 386/451: camera=9ms, odom(quality=21/107, kfs=61)=41ms, slam=52ms, rmse=0.041171m
+Iteration 387/451: camera=9ms, odom(quality=38/117, kfs=62)=41ms, slam=250ms, rmse=0.041422m *
+[ WARN] (2026-11-27 18:14:06.906) Rtabmap.cpp:4055::process() Rejecting all added loop closures (1, first is 388 <-> 375) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.093147 (edge 369->380, type=1, abs error=0.090230 m, stddev=0.029171). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:14:06.906) Rtabmap.cpp:4140::process() Loop closure 388->375 rejected!
+Iteration 388/451: camera=8ms, odom(quality=33/141, kfs=63)=45ms, slam=236ms, rmse=0.041828m
+[ WARN] (2026-11-27 18:14:07.178) Rtabmap.cpp:4055::process() Rejecting all added loop closures (1, first is 389 <-> 375) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.187973 (edge 369->380, type=1, abs error=0.092996 m, stddev=0.029171). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:14:07.178) Rtabmap.cpp:4140::process() Loop closure 389->375 rejected!
+Iteration 389/451: camera=9ms, odom(quality=30/115, kfs=64)=40ms, slam=222ms, rmse=0.041829m
+Iteration 390/451: camera=8ms, odom(quality=40/181, kfs=65)=45ms, slam=276ms, rmse=0.042108m *
+Iteration 391/451: camera=11ms, odom(quality=42/111, kfs=66)=32ms, slam=181ms, rmse=0.042180m *
+Iteration 392/451: camera=8ms, odom(quality=48/113, kfs=67)=47ms, slam=178ms, rmse=0.042277m *
+Iteration 393/451: camera=9ms, odom(quality=40/110, kfs=68)=46ms, slam=230ms, rmse=0.042475m
+[ WARN] (2026-11-27 18:14:08.409) Rtabmap.cpp:3177::process() Rejected loop closure 383 -> 394: Not enough inliers 18/20 (matches=44) between 383 and 394
+Iteration 394/451: camera=8ms, odom(quality=36/292, kfs=69)=45ms, slam=99ms, rmse=0.042597m
+[ WARN] (2026-11-27 18:14:08.643) Rtabmap.cpp:4055::process() Rejecting all added loop closures (1, first is 395 <-> 384) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.015371 (edge 369->380, type=1, abs error=0.087961 m, stddev=0.029171). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:14:08.643) Rtabmap.cpp:4140::process() Loop closure 395->384 rejected!
+Iteration 395/451: camera=9ms, odom(quality=35/96, kfs=70)=34ms, slam=194ms, rmse=0.042713m
+Iteration 396/451: camera=9ms, odom(quality=44/134, kfs=71)=46ms, slam=200ms, rmse=0.042821m *
+Iteration 397/451: camera=8ms, odom(quality=32/116, kfs=72)=38ms, slam=57ms, rmse=0.042946m
+[ WARN] (2026-11-27 18:14:09.276) Rtabmap.cpp:4055::process() Rejecting all added loop closures (1, first is 398 <-> 386) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.045857 (edge 369->380, type=1, abs error=0.088850 m, stddev=0.029171). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:14:09.276) Rtabmap.cpp:4140::process() Loop closure 398->386 rejected!
+Iteration 398/451: camera=9ms, odom(quality=28/169, kfs=73)=43ms, slam=218ms, rmse=0.043109m
+Iteration 399/451: camera=9ms, odom(quality=27/96, kfs=74)=41ms, slam=42ms, rmse=0.043206m
+Iteration 400/451: camera=9ms, odom(quality=24/195, kfs=75)=46ms, slam=217ms, rmse=0.043204m
+Iteration 401/451: camera=8ms, odom(quality=28/156, kfs=76)=41ms, slam=226ms, rmse=0.043169m
+[ WARN] (2026-11-27 18:14:10.082) Rtabmap.cpp:3177::process() Rejected loop closure 390 -> 402: Not enough inliers 13/20 (matches=45) between 390 and 402
+Iteration 402/451: camera=8ms, odom(quality=23/343, kfs=77)=43ms, slam=105ms, rmse=0.043380m
+[ WARN] (2026-11-27 18:14:10.284) Rtabmap.cpp:3177::process() Rejected loop closure 379 -> 403: Not enough inliers 0/20 (matches=24) between 379 and 403
+Iteration 403/451: camera=9ms, odom(quality=27/880, kfs=78)=51ms, slam=142ms, rmse=0.043728m
+[ WARN] (2026-11-27 18:14:10.343) OdometryF2M.cpp:642::computeTransform() Registration failed: "Too low inliers after bundle adjustment: 19<20" (guess=xyz=-0.007505,-0.019483,0.030081 rpy=-0.007773,0.007887,-0.012717)
+[ WARN] (2026-11-27 18:14:10.344) OdometryF2M.cpp:325::computeTransform() Failed to find a transformation with the provided guess (xyz=-0.007505,-0.019483,0.030081 rpy=-0.007773,0.007887,-0.012717), trying again without a guess.
+[ WARN] (2026-11-27 18:14:10.398) OdometryF2M.cpp:632::computeTransform() Trial with no guess still fail.
+[ WARN] (2026-11-27 18:14:10.398) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 19/20 (matches=56) between -1 and 404" (guess=xyz=-0.007505,-0.019483,0.030081 rpy=-0.007773,0.007887,-0.012717)
+[ WARN] (2026-11-27 18:14:10.400) main.cpp:314::main() Odometry is reset (high variance (9999.000000 >=9999 detected). Increment map id!
+[ERROR] (2026-11-27 18:14:10.425) Rtabmap.cpp:1416::process() RGB-D SLAM mode is enabled, memory is incremental but no odometry is provided. Image 404 is ignored!
+Iteration 404/451: camera=10ms, odom(quality=19/177, kfs=78)=99ms, slam=14ms
+[ WARN] (2026-11-27 18:14:10.497) OdometryF2M.cpp:642::computeTransform() Registration failed: "Too low inliers after bundle adjustment: 18<20" (guess=xyz=-0.014214,-0.036901,0.056974 rpy=-0.014723,0.014937,-0.024087)
+[ WARN] (2026-11-27 18:14:10.498) OdometryF2M.cpp:325::computeTransform() Failed to find a transformation with the provided guess (xyz=-0.014214,-0.036901,0.056974 rpy=-0.014723,0.014937,-0.024087), trying again without a guess.
+[ WARN] (2026-11-27 18:14:10.547) OdometryF2M.cpp:632::computeTransform() Trial with no guess still fail.
+[ WARN] (2026-11-27 18:14:10.547) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 19/20 (matches=54) between -1 and 405" (guess=xyz=-0.014214,-0.036901,0.056974 rpy=-0.014723,0.014937,-0.024087)
+[ WARN] (2026-11-27 18:14:10.548) main.cpp:314::main() Odometry is reset (high variance (9999.000000 >=9999 detected). Increment map id!
+[ERROR] (2026-11-27 18:14:10.550) Rtabmap.cpp:1416::process() RGB-D SLAM mode is enabled, memory is incremental but no odometry is provided. Image 405 is ignored!
+Iteration 405/451: camera=17ms, odom(quality=19/168, kfs=78)=104ms, slam=2ms
+Iteration 406/451: camera=9ms, odom(quality=23/149, kfs=79)=41ms, slam=373ms, rmse=0.043847m *
+[ WARN] (2026-11-27 18:14:11.032) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 18/20 (matches=124) between -1 and 407" (guess=xyz=0.027893,-0.030727,-0.060040 rpy=-0.007331,-0.023851,0.005031)
+[ WARN] (2026-11-27 18:14:11.032) OdometryF2M.cpp:325::computeTransform() Failed to find a transformation with the provided guess (xyz=0.027893,-0.030727,-0.060040 rpy=-0.007331,-0.023851,0.005031), trying again without a guess.
+[ WARN] (2026-11-27 18:14:11.078) OdometryF2M.cpp:632::computeTransform() Trial with no guess still fail.
+[ WARN] (2026-11-27 18:14:11.078) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 19/20 (matches=58) between -1 and 407" (guess=xyz=0.027893,-0.030727,-0.060040 rpy=-0.007331,-0.023851,0.005031)
+[ WARN] (2026-11-27 18:14:11.079) main.cpp:314::main() Odometry is reset (high variance (9999.000000 >=9999 detected). Increment map id!
+[ERROR] (2026-11-27 18:14:11.099) Rtabmap.cpp:1416::process() RGB-D SLAM mode is enabled, memory is incremental but no odometry is provided. Image 407 is ignored!
+Iteration 407/451: camera=11ms, odom(quality=19/150, kfs=79)=91ms, slam=11ms
+[ WARN] (2026-11-27 18:14:11.270) Rtabmap.cpp:3177::process() Rejected loop closure 399 -> 405: Not enough inliers after bundle adjustment 19/20 (matches=20) between 399 and 405
+Iteration 408/451: camera=14ms, odom(quality=20/89, kfs=80)=43ms, slam=116ms, rmse=0.000001m
+[ WARN] (2026-11-27 18:14:11.322) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 0/20 (matches=26) between -1 and 409" (guess=xyz=-0.044628,0.134962,0.196102 rpy=-0.088304,0.030266,0.071688)
+[ WARN] (2026-11-27 18:14:11.323) OdometryF2M.cpp:325::computeTransform() Failed to find a transformation with the provided guess (xyz=-0.044628,0.134962,0.196102 rpy=-0.088304,0.030266,0.071688), trying again without a guess.
+[ WARN] (2026-11-27 18:14:11.395) OdometryF2M.cpp:652::computeTransform() Trial with no guess succeeded!
+[ WARN] (2026-11-27 18:14:11.421) Rtabmap.cpp:3177::process() Rejected loop closure 399 -> 406: Not enough inliers 16/20 (matches=28) between 399 and 406
+Iteration 409/451: camera=9ms, odom(quality=25/78, kfs=81)=118ms, slam=22ms, rmse=0.116068m
+[ WARN] (2026-11-27 18:14:11.477) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 19/20 (matches=78) between -1 and 410" (guess=xyz=0.084888,-0.072234,-0.142776 rpy=-0.019186,-0.056121,0.016500)
+[ WARN] (2026-11-27 18:14:11.477) OdometryF2M.cpp:325::computeTransform() Failed to find a transformation with the provided guess (xyz=0.084888,-0.072234,-0.142776 rpy=-0.019186,-0.056121,0.016500), trying again without a guess.
+[ WARN] (2026-11-27 18:14:11.519) OdometryF2M.cpp:632::computeTransform() Trial with no guess still fail.
+[ WARN] (2026-11-27 18:14:11.519) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 18/20 (matches=43) between -1 and 410" (guess=xyz=0.084888,-0.072234,-0.142776 rpy=-0.019186,-0.056121,0.016500)
+[ WARN] (2026-11-27 18:14:11.520) main.cpp:314::main() Odometry is reset (high variance (9999.000000 >=9999 detected). Increment map id!
+[ERROR] (2026-11-27 18:14:11.539) Rtabmap.cpp:1416::process() RGB-D SLAM mode is enabled, memory is incremental but no odometry is provided. Image 410 is ignored!
+Iteration 410/451: camera=10ms, odom(quality=18/91, kfs=81)=85ms, slam=11ms
+Iteration 411/451: camera=18ms, odom(quality=20/109, kfs=82)=74ms, slam=164ms, rmse=0.094989m *
+[ WARN] (2026-11-27 18:14:11.849) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 19/20 (matches=71) between -1 and 412" (guess=xyz=-0.001526,0.014737,0.019904 rpy=0.001844,0.003197,-0.005845)
+[ WARN] (2026-11-27 18:14:11.850) OdometryF2M.cpp:325::computeTransform() Failed to find a transformation with the provided guess (xyz=-0.001526,0.014737,0.019904 rpy=0.001844,0.003197,-0.005845), trying again without a guess.
+[ WARN] (2026-11-27 18:14:11.893) OdometryF2M.cpp:632::computeTransform() Trial with no guess still fail.
+[ WARN] (2026-11-27 18:14:11.893) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 17/20 (matches=38) between -1 and 412" (guess=xyz=-0.001526,0.014737,0.019904 rpy=0.001844,0.003197,-0.005845)
+[ WARN] (2026-11-27 18:14:11.894) main.cpp:314::main() Odometry is reset (high variance (9999.000000 >=9999 detected). Increment map id!
+[ERROR] (2026-11-27 18:14:11.911) Rtabmap.cpp:1416::process() RGB-D SLAM mode is enabled, memory is incremental but no odometry is provided. Image 412 is ignored!
+Iteration 412/451: camera=10ms, odom(quality=17/82, kfs=82)=87ms, slam=9ms
+[ WARN] (2026-11-27 18:14:12.168) Rtabmap.cpp:3177::process() Rejected loop closure 402 -> 408: Not enough inliers 8/20 (matches=89) between 402 and 408
+Iteration 413/451: camera=14ms, odom(quality=24/476, kfs=83)=65ms, slam=180ms, rmse=0.000000m
+[ WARN] (2026-11-27 18:14:12.312) Rtabmap.cpp:3177::process() Rejected loop closure 404 -> 409: Not enough inliers 15/20 (matches=39) between 404 and 409
+Iteration 414/451: camera=9ms, odom(quality=28/899, kfs=84)=56ms, slam=76ms, rmse=0.130023m
+[ WARN] (2026-11-27 18:14:12.378) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 10/20 (matches=180) between -1 and 415" (guess=xyz=0.061732,0.097820,-0.161496 rpy=-0.093142,-0.038082,0.079670)
+[ WARN] (2026-11-27 18:14:12.379) OdometryF2M.cpp:325::computeTransform() Failed to find a transformation with the provided guess (xyz=0.061732,0.097820,-0.161496 rpy=-0.093142,-0.038082,0.079670), trying again without a guess.
+[ WARN] (2026-11-27 18:14:12.441) OdometryF2M.cpp:632::computeTransform() Trial with no guess still fail.
+[ WARN] (2026-11-27 18:14:12.441) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 11/20 (matches=209) between -1 and 415" (guess=xyz=0.061732,0.097820,-0.161496 rpy=-0.093142,-0.038082,0.079670)
+[ WARN] (2026-11-27 18:14:12.443) main.cpp:314::main() Odometry is reset (high variance (9999.000000 >=9999 detected). Increment map id!
+[ERROR] (2026-11-27 18:14:12.459) Rtabmap.cpp:1416::process() RGB-D SLAM mode is enabled, memory is incremental but no odometry is provided. Image 415 is ignored!
+Iteration 415/451: camera=10ms, odom(quality=11/738, kfs=84)=115ms, slam=9ms
+[ WARN] (2026-11-27 18:14:12.518) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 6/20 (matches=98) between -1 and 416" (guess=xyz=0.116787,0.185059,-0.305522 rpy=-0.176208,-0.072044,0.150721)
+[ WARN] (2026-11-27 18:14:12.518) OdometryF2M.cpp:325::computeTransform() Failed to find a transformation with the provided guess (xyz=0.116787,0.185059,-0.305522 rpy=-0.176208,-0.072044,0.150721), trying again without a guess.
+[ WARN] (2026-11-27 18:14:12.574) OdometryF2M.cpp:632::computeTransform() Trial with no guess still fail.
+[ WARN] (2026-11-27 18:14:12.574) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 12/20 (matches=131) between -1 and 416" (guess=xyz=0.116787,0.185059,-0.305522 rpy=-0.176208,-0.072044,0.150721)
+[ WARN] (2026-11-27 18:14:12.575) main.cpp:314::main() Odometry is reset (high variance (9999.000000 >=9999 detected). Increment map id!
+[ERROR] (2026-11-27 18:14:12.577) Rtabmap.cpp:1416::process() RGB-D SLAM mode is enabled, memory is incremental but no odometry is provided. Image 416 is ignored!
+Iteration 416/451: camera=14ms, odom(quality=12/387, kfs=84)=100ms, slam=1ms
+[ WARN] (2026-11-27 18:14:12.633) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 0/20 (matches=64) between -1 and 417" (guess=xyz=0.171458,0.271690,-0.448546 rpy=-0.258696,-0.105770,0.221278)
+[ WARN] (2026-11-27 18:14:12.634) OdometryF2M.cpp:325::computeTransform() Failed to find a transformation with the provided guess (xyz=0.171458,0.271690,-0.448546 rpy=-0.258696,-0.105770,0.221278), trying again without a guess.
+[ WARN] (2026-11-27 18:14:12.702) OdometryF2M.cpp:632::computeTransform() Trial with no guess still fail.
+[ WARN] (2026-11-27 18:14:12.702) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 11/20 (matches=205) between -1 and 417" (guess=xyz=0.171458,0.271690,-0.448546 rpy=-0.258696,-0.105770,0.221278)
+[ WARN] (2026-11-27 18:14:12.704) main.cpp:314::main() Odometry is reset (high variance (9999.000000 >=9999 detected). Increment map id!
+[ERROR] (2026-11-27 18:14:12.705) Rtabmap.cpp:1416::process() RGB-D SLAM mode is enabled, memory is incremental but no odometry is provided. Image 417 is ignored!
+Iteration 417/451: camera=9ms, odom(quality=11/728, kfs=84)=117ms, slam=1ms
+[ WARN] (2026-11-27 18:14:12.766) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 0/20 (matches=42) between -1 and 418" (guess=xyz=0.233668,0.370267,-0.611292 rpy=-0.352559,-0.144146,0.301564)
+[ WARN] (2026-11-27 18:14:12.767) OdometryF2M.cpp:325::computeTransform() Failed to find a transformation with the provided guess (xyz=0.233668,0.370267,-0.611292 rpy=-0.352559,-0.144146,0.301564), trying again without a guess.
+[ WARN] (2026-11-27 18:14:12.839) OdometryF2M.cpp:632::computeTransform() Trial with no guess still fail.
+[ WARN] (2026-11-27 18:14:12.839) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 15/20 (matches=206) between -1 and 418" (guess=xyz=0.233668,0.370267,-0.611292 rpy=-0.352559,-0.144146,0.301564)
+[ WARN] (2026-11-27 18:14:12.842) main.cpp:314::main() Odometry is reset (high variance (9999.000000 >=9999 detected). Increment map id!
+[ERROR] (2026-11-27 18:14:12.843) Rtabmap.cpp:1416::process() RGB-D SLAM mode is enabled, memory is incremental but no odometry is provided. Image 418 is ignored!
+Iteration 418/451: camera=9ms, odom(quality=15/768, kfs=84)=126ms, slam=1ms
+[ WARN] (2026-11-27 18:14:12.904) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 0/20 (matches=22) between -1 and 419" (guess=xyz=0.350905,0.556039,-0.917991 rpy=-0.529446,-0.216468,0.452866)
+[ WARN] (2026-11-27 18:14:12.904) OdometryF2M.cpp:325::computeTransform() Failed to find a transformation with the provided guess (xyz=0.350905,0.556039,-0.917991 rpy=-0.529446,-0.216468,0.452866), trying again without a guess.
+[ WARN] (2026-11-27 18:14:12.977) OdometryF2M.cpp:632::computeTransform() Trial with no guess still fail.
+[ WARN] (2026-11-27 18:14:12.977) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 12/20 (matches=187) between -1 and 419" (guess=xyz=0.350905,0.556039,-0.917991 rpy=-0.529446,-0.216468,0.452866)
+[ WARN] (2026-11-27 18:14:12.980) main.cpp:314::main() Odometry is reset (high variance (9999.000000 >=9999 detected). Increment map id!
+[ERROR] (2026-11-27 18:14:12.981) Rtabmap.cpp:1416::process() RGB-D SLAM mode is enabled, memory is incremental but no odometry is provided. Image 419 is ignored!
+Iteration 419/451: camera=9ms, odom(quality=12/734, kfs=84)=127ms, slam=2ms
+[ WARN] (2026-11-27 18:14:13.018) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 0/20 (matches=11) between -1 and 420" (guess=xyz=0.404975,0.641718,-1.059442 rpy=-0.611027,-0.249823,0.522648)
+[ WARN] (2026-11-27 18:14:13.019) OdometryF2M.cpp:325::computeTransform() Failed to find a transformation with the provided guess (xyz=0.404975,0.641718,-1.059442 rpy=-0.611027,-0.249823,0.522648), trying again without a guess.
+[ WARN] (2026-11-27 18:14:13.089) OdometryF2M.cpp:632::computeTransform() Trial with no guess still fail.
+[ WARN] (2026-11-27 18:14:13.089) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 12/20 (matches=215) between -1 and 420" (guess=xyz=0.404975,0.641718,-1.059442 rpy=-0.611027,-0.249823,0.522648)
+[ WARN] (2026-11-27 18:14:13.092) main.cpp:314::main() Odometry is reset (high variance (9999.000000 >=9999 detected). Increment map id!
+[ERROR] (2026-11-27 18:14:13.093) Rtabmap.cpp:1416::process() RGB-D SLAM mode is enabled, memory is incremental but no odometry is provided. Image 420 is ignored!
+Iteration 420/451: camera=11ms, odom(quality=12/766, kfs=84)=98ms, slam=1ms
+[ WARN] (2026-11-27 18:14:13.127) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 0/20 (matches=9) between -1 and 421" (guess=xyz=0.460282,0.729357,-1.204130 rpy=-0.694475,-0.283941,0.594025)
+[ WARN] (2026-11-27 18:14:13.127) OdometryF2M.cpp:325::computeTransform() Failed to find a transformation with the provided guess (xyz=0.460282,0.729357,-1.204130 rpy=-0.694475,-0.283941,0.594025), trying again without a guess.
+[ WARN] (2026-11-27 18:14:13.232) OdometryF2M.cpp:652::computeTransform() Trial with no guess succeeded!
+[ WARN] (2026-11-27 18:14:13.400) Rtabmap.cpp:3177::process() Rejected loop closure 408 -> 410: Not enough inliers 16/20 (matches=106) between 408 and 410
+Iteration 421/451: camera=9ms, odom(quality=21/754, kfs=85)=138ms, slam=162ms, rmse=0.000000m
+[ WARN] (2026-11-27 18:14:13.555) Rtabmap.cpp:3177::process() Rejected loop closure 408 -> 411: Not enough inliers 19/20 (matches=116) between 408 and 411
+Iteration 422/451: camera=9ms, odom(quality=37/887, kfs=86)=59ms, slam=85ms, rmse=0.101688m
+[ WARN] (2026-11-27 18:14:13.712) Rtabmap.cpp:3177::process() Rejected loop closure 408 -> 412: Not enough inliers 14/20 (matches=117) between 408 and 412
+Iteration 423/451: camera=10ms, odom(quality=43/905, kfs=87)=65ms, slam=80ms, rmse=0.118075m
+[ WARN] (2026-11-27 18:14:13.871) Rtabmap.cpp:3177::process() Rejected loop closure 408 -> 413: Not enough inliers 19/20 (matches=122) between 408 and 413
+Iteration 424/451: camera=10ms, odom(quality=29/895, kfs=88)=63ms, slam=85ms, rmse=0.153630m
+[ WARN] (2026-11-27 18:14:14.032) Rtabmap.cpp:3177::process() Rejected loop closure 408 -> 414: Not enough inliers 14/20 (matches=119) between 408 and 414
+Iteration 425/451: camera=9ms, odom(quality=34/892, kfs=89)=61ms, slam=89ms, rmse=0.166995m
+[ WARN] (2026-11-27 18:14:14.103) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 10/20 (matches=216) between -1 and 426" (guess=xyz=0.052928,-0.026442,-0.127615 rpy=0.087352,-0.043982,-0.088988)
+[ WARN] (2026-11-27 18:14:14.104) OdometryF2M.cpp:325::computeTransform() Failed to find a transformation with the provided guess (xyz=0.052928,-0.026442,-0.127615 rpy=0.087352,-0.043982,-0.088988), trying again without a guess.
+[ WARN] (2026-11-27 18:14:14.203) OdometryF2M.cpp:652::computeTransform() Trial with no guess succeeded!
+Iteration 426/451: camera=11ms, odom(quality=41/623, kfs=90)=160ms, slam=104ms, rmse=0.097279m *
+[ WARN] (2026-11-27 18:14:14.523) Rtabmap.cpp:3177::process() Rejected loop closure 408 -> 416: Not enough inliers 8/20 (matches=105) between 408 and 416
+Iteration 427/451: camera=9ms, odom(quality=41/896, kfs=91)=60ms, slam=145ms, rmse=0.097030m
+Iteration 428/451: camera=10ms, odom(quality=65/606, kfs=92)=70ms, slam=125ms, rmse=0.102756m *
+[ WARN] (2026-11-27 18:14:14.942) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 418 <-> 407) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.077265 (edge 405->407, type=1, abs error=0.102548 m, stddev=0.033324). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:14:14.942) Rtabmap.cpp:4140::process() Loop closure 418->407 rejected!
+[ WARN] (2026-11-27 18:14:14.942) Rtabmap.cpp:4140::process() Loop closure 418->405 rejected!
+Iteration 429/451: camera=10ms, odom(quality=67/901, kfs=93)=70ms, slam=130ms, rmse=0.102609m
+Iteration 430/451: camera=12ms, odom(quality=58/683, kfs=94)=70ms, slam=125ms, rmse=0.106413m
+[ WARN] (2026-11-27 18:14:15.374) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 420 <-> 407) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 4.214745 (edge 405->419, type=2, abs error=0.173876 m, stddev=0.041254). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:14:15.374) Rtabmap.cpp:4140::process() Loop closure 420->407 rejected!
+[ WARN] (2026-11-27 18:14:15.374) Rtabmap.cpp:4140::process() Loop closure 420->405 rejected!
+Iteration 431/451: camera=10ms, odom(quality=55/872, kfs=95)=72ms, slam=140ms, rmse=0.103888m
+Iteration 432/451: camera=9ms, odom(quality=81/893, kfs=96)=66ms, slam=179ms, rmse=0.109289m
+[ WARN] (2026-11-27 18:14:15.846) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 422 <-> 405) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.202859 (edge 405->421, type=2, abs error=0.119798 m, stddev=0.037404). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:14:15.846) Rtabmap.cpp:4140::process() Loop closure 422->405 rejected!
+[ WARN] (2026-11-27 18:14:15.846) Rtabmap.cpp:4140::process() Loop closure 422->407 rejected!
+Iteration 433/451: camera=9ms, odom(quality=68/885, kfs=97)=68ms, slam=138ms, rmse=0.107062m
+Iteration 434/451: camera=9ms, odom(quality=63/891, kfs=98)=59ms, slam=224ms, rmse=0.105190m
+Iteration 435/451: camera=13ms, odom(quality=46/712, kfs=99)=82ms, slam=133ms, rmse=0.101895m
+[ WARN] (2026-11-27 18:14:16.621) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 425 <-> 407) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.309232 (edge 415->425, type=2, abs error=0.081350 m, stddev=0.024583). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:14:16.621) Rtabmap.cpp:4140::process() Loop closure 425->407 rejected!
+[ WARN] (2026-11-27 18:14:16.621) Rtabmap.cpp:4140::process() Loop closure 425->415 rejected!
+Iteration 436/451: camera=9ms, odom(quality=69/891, kfs=100)=60ms, slam=181ms, rmse=0.102044m
+Iteration 437/451: camera=9ms, odom(quality=57/895, kfs=101)=74ms, slam=182ms, rmse=0.100518m
+[ WARN] (2026-11-27 18:14:17.182) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 427 <-> 417) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.351225 (edge 405->427, type=2, abs error=0.133221 m, stddev=0.039753). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:14:17.182) Rtabmap.cpp:4140::process() Loop closure 427->417 rejected!
+[ WARN] (2026-11-27 18:14:17.182) Rtabmap.cpp:4140::process() Loop closure 427->405 rejected!
+Iteration 438/451: camera=12ms, odom(quality=55/896, kfs=102)=66ms, slam=215ms, rmse=0.098838m
+Iteration 439/451: camera=11ms, odom(quality=53/891, kfs=103)=61ms, slam=195ms, rmse=0.097535m
+Iteration 440/451: camera=10ms, odom(quality=54/894, kfs=104)=68ms, slam=145ms, rmse=0.096844m
+[ WARN] (2026-11-27 18:14:17.884) Rtabmap.cpp:4055::process() Rejecting all added loop closures (1, first is 430 <-> 407) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.120510 (edge 407->424, type=2, abs error=0.084598 m, stddev=0.027110). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:14:17.884) Rtabmap.cpp:4140::process() Loop closure 430->407 rejected!
+Iteration 441/451: camera=9ms, odom(quality=47/910, kfs=105)=63ms, slam=135ms, rmse=0.099194m
+Iteration 442/451: camera=9ms, odom(quality=69/920, kfs=106)=68ms, slam=170ms, rmse=0.102660m
+[ WARN] (2026-11-27 18:14:18.427) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 432 <-> 408) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.246092 (edge 417->432, type=2, abs error=0.113149 m, stddev=0.034857). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:14:18.427) Rtabmap.cpp:4140::process() Loop closure 432->408 rejected!
+[ WARN] (2026-11-27 18:14:18.427) Rtabmap.cpp:4140::process() Loop closure 432->417 rejected!
+Iteration 443/451: camera=10ms, odom(quality=49/899, kfs=107)=67ms, slam=216ms, rmse=0.103798m
+[ WARN] (2026-11-27 18:14:18.705) Rtabmap.cpp:4055::process() Rejecting all added loop closures (1, first is 433 <-> 415) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 4.140235 (edge 415->433, type=2, abs error=0.209047 m, stddev=0.050492). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:14:18.705) Rtabmap.cpp:4140::process() Loop closure 433->415 rejected!
+Iteration 444/451: camera=10ms, odom(quality=64/905, kfs=108)=76ms, slam=191ms, rmse=0.105734m
+[ WARN] (2026-11-27 18:14:19.089) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 434 <-> 417) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.339700 (edge 407->424, type=2, abs error=0.090541 m, stddev=0.027110). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:14:19.089) Rtabmap.cpp:4140::process() Loop closure 434->417 rejected!
+[ WARN] (2026-11-27 18:14:19.089) Rtabmap.cpp:4140::process() Loop closure 434->407 rejected!
+Iteration 445/451: camera=13ms, odom(quality=51/892, kfs=109)=80ms, slam=289ms, rmse=0.105031m
+[ WARN] (2026-11-27 18:14:19.408) Rtabmap.cpp:4055::process() Rejecting all added loop closures (3, first is 435 <-> 419) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.238574 (edge 407->435, type=2, abs error=0.099975 m, stddev=0.030870). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:14:19.408) Rtabmap.cpp:4140::process() Loop closure 435->419 rejected!
+[ WARN] (2026-11-27 18:14:19.408) Rtabmap.cpp:4140::process() Loop closure 435->407 rejected!
+[ WARN] (2026-11-27 18:14:19.408) Rtabmap.cpp:4140::process() Loop closure 435->408 rejected!
+Iteration 446/451: camera=12ms, odom(quality=57/600, kfs=110)=79ms, slam=228ms, rmse=0.104326m
+Iteration 447/451: camera=13ms, odom(quality=61/894, kfs=111)=87ms, slam=268ms, rmse=0.097933m
+[ WARN] (2026-11-27 18:14:20.132) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 437 <-> 424) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.133148 (edge 424->437, type=2, abs error=0.053284 m, stddev=0.017007). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:14:20.132) Rtabmap.cpp:4140::process() Loop closure 437->424 rejected!
+[ WARN] (2026-11-27 18:14:20.132) Rtabmap.cpp:4140::process() Loop closure 437->407 rejected!
+Iteration 448/451: camera=16ms, odom(quality=63/899, kfs=112)=89ms, slam=246ms, rmse=0.097983m
+[ WARN] (2026-11-27 18:14:20.492) Rtabmap.cpp:4055::process() Rejecting all added loop closures (2, first is 438 <-> 427) in this iteration because a wrong loop closure has been detected after graph optimization, resulting in a maximum graph error ratio of 3.579487 (edge 407->424, type=2, abs error=0.097041 m, stddev=0.027110). The maximum error ratio parameter "RGBD/OptimizeMaxError" is 3.000000 of std deviation.
+[ WARN] (2026-11-27 18:14:20.492) Rtabmap.cpp:4140::process() Loop closure 438->427 rejected!
+[ WARN] (2026-11-27 18:14:20.492) Rtabmap.cpp:4140::process() Loop closure 438->407 rejected!
+Iteration 449/451: camera=13ms, odom(quality=53/893, kfs=113)=82ms, slam=264ms, rmse=0.098887m
+Iteration 450/451: camera=11ms, odom(quality=74/897, kfs=114)=85ms, slam=207ms, rmse=0.094438m
+Iteration 451/451: camera=10ms, odom(quality=81/835, kfs=115)=90ms, slam=197ms, rmse=0.091300m
+Total time=139.181394s
+Saving trajectory...
+[ERROR] (2026-11-27 18:14:21.365) Graph.cpp:93::exportPoses() When exporting poses to format 1 (RGBD-SLAM), stamps and poses maps should have the same size! stamps=440 poses=36
+Saving /output/allframes/fr3_nostructure_texture_far/rtabmap_poses.txt... failed!
+   translational_rmse=   0.091300 m
+   rotational_rmse=      62.793427 deg
+Saving rtabmap database (with all statistics) to "/output/allframes/fr3_nostructure_texture_far/rtabmap.db"
+Do:
+ $ rtabmap-databaseViewer /output/allframes/fr3_nostructure_texture_far/rtabmap.db
+

@@ -1,0 +1,4 @@
+Teilkarten (map_id): 2 -> Odometrie-Resets: 1
+Knoten gesamt: 15, davon Hauptkarte (Teilkarten [0, 1]): 15
+Posen in rtabmap_poses.txt: 15, behalten: 15
+Sequenzdauer: 15.6 s, abgedeckt durch Hauptkarte: 15.1 s (97 %)

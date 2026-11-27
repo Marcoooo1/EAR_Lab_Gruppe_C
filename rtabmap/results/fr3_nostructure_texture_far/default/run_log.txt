@@ -1,0 +1,510 @@
+Paths:
+   Dataset name:    rgbd_dataset_freiburg3_nostructure_texture_far
+   Dataset path:    /data/rgbd_dataset_freiburg3_nostructure_texture_far
+   RGB path:        /data/rgbd_dataset_freiburg3_nostructure_texture_far/rgb_sync
+   Depth path:      /data/rgbd_dataset_freiburg3_nostructure_texture_far/depth_sync
+   Output:          /output/default/fr3_nostructure_texture_far
+   Output name:     rtabmap
+   Skip frames:     0
+   Max time diff:   0.020000
+   groundtruth.txt: /data/rgbd_dataset_freiburg3_nostructure_texture_far/groundtruth.txt
+Parameters:
+   Rtabmap/PublishRAMUsage=true
+   Rtabmap/WorkingDirectory=/output/default/fr3_nostructure_texture_far
+RTAB-Map version: 0.24.2
+[ WARN] (2026-11-27 18:11:30.165) CameraModel.cpp:287::load() Missing "distorsion_coefficients" field in "/data/rgbd_dataset_freiburg3_nostructure_texture_far/rtabmap_calib.yaml"
+[ WARN] (2026-11-27 18:11:30.166) CameraModel.cpp:308::load() Missing "distortion_model" field in "/data/rgbd_dataset_freiburg3_nostructure_texture_far/rtabmap_calib.yaml"
+[ WARN] (2026-11-27 18:11:30.166) CameraModel.cpp:324::load() Missing "rectification_matrix" field in "/data/rgbd_dataset_freiburg3_nostructure_texture_far/rtabmap_calib.yaml"
+[ WARN] (2026-11-27 18:11:30.166) CameraModel.cpp:340::load() Missing "projection_matrix" field in "/data/rgbd_dataset_freiburg3_nostructure_texture_far/rtabmap_calib.yaml"
+[ WARN] (2026-11-27 18:11:30.166) CameraImages.cpp:409::init() Using local transform from calibration file (xyz=0.000000,0.000000,0.000000 rpy=-1.570796,-0.000000,-1.570796) instead of the parameter one (xyz=0.000000,0.000000,0.000000 rpy=-1.570796,-0.000000,-1.570796).
+[ WARN] (2026-11-27 18:11:30.183) CameraImages.cpp:687::readPoses() 447/451 valid poses of 451 stamps
+Processing 451 images...
+Iteration 1/451: camera=10ms, odom(quality=0/957, kfs=1)=24ms, slam=17ms
+Iteration 2/451: camera=8ms, odom(quality=576/876, kfs=1)=60ms, slam=0ms
+Iteration 3/451: camera=8ms, odom(quality=580/957, kfs=1)=38ms, slam=0ms
+Iteration 4/451: camera=9ms, odom(quality=652/967, kfs=1)=38ms, slam=0ms
+Iteration 5/451: camera=8ms, odom(quality=652/965, kfs=1)=44ms, slam=0ms
+Iteration 6/451: camera=8ms, odom(quality=631/961, kfs=1)=41ms, slam=0ms
+Iteration 7/451: camera=9ms, odom(quality=579/956, kfs=1)=40ms, slam=0ms
+Iteration 8/451: camera=8ms, odom(quality=619/961, kfs=1)=42ms, slam=0ms
+Iteration 9/451: camera=8ms, odom(quality=621/958, kfs=1)=40ms, slam=0ms
+Iteration 10/451: camera=8ms, odom(quality=633/952, kfs=1)=43ms, slam=0ms
+Iteration 11/451: camera=8ms, odom(quality=613/949, kfs=1)=39ms, slam=0ms
+Iteration 12/451: camera=8ms, odom(quality=630/954, kfs=1)=40ms, slam=0ms
+Iteration 13/451: camera=8ms, odom(quality=644/953, kfs=1)=40ms, slam=0ms
+Iteration 14/451: camera=8ms, odom(quality=619/947, kfs=1)=38ms, slam=0ms
+Iteration 15/451: camera=8ms, odom(quality=581/951, kfs=1)=38ms, slam=0ms
+Iteration 16/451: camera=8ms, odom(quality=602/942, kfs=1)=39ms, slam=0ms
+Iteration 17/451: camera=8ms, odom(quality=618/952, kfs=1)=42ms, slam=0ms
+Iteration 18/451: camera=9ms, odom(quality=612/953, kfs=1)=39ms, slam=0ms
+Iteration 19/451: camera=8ms, odom(quality=602/947, kfs=1)=38ms, slam=0ms
+Iteration 20/451: camera=9ms, odom(quality=602/955, kfs=1)=46ms, slam=0ms
+Iteration 21/451: camera=8ms, odom(quality=566/948, kfs=1)=42ms, slam=0ms
+Iteration 22/451: camera=9ms, odom(quality=590/954, kfs=1)=41ms, slam=0ms
+Iteration 23/451: camera=9ms, odom(quality=613/947, kfs=1)=40ms, slam=0ms
+Iteration 24/451: camera=8ms, odom(quality=602/948, kfs=1)=39ms, slam=0ms
+Iteration 25/451: camera=8ms, odom(quality=613/947, kfs=1)=42ms, slam=0ms
+Iteration 26/451: camera=9ms, odom(quality=627/946, kfs=1)=40ms, slam=0ms
+Iteration 27/451: camera=9ms, odom(quality=630/944, kfs=1)=42ms, slam=0ms
+Iteration 28/451: camera=8ms, odom(quality=615/953, kfs=1)=39ms, slam=0ms
+Iteration 29/451: camera=9ms, odom(quality=610/946, kfs=1)=43ms, slam=0ms
+Iteration 30/451: camera=9ms, odom(quality=608/939, kfs=1)=42ms, slam=0ms
+Iteration 31/451: camera=8ms, odom(quality=592/944, kfs=1)=45ms, slam=17ms
+Iteration 32/451: camera=9ms, odom(quality=588/949, kfs=1)=40ms, slam=0ms
+Iteration 33/451: camera=8ms, odom(quality=628/943, kfs=1)=41ms, slam=0ms
+Iteration 34/451: camera=9ms, odom(quality=610/948, kfs=1)=44ms, slam=0ms
+Iteration 35/451: camera=9ms, odom(quality=605/952, kfs=1)=40ms, slam=0ms
+Iteration 36/451: camera=9ms, odom(quality=636/939, kfs=1)=38ms, slam=0ms
+Iteration 37/451: camera=9ms, odom(quality=605/947, kfs=1)=39ms, slam=0ms
+Iteration 38/451: camera=9ms, odom(quality=593/943, kfs=1)=36ms, slam=0ms
+Iteration 39/451: camera=8ms, odom(quality=625/939, kfs=1)=41ms, slam=0ms
+Iteration 40/451: camera=8ms, odom(quality=586/943, kfs=1)=38ms, slam=0ms
+Iteration 41/451: camera=8ms, odom(quality=578/946, kfs=1)=39ms, slam=0ms
+Iteration 42/451: camera=8ms, odom(quality=551/939, kfs=1)=39ms, slam=0ms
+Iteration 43/451: camera=8ms, odom(quality=571/939, kfs=1)=42ms, slam=0ms
+Iteration 44/451: camera=9ms, odom(quality=580/945, kfs=1)=39ms, slam=0ms
+Iteration 45/451: camera=8ms, odom(quality=577/939, kfs=1)=41ms, slam=0ms
+Iteration 46/451: camera=9ms, odom(quality=578/948, kfs=1)=39ms, slam=0ms
+Iteration 47/451: camera=9ms, odom(quality=579/947, kfs=1)=43ms, slam=0ms
+Iteration 48/451: camera=10ms, odom(quality=524/948, kfs=1)=38ms, slam=0ms
+Iteration 49/451: camera=9ms, odom(quality=534/949, kfs=1)=45ms, slam=0ms
+Iteration 50/451: camera=8ms, odom(quality=591/958, kfs=1)=40ms, slam=0ms
+Iteration 51/451: camera=8ms, odom(quality=582/951, kfs=1)=36ms, slam=0ms
+Iteration 52/451: camera=9ms, odom(quality=557/946, kfs=1)=36ms, slam=0ms
+Iteration 53/451: camera=9ms, odom(quality=553/951, kfs=1)=43ms, slam=0ms
+Iteration 54/451: camera=9ms, odom(quality=593/949, kfs=1)=38ms, slam=0ms
+Iteration 55/451: camera=8ms, odom(quality=560/957, kfs=1)=40ms, slam=0ms
+Iteration 56/451: camera=8ms, odom(quality=550/941, kfs=1)=38ms, slam=0ms
+Iteration 57/451: camera=8ms, odom(quality=484/946, kfs=1)=40ms, slam=0ms
+Iteration 58/451: camera=9ms, odom(quality=573/954, kfs=1)=39ms, slam=0ms
+Iteration 59/451: camera=9ms, odom(quality=561/955, kfs=1)=49ms, slam=0ms
+Iteration 60/451: camera=9ms, odom(quality=535/949, kfs=1)=35ms, slam=0ms
+Iteration 61/451: camera=8ms, odom(quality=529/957, kfs=1)=38ms, slam=18ms, rmse=0.000000m
+Iteration 62/451: camera=9ms, odom(quality=473/942, kfs=1)=47ms, slam=0ms, rmse=0.000000m
+Iteration 63/451: camera=9ms, odom(quality=541/959, kfs=1)=43ms, slam=0ms, rmse=0.000000m
+Iteration 64/451: camera=9ms, odom(quality=511/961, kfs=1)=44ms, slam=0ms, rmse=0.000000m
+Iteration 65/451: camera=9ms, odom(quality=470/965, kfs=1)=50ms, slam=0ms, rmse=0.000000m
+Iteration 66/451: camera=10ms, odom(quality=508/969, kfs=1)=40ms, slam=0ms, rmse=0.000000m
+Iteration 67/451: camera=9ms, odom(quality=506/965, kfs=1)=46ms, slam=0ms, rmse=0.000000m
+Iteration 68/451: camera=9ms, odom(quality=501/968, kfs=1)=41ms, slam=0ms, rmse=0.000000m
+Iteration 69/451: camera=8ms, odom(quality=519/954, kfs=1)=46ms, slam=0ms, rmse=0.000000m
+Iteration 70/451: camera=10ms, odom(quality=501/970, kfs=1)=46ms, slam=0ms, rmse=0.000000m
+Iteration 71/451: camera=9ms, odom(quality=513/968, kfs=1)=40ms, slam=0ms, rmse=0.000000m
+Iteration 72/451: camera=8ms, odom(quality=471/961, kfs=1)=39ms, slam=0ms, rmse=0.000000m
+Iteration 73/451: camera=8ms, odom(quality=482/962, kfs=1)=110ms, slam=0ms, rmse=0.000000m
+Iteration 74/451: camera=12ms, odom(quality=472/959, kfs=1)=57ms, slam=0ms, rmse=0.000000m
+Iteration 75/451: camera=10ms, odom(quality=470/963, kfs=1)=54ms, slam=0ms, rmse=0.000000m
+Iteration 76/451: camera=10ms, odom(quality=453/959, kfs=1)=38ms, slam=0ms, rmse=0.000000m
+Iteration 77/451: camera=9ms, odom(quality=461/953, kfs=1)=38ms, slam=0ms, rmse=0.000000m
+Iteration 78/451: camera=9ms, odom(quality=438/958, kfs=1)=35ms, slam=0ms, rmse=0.000000m
+Iteration 79/451: camera=8ms, odom(quality=474/951, kfs=1)=37ms, slam=0ms, rmse=0.000000m
+Iteration 80/451: camera=9ms, odom(quality=429/961, kfs=1)=36ms, slam=0ms, rmse=0.000000m
+Iteration 81/451: camera=8ms, odom(quality=450/951, kfs=1)=37ms, slam=0ms, rmse=0.000000m
+Iteration 82/451: camera=10ms, odom(quality=351/941, kfs=1)=32ms, slam=0ms, rmse=0.000000m
+Iteration 83/451: camera=8ms, odom(quality=396/957, kfs=1)=37ms, slam=0ms, rmse=0.000000m
+Iteration 84/451: camera=9ms, odom(quality=428/961, kfs=1)=36ms, slam=0ms, rmse=0.000000m
+Iteration 85/451: camera=8ms, odom(quality=361/946, kfs=1)=33ms, slam=0ms, rmse=0.000000m
+Iteration 86/451: camera=8ms, odom(quality=368/963, kfs=1)=33ms, slam=0ms, rmse=0.000000m
+Iteration 87/451: camera=9ms, odom(quality=392/958, kfs=1)=34ms, slam=0ms, rmse=0.000000m
+Iteration 88/451: camera=9ms, odom(quality=388/952, kfs=1)=31ms, slam=0ms, rmse=0.000000m
+Iteration 89/451: camera=8ms, odom(quality=338/957, kfs=1)=34ms, slam=0ms, rmse=0.000000m
+Iteration 90/451: camera=8ms, odom(quality=310/973, kfs=1)=31ms, slam=0ms, rmse=0.000000m
+Iteration 91/451: camera=8ms, odom(quality=327/955, kfs=1)=33ms, slam=16ms, rmse=0.027225m
+Iteration 92/451: camera=8ms, odom(quality=326/962, kfs=1)=32ms, slam=0ms, rmse=0.027225m
+Iteration 93/451: camera=9ms, odom(quality=300/958, kfs=1)=34ms, slam=0ms, rmse=0.027225m
+Iteration 94/451: camera=9ms, odom(quality=314/972, kfs=1)=31ms, slam=0ms, rmse=0.027225m
+Iteration 95/451: camera=8ms, odom(quality=284/972, kfs=2)=33ms, slam=0ms, rmse=0.027225m
+Iteration 96/451: camera=8ms, odom(quality=523/958, kfs=2)=45ms, slam=0ms, rmse=0.027225m
+Iteration 97/451: camera=9ms, odom(quality=424/959, kfs=2)=49ms, slam=0ms, rmse=0.027225m
+Iteration 98/451: camera=8ms, odom(quality=536/964, kfs=2)=47ms, slam=0ms, rmse=0.027225m
+Iteration 99/451: camera=9ms, odom(quality=512/963, kfs=2)=44ms, slam=0ms, rmse=0.027225m
+Iteration 100/451: camera=8ms, odom(quality=491/956, kfs=2)=46ms, slam=0ms, rmse=0.027225m
+Iteration 101/451: camera=8ms, odom(quality=468/946, kfs=2)=45ms, slam=0ms, rmse=0.027225m
+Iteration 102/451: camera=8ms, odom(quality=506/956, kfs=2)=62ms, slam=0ms, rmse=0.027225m
+Iteration 103/451: camera=9ms, odom(quality=496/957, kfs=2)=48ms, slam=0ms, rmse=0.027225m
+Iteration 104/451: camera=9ms, odom(quality=506/958, kfs=2)=98ms, slam=0ms, rmse=0.027225m
+Iteration 105/451: camera=8ms, odom(quality=428/940, kfs=2)=43ms, slam=0ms, rmse=0.027225m
+Iteration 106/451: camera=8ms, odom(quality=489/955, kfs=2)=41ms, slam=0ms, rmse=0.027225m
+Iteration 107/451: camera=8ms, odom(quality=474/952, kfs=2)=45ms, slam=0ms, rmse=0.027225m
+Iteration 108/451: camera=9ms, odom(quality=458/951, kfs=2)=41ms, slam=0ms, rmse=0.027225m
+Iteration 109/451: camera=8ms, odom(quality=462/950, kfs=2)=40ms, slam=0ms, rmse=0.027225m
+Iteration 110/451: camera=9ms, odom(quality=423/951, kfs=2)=42ms, slam=0ms, rmse=0.027225m
+Iteration 111/451: camera=8ms, odom(quality=462/949, kfs=2)=41ms, slam=0ms, rmse=0.027225m
+Iteration 112/451: camera=8ms, odom(quality=403/948, kfs=2)=38ms, slam=0ms, rmse=0.027225m
+Iteration 113/451: camera=9ms, odom(quality=430/949, kfs=2)=38ms, slam=0ms, rmse=0.027225m
+Iteration 114/451: camera=8ms, odom(quality=380/953, kfs=2)=38ms, slam=0ms, rmse=0.027225m
+Iteration 115/451: camera=8ms, odom(quality=365/943, kfs=2)=38ms, slam=0ms, rmse=0.027225m
+Iteration 116/451: camera=9ms, odom(quality=382/958, kfs=2)=37ms, slam=0ms, rmse=0.027225m
+Iteration 117/451: camera=8ms, odom(quality=346/952, kfs=2)=40ms, slam=0ms, rmse=0.027225m
+Iteration 118/451: camera=9ms, odom(quality=403/960, kfs=2)=37ms, slam=0ms, rmse=0.027225m
+Iteration 119/451: camera=8ms, odom(quality=357/949, kfs=2)=38ms, slam=0ms, rmse=0.027225m
+Iteration 120/451: camera=8ms, odom(quality=316/951, kfs=2)=36ms, slam=0ms, rmse=0.027225m
+Iteration 121/451: camera=8ms, odom(quality=258/970, kfs=3)=46ms, slam=19ms, rmse=0.035060m
+Iteration 122/451: camera=8ms, odom(quality=377/974, kfs=3)=42ms, slam=0ms, rmse=0.035060m
+Iteration 123/451: camera=8ms, odom(quality=255/960, kfs=4)=47ms, slam=0ms, rmse=0.035060m
+Iteration 124/451: camera=9ms, odom(quality=380/970, kfs=4)=44ms, slam=0ms, rmse=0.035060m
+Iteration 125/451: camera=9ms, odom(quality=391/962, kfs=4)=48ms, slam=0ms, rmse=0.035060m
+Iteration 126/451: camera=9ms, odom(quality=383/957, kfs=4)=47ms, slam=0ms, rmse=0.035060m
+Iteration 127/451: camera=8ms, odom(quality=334/965, kfs=4)=45ms, slam=0ms, rmse=0.035060m
+Iteration 128/451: camera=9ms, odom(quality=343/965, kfs=4)=46ms, slam=0ms, rmse=0.035060m
+Iteration 129/451: camera=9ms, odom(quality=330/968, kfs=4)=47ms, slam=0ms, rmse=0.035060m
+Iteration 130/451: camera=8ms, odom(quality=359/968, kfs=4)=44ms, slam=0ms, rmse=0.035060m
+Iteration 131/451: camera=8ms, odom(quality=335/976, kfs=4)=45ms, slam=0ms, rmse=0.035060m
+Iteration 132/451: camera=8ms, odom(quality=312/974, kfs=4)=43ms, slam=0ms, rmse=0.035060m
+Iteration 133/451: camera=9ms, odom(quality=322/971, kfs=4)=45ms, slam=0ms, rmse=0.035060m
+Iteration 134/451: camera=9ms, odom(quality=292/964, kfs=4)=45ms, slam=0ms, rmse=0.035060m
+Iteration 135/451: camera=9ms, odom(quality=301/968, kfs=4)=42ms, slam=0ms, rmse=0.035060m
+Iteration 136/451: camera=9ms, odom(quality=268/973, kfs=5)=44ms, slam=0ms, rmse=0.035060m
+Iteration 137/451: camera=9ms, odom(quality=443/966, kfs=5)=48ms, slam=0ms, rmse=0.035060m
+Iteration 138/451: camera=8ms, odom(quality=422/968, kfs=5)=45ms, slam=0ms, rmse=0.035060m
+Iteration 139/451: camera=9ms, odom(quality=465/979, kfs=5)=102ms, slam=0ms, rmse=0.035060m
+Iteration 140/451: camera=10ms, odom(quality=443/983, kfs=5)=57ms, slam=0ms, rmse=0.035060m
+Iteration 141/451: camera=9ms, odom(quality=401/964, kfs=5)=49ms, slam=0ms, rmse=0.035060m
+Iteration 142/451: camera=8ms, odom(quality=406/970, kfs=5)=49ms, slam=0ms, rmse=0.035060m
+Iteration 143/451: camera=8ms, odom(quality=351/963, kfs=5)=50ms, slam=0ms, rmse=0.035060m
+Iteration 144/451: camera=8ms, odom(quality=396/967, kfs=5)=47ms, slam=0ms, rmse=0.035060m
+Iteration 145/451: camera=8ms, odom(quality=346/957, kfs=5)=51ms, slam=0ms, rmse=0.035060m
+Iteration 146/451: camera=8ms, odom(quality=403/961, kfs=5)=50ms, slam=0ms, rmse=0.035060m
+Iteration 147/451: camera=8ms, odom(quality=400/965, kfs=5)=50ms, slam=0ms, rmse=0.035060m
+Iteration 148/451: camera=10ms, odom(quality=382/953, kfs=5)=46ms, slam=0ms, rmse=0.035060m
+Iteration 149/451: camera=8ms, odom(quality=405/963, kfs=5)=48ms, slam=0ms, rmse=0.035060m
+Iteration 150/451: camera=9ms, odom(quality=374/964, kfs=5)=50ms, slam=0ms, rmse=0.035060m
+Iteration 151/451: camera=12ms, odom(quality=316/943, kfs=5)=56ms, slam=23ms, rmse=0.040185m
+Iteration 152/451: camera=9ms, odom(quality=377/955, kfs=5)=44ms, slam=0ms, rmse=0.040185m
+Iteration 153/451: camera=9ms, odom(quality=375/955, kfs=5)=46ms, slam=0ms, rmse=0.040185m
+Iteration 154/451: camera=8ms, odom(quality=312/945, kfs=5)=49ms, slam=0ms, rmse=0.040185m
+Iteration 155/451: camera=9ms, odom(quality=384/956, kfs=5)=45ms, slam=0ms, rmse=0.040185m
+Iteration 156/451: camera=9ms, odom(quality=303/950, kfs=5)=42ms, slam=0ms, rmse=0.040185m
+Iteration 157/451: camera=8ms, odom(quality=323/947, kfs=5)=46ms, slam=0ms, rmse=0.040185m
+Iteration 158/451: camera=8ms, odom(quality=318/958, kfs=5)=46ms, slam=0ms, rmse=0.040185m
+Iteration 159/451: camera=9ms, odom(quality=150/947, kfs=6)=56ms, slam=0ms, rmse=0.040185m
+Iteration 160/451: camera=9ms, odom(quality=233/955, kfs=7)=52ms, slam=0ms, rmse=0.040185m
+Iteration 161/451: camera=8ms, odom(quality=310/970, kfs=7)=50ms, slam=0ms, rmse=0.040185m
+Iteration 162/451: camera=8ms, odom(quality=303/965, kfs=7)=47ms, slam=0ms, rmse=0.040185m
+Iteration 163/451: camera=8ms, odom(quality=321/961, kfs=7)=45ms, slam=0ms, rmse=0.040185m
+Iteration 164/451: camera=9ms, odom(quality=301/956, kfs=7)=49ms, slam=0ms, rmse=0.040185m
+Iteration 165/451: camera=9ms, odom(quality=389/946, kfs=7)=62ms, slam=0ms, rmse=0.040185m
+Iteration 166/451: camera=10ms, odom(quality=335/968, kfs=7)=54ms, slam=0ms, rmse=0.040185m
+Iteration 167/451: camera=8ms, odom(quality=317/953, kfs=7)=45ms, slam=0ms, rmse=0.040185m
+Iteration 168/451: camera=8ms, odom(quality=317/960, kfs=7)=43ms, slam=0ms, rmse=0.040185m
+Iteration 169/451: camera=8ms, odom(quality=358/954, kfs=7)=42ms, slam=0ms, rmse=0.040185m
+Iteration 170/451: camera=8ms, odom(quality=343/955, kfs=7)=43ms, slam=0ms, rmse=0.040185m
+Iteration 171/451: camera=8ms, odom(quality=344/960, kfs=7)=43ms, slam=0ms, rmse=0.040185m
+Iteration 172/451: camera=9ms, odom(quality=336/946, kfs=7)=46ms, slam=0ms, rmse=0.040185m
+Iteration 173/451: camera=8ms, odom(quality=295/964, kfs=7)=43ms, slam=0ms, rmse=0.040185m
+Iteration 174/451: camera=8ms, odom(quality=371/948, kfs=7)=43ms, slam=0ms, rmse=0.040185m
+Iteration 175/451: camera=9ms, odom(quality=344/951, kfs=7)=50ms, slam=0ms, rmse=0.040185m
+Iteration 176/451: camera=8ms, odom(quality=325/976, kfs=7)=44ms, slam=0ms, rmse=0.040185m
+Iteration 177/451: camera=8ms, odom(quality=273/947, kfs=8)=47ms, slam=0ms, rmse=0.040185m
+Iteration 178/451: camera=8ms, odom(quality=405/946, kfs=8)=43ms, slam=23ms, rmse=0.041933m
+Iteration 179/451: camera=9ms, odom(quality=362/969, kfs=8)=41ms, slam=0ms, rmse=0.041933m
+Iteration 180/451: camera=8ms, odom(quality=422/936, kfs=8)=43ms, slam=0ms, rmse=0.041933m
+Iteration 181/451: camera=9ms, odom(quality=401/945, kfs=8)=47ms, slam=0ms, rmse=0.041933m
+Iteration 182/451: camera=8ms, odom(quality=310/967, kfs=8)=40ms, slam=0ms, rmse=0.041933m
+Iteration 183/451: camera=8ms, odom(quality=374/944, kfs=8)=43ms, slam=0ms, rmse=0.041933m
+Iteration 184/451: camera=8ms, odom(quality=415/946, kfs=8)=45ms, slam=0ms, rmse=0.041933m
+Iteration 185/451: camera=8ms, odom(quality=336/958, kfs=8)=40ms, slam=0ms, rmse=0.041933m
+Iteration 186/451: camera=8ms, odom(quality=361/946, kfs=8)=42ms, slam=0ms, rmse=0.041933m
+Iteration 187/451: camera=9ms, odom(quality=370/957, kfs=8)=39ms, slam=0ms, rmse=0.041933m
+Iteration 188/451: camera=8ms, odom(quality=380/946, kfs=8)=40ms, slam=0ms, rmse=0.041933m
+Iteration 189/451: camera=8ms, odom(quality=335/938, kfs=8)=38ms, slam=0ms, rmse=0.041933m
+Iteration 190/451: camera=8ms, odom(quality=274/959, kfs=9)=40ms, slam=0ms, rmse=0.041933m
+Iteration 191/451: camera=10ms, odom(quality=314/939, kfs=9)=44ms, slam=0ms, rmse=0.041933m
+Iteration 192/451: camera=9ms, odom(quality=444/953, kfs=9)=46ms, slam=0ms, rmse=0.041933m
+Iteration 193/451: camera=8ms, odom(quality=443/939, kfs=9)=48ms, slam=0ms, rmse=0.041933m
+Iteration 194/451: camera=8ms, odom(quality=380/948, kfs=9)=47ms, slam=0ms, rmse=0.041933m
+Iteration 195/451: camera=9ms, odom(quality=411/942, kfs=9)=47ms, slam=0ms, rmse=0.041933m
+Iteration 196/451: camera=8ms, odom(quality=424/945, kfs=9)=48ms, slam=0ms, rmse=0.041933m
+Iteration 197/451: camera=9ms, odom(quality=426/941, kfs=9)=48ms, slam=0ms, rmse=0.041933m
+Iteration 198/451: camera=8ms, odom(quality=433/951, kfs=9)=80ms, slam=0ms, rmse=0.041933m
+Iteration 199/451: camera=12ms, odom(quality=418/956, kfs=9)=53ms, slam=0ms, rmse=0.041933m
+Iteration 200/451: camera=9ms, odom(quality=419/949, kfs=9)=48ms, slam=0ms, rmse=0.041933m
+Iteration 201/451: camera=8ms, odom(quality=259/949, kfs=10)=45ms, slam=0ms, rmse=0.041933m
+Iteration 202/451: camera=8ms, odom(quality=319/939, kfs=10)=45ms, slam=0ms, rmse=0.041933m
+Iteration 203/451: camera=9ms, odom(quality=293/946, kfs=10)=42ms, slam=0ms, rmse=0.041933m
+Iteration 204/451: camera=8ms, odom(quality=241/939, kfs=11)=47ms, slam=0ms, rmse=0.041933m
+Iteration 205/451: camera=8ms, odom(quality=365/937, kfs=11)=45ms, slam=0ms, rmse=0.041933m
+Iteration 206/451: camera=8ms, odom(quality=339/937, kfs=11)=43ms, slam=0ms, rmse=0.041933m
+Iteration 207/451: camera=9ms, odom(quality=310/944, kfs=11)=42ms, slam=25ms, rmse=0.027937m
+Iteration 208/451: camera=9ms, odom(quality=354/933, kfs=11)=47ms, slam=0ms, rmse=0.027937m
+Iteration 209/451: camera=9ms, odom(quality=334/943, kfs=11)=44ms, slam=0ms, rmse=0.027937m
+Iteration 210/451: camera=8ms, odom(quality=337/948, kfs=11)=44ms, slam=0ms, rmse=0.027937m
+Iteration 211/451: camera=9ms, odom(quality=339/947, kfs=11)=57ms, slam=0ms, rmse=0.027937m
+Iteration 212/451: camera=9ms, odom(quality=303/936, kfs=11)=52ms, slam=0ms, rmse=0.027937m
+Iteration 213/451: camera=8ms, odom(quality=334/943, kfs=11)=46ms, slam=0ms, rmse=0.027937m
+Iteration 214/451: camera=8ms, odom(quality=258/944, kfs=12)=48ms, slam=0ms, rmse=0.027937m
+Iteration 215/451: camera=9ms, odom(quality=384/942, kfs=12)=49ms, slam=0ms, rmse=0.027937m
+Iteration 216/451: camera=8ms, odom(quality=339/942, kfs=12)=48ms, slam=0ms, rmse=0.027937m
+Iteration 217/451: camera=9ms, odom(quality=306/952, kfs=12)=46ms, slam=0ms, rmse=0.027937m
+Iteration 218/451: camera=9ms, odom(quality=321/951, kfs=12)=45ms, slam=0ms, rmse=0.027937m
+Iteration 219/451: camera=8ms, odom(quality=330/942, kfs=12)=48ms, slam=0ms, rmse=0.027937m
+Iteration 220/451: camera=9ms, odom(quality=329/956, kfs=12)=47ms, slam=0ms, rmse=0.027937m
+Iteration 221/451: camera=8ms, odom(quality=297/947, kfs=12)=50ms, slam=0ms, rmse=0.027937m
+Iteration 222/451: camera=10ms, odom(quality=315/951, kfs=12)=45ms, slam=0ms, rmse=0.027937m
+Iteration 223/451: camera=8ms, odom(quality=303/944, kfs=12)=44ms, slam=0ms, rmse=0.027937m
+Iteration 224/451: camera=9ms, odom(quality=311/956, kfs=12)=50ms, slam=0ms, rmse=0.027937m
+Iteration 225/451: camera=9ms, odom(quality=320/947, kfs=12)=49ms, slam=0ms, rmse=0.027937m
+Iteration 226/451: camera=8ms, odom(quality=316/951, kfs=12)=45ms, slam=0ms, rmse=0.027937m
+Iteration 227/451: camera=9ms, odom(quality=302/943, kfs=12)=43ms, slam=0ms, rmse=0.027937m
+Iteration 228/451: camera=8ms, odom(quality=295/946, kfs=12)=45ms, slam=0ms, rmse=0.027937m
+Iteration 229/451: camera=9ms, odom(quality=287/947, kfs=12)=44ms, slam=0ms, rmse=0.027937m
+Iteration 230/451: camera=8ms, odom(quality=304/943, kfs=12)=40ms, slam=0ms, rmse=0.027937m
+Iteration 231/451: camera=9ms, odom(quality=275/935, kfs=13)=46ms, slam=0ms, rmse=0.027937m
+Iteration 232/451: camera=8ms, odom(quality=407/939, kfs=13)=47ms, slam=0ms, rmse=0.027937m
+Iteration 233/451: camera=9ms, odom(quality=424/946, kfs=13)=50ms, slam=0ms, rmse=0.027937m
+Iteration 234/451: camera=8ms, odom(quality=366/929, kfs=13)=44ms, slam=0ms, rmse=0.027937m
+Iteration 235/451: camera=8ms, odom(quality=274/931, kfs=14)=49ms, slam=24ms, rmse=0.034329m
+Iteration 236/451: camera=8ms, odom(quality=317/921, kfs=14)=42ms, slam=0ms, rmse=0.034329m
+Iteration 237/451: camera=8ms, odom(quality=378/922, kfs=14)=45ms, slam=0ms, rmse=0.034329m
+Iteration 238/451: camera=8ms, odom(quality=347/921, kfs=14)=45ms, slam=0ms, rmse=0.034329m
+Iteration 239/451: camera=8ms, odom(quality=329/921, kfs=14)=45ms, slam=0ms, rmse=0.034329m
+Iteration 240/451: camera=8ms, odom(quality=347/919, kfs=14)=48ms, slam=0ms, rmse=0.034329m
+Iteration 241/451: camera=8ms, odom(quality=323/914, kfs=14)=47ms, slam=0ms, rmse=0.034329m
+Iteration 242/451: camera=8ms, odom(quality=340/915, kfs=14)=44ms, slam=0ms, rmse=0.034329m
+Iteration 243/451: camera=9ms, odom(quality=329/909, kfs=14)=45ms, slam=0ms, rmse=0.034329m
+Iteration 244/451: camera=8ms, odom(quality=299/916, kfs=14)=41ms, slam=0ms, rmse=0.034329m
+Iteration 245/451: camera=8ms, odom(quality=262/834, kfs=14)=41ms, slam=0ms, rmse=0.034329m
+Iteration 246/451: camera=8ms, odom(quality=272/891, kfs=14)=44ms, slam=0ms, rmse=0.034329m
+Iteration 247/451: camera=9ms, odom(quality=287/891, kfs=14)=44ms, slam=0ms, rmse=0.034329m
+Iteration 248/451: camera=8ms, odom(quality=278/904, kfs=14)=39ms, slam=0ms, rmse=0.034329m
+Iteration 249/451: camera=8ms, odom(quality=278/897, kfs=14)=51ms, slam=0ms, rmse=0.034329m
+Iteration 250/451: camera=9ms, odom(quality=255/905, kfs=15)=53ms, slam=0ms, rmse=0.034329m
+Iteration 251/451: camera=8ms, odom(quality=459/912, kfs=15)=59ms, slam=0ms, rmse=0.034329m
+Iteration 252/451: camera=8ms, odom(quality=419/857, kfs=15)=47ms, slam=0ms, rmse=0.034329m
+Iteration 253/451: camera=8ms, odom(quality=329/905, kfs=15)=45ms, slam=0ms, rmse=0.034329m
+Iteration 254/451: camera=8ms, odom(quality=408/903, kfs=15)=52ms, slam=0ms, rmse=0.034329m
+Iteration 255/451: camera=8ms, odom(quality=388/830, kfs=15)=61ms, slam=0ms, rmse=0.034329m
+Iteration 256/451: camera=9ms, odom(quality=383/853, kfs=15)=51ms, slam=0ms, rmse=0.034329m
+Iteration 257/451: camera=9ms, odom(quality=439/910, kfs=15)=54ms, slam=0ms, rmse=0.034329m
+Iteration 258/451: camera=8ms, odom(quality=401/885, kfs=15)=52ms, slam=0ms, rmse=0.034329m
+Iteration 259/451: camera=8ms, odom(quality=352/906, kfs=15)=46ms, slam=0ms, rmse=0.034329m
+Iteration 260/451: camera=8ms, odom(quality=363/908, kfs=15)=50ms, slam=0ms, rmse=0.034329m
+Iteration 261/451: camera=8ms, odom(quality=372/862, kfs=15)=48ms, slam=0ms, rmse=0.034329m
+Iteration 262/451: camera=9ms, odom(quality=292/911, kfs=15)=47ms, slam=0ms, rmse=0.034329m
+Iteration 263/451: camera=8ms, odom(quality=367/857, kfs=15)=45ms, slam=0ms, rmse=0.034329m
+Iteration 264/451: camera=8ms, odom(quality=428/881, kfs=15)=48ms, slam=25ms, rmse=0.032701m
+Iteration 265/451: camera=10ms, odom(quality=361/809, kfs=15)=45ms, slam=0ms, rmse=0.032701m
+Iteration 266/451: camera=9ms, odom(quality=354/799, kfs=15)=43ms, slam=0ms, rmse=0.032701m
+Iteration 267/451: camera=9ms, odom(quality=341/784, kfs=15)=39ms, slam=0ms, rmse=0.032701m
+Iteration 268/451: camera=8ms, odom(quality=297/787, kfs=15)=41ms, slam=0ms, rmse=0.032701m
+Iteration 269/451: camera=8ms, odom(quality=293/801, kfs=15)=40ms, slam=0ms, rmse=0.032701m
+Iteration 270/451: camera=9ms, odom(quality=309/777, kfs=15)=41ms, slam=0ms, rmse=0.032701m
+Iteration 271/451: camera=9ms, odom(quality=323/777, kfs=15)=38ms, slam=0ms, rmse=0.032701m
+Iteration 272/451: camera=10ms, odom(quality=238/822, kfs=16)=46ms, slam=0ms, rmse=0.032701m
+Iteration 273/451: camera=8ms, odom(quality=292/726, kfs=16)=40ms, slam=0ms, rmse=0.032701m
+Iteration 274/451: camera=9ms, odom(quality=276/774, kfs=16)=44ms, slam=0ms, rmse=0.032701m
+Iteration 275/451: camera=9ms, odom(quality=211/801, kfs=17)=44ms, slam=0ms, rmse=0.032701m
+Iteration 276/451: camera=9ms, odom(quality=219/719, kfs=17)=42ms, slam=0ms, rmse=0.032701m
+Iteration 277/451: camera=8ms, odom(quality=229/708, kfs=17)=39ms, slam=0ms, rmse=0.032701m
+Iteration 278/451: camera=8ms, odom(quality=228/734, kfs=17)=45ms, slam=0ms, rmse=0.032701m
+Iteration 279/451: camera=8ms, odom(quality=202/667, kfs=17)=39ms, slam=0ms, rmse=0.032701m
+Iteration 280/451: camera=8ms, odom(quality=230/619, kfs=17)=39ms, slam=0ms, rmse=0.032701m
+Iteration 281/451: camera=8ms, odom(quality=209/706, kfs=18)=41ms, slam=0ms, rmse=0.032701m
+Iteration 282/451: camera=8ms, odom(quality=267/602, kfs=18)=40ms, slam=0ms, rmse=0.032701m
+Iteration 283/451: camera=8ms, odom(quality=294/617, kfs=18)=38ms, slam=0ms, rmse=0.032701m
+Iteration 284/451: camera=8ms, odom(quality=182/611, kfs=19)=41ms, slam=0ms, rmse=0.032701m
+Iteration 285/451: camera=8ms, odom(quality=161/765, kfs=20)=53ms, slam=0ms, rmse=0.032701m
+Iteration 286/451: camera=8ms, odom(quality=190/606, kfs=20)=41ms, slam=0ms, rmse=0.032701m
+Iteration 287/451: camera=7ms, odom(quality=174/735, kfs=21)=54ms, slam=0ms, rmse=0.032701m
+Iteration 288/451: camera=9ms, odom(quality=148/634, kfs=22)=51ms, slam=0ms, rmse=0.032701m
+Iteration 289/451: camera=9ms, odom(quality=226/586, kfs=22)=38ms, slam=0ms, rmse=0.032701m
+Iteration 290/451: camera=8ms, odom(quality=220/734, kfs=23)=48ms, slam=0ms, rmse=0.032701m
+Iteration 291/451: camera=8ms, odom(quality=162/578, kfs=24)=41ms, slam=0ms, rmse=0.032701m
+Iteration 292/451: camera=8ms, odom(quality=212/559, kfs=24)=41ms, slam=0ms, rmse=0.032701m
+Iteration 293/451: camera=8ms, odom(quality=238/525, kfs=24)=35ms, slam=26ms, rmse=0.035562m
+Iteration 294/451: camera=8ms, odom(quality=194/619, kfs=24)=41ms, slam=0ms, rmse=0.035562m
+Iteration 295/451: camera=9ms, odom(quality=248/547, kfs=24)=39ms, slam=0ms, rmse=0.035562m
+Iteration 296/451: camera=8ms, odom(quality=208/595, kfs=24)=37ms, slam=0ms, rmse=0.035562m
+Iteration 297/451: camera=9ms, odom(quality=258/552, kfs=24)=40ms, slam=0ms, rmse=0.035562m
+Iteration 298/451: camera=8ms, odom(quality=235/600, kfs=24)=37ms, slam=0ms, rmse=0.035562m
+Iteration 299/451: camera=9ms, odom(quality=241/591, kfs=24)=39ms, slam=0ms, rmse=0.035562m
+Iteration 300/451: camera=8ms, odom(quality=238/579, kfs=24)=38ms, slam=0ms, rmse=0.035562m
+Iteration 301/451: camera=8ms, odom(quality=235/596, kfs=24)=40ms, slam=0ms, rmse=0.035562m
+Iteration 302/451: camera=10ms, odom(quality=210/619, kfs=24)=41ms, slam=0ms, rmse=0.035562m
+Iteration 303/451: camera=8ms, odom(quality=222/558, kfs=24)=38ms, slam=0ms, rmse=0.035562m
+Iteration 304/451: camera=8ms, odom(quality=200/622, kfs=24)=44ms, slam=0ms, rmse=0.035562m
+Iteration 305/451: camera=8ms, odom(quality=249/565, kfs=24)=38ms, slam=0ms, rmse=0.035562m
+Iteration 306/451: camera=8ms, odom(quality=195/721, kfs=25)=44ms, slam=0ms, rmse=0.035562m
+Iteration 307/451: camera=9ms, odom(quality=242/594, kfs=25)=40ms, slam=0ms, rmse=0.035562m
+Iteration 308/451: camera=9ms, odom(quality=232/553, kfs=25)=38ms, slam=0ms, rmse=0.035562m
+Iteration 309/451: camera=9ms, odom(quality=225/575, kfs=25)=41ms, slam=0ms, rmse=0.035562m
+Iteration 310/451: camera=8ms, odom(quality=217/573, kfs=25)=40ms, slam=0ms, rmse=0.035562m
+Iteration 311/451: camera=9ms, odom(quality=216/555, kfs=25)=39ms, slam=0ms, rmse=0.035562m
+Iteration 312/451: camera=8ms, odom(quality=232/607, kfs=25)=39ms, slam=0ms, rmse=0.035562m
+Iteration 313/451: camera=9ms, odom(quality=232/596, kfs=25)=40ms, slam=0ms, rmse=0.035562m
+Iteration 314/451: camera=8ms, odom(quality=209/576, kfs=25)=38ms, slam=0ms, rmse=0.035562m
+Iteration 315/451: camera=8ms, odom(quality=176/523, kfs=25)=39ms, slam=0ms, rmse=0.035562m
+Iteration 316/451: camera=8ms, odom(quality=158/580, kfs=26)=44ms, slam=0ms, rmse=0.035562m
+Iteration 317/451: camera=8ms, odom(quality=212/523, kfs=26)=40ms, slam=0ms, rmse=0.035562m
+Iteration 318/451: camera=8ms, odom(quality=217/522, kfs=26)=36ms, slam=0ms, rmse=0.035562m
+Iteration 319/451: camera=9ms, odom(quality=186/552, kfs=26)=41ms, slam=0ms, rmse=0.035562m
+Iteration 320/451: camera=8ms, odom(quality=195/499, kfs=26)=37ms, slam=0ms, rmse=0.035562m
+Iteration 321/451: camera=8ms, odom(quality=202/493, kfs=26)=38ms, slam=0ms, rmse=0.035562m
+Iteration 322/451: camera=8ms, odom(quality=188/478, kfs=26)=33ms, slam=0ms, rmse=0.035562m
+Iteration 323/451: camera=8ms, odom(quality=189/471, kfs=26)=35ms, slam=24ms, rmse=0.035344m
+Iteration 324/451: camera=8ms, odom(quality=213/554, kfs=26)=35ms, slam=0ms, rmse=0.035344m
+Iteration 325/451: camera=8ms, odom(quality=183/498, kfs=26)=33ms, slam=0ms, rmse=0.035344m
+Iteration 326/451: camera=8ms, odom(quality=200/522, kfs=26)=31ms, slam=0ms, rmse=0.035344m
+Iteration 327/451: camera=8ms, odom(quality=170/510, kfs=26)=32ms, slam=0ms, rmse=0.035344m
+Iteration 328/451: camera=7ms, odom(quality=191/496, kfs=26)=32ms, slam=0ms, rmse=0.035344m
+Iteration 329/451: camera=9ms, odom(quality=186/501, kfs=26)=591ms, slam=0ms, rmse=0.035344m
+Iteration 330/451: camera=9ms, odom(quality=157/466, kfs=26)=33ms, slam=0ms, rmse=0.035344m
+Iteration 331/451: camera=8ms, odom(quality=169/498, kfs=26)=32ms, slam=0ms, rmse=0.035344m
+Iteration 332/451: camera=8ms, odom(quality=156/499, kfs=26)=31ms, slam=0ms, rmse=0.035344m
+Iteration 333/451: camera=8ms, odom(quality=154/498, kfs=26)=31ms, slam=0ms, rmse=0.035344m
+[ WARN] (2026-11-27 18:11:48.884) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 0/20 (matches=58) between -1 and 334" (guess=xyz=-0.010145,-0.009993,-0.097694 rpy=-0.095889,-0.049322,-0.094740)
+[ WARN] (2026-11-27 18:11:48.884) OdometryF2M.cpp:325::computeTransform() Failed to find a transformation with the provided guess (xyz=-0.010145,-0.009993,-0.097694 rpy=-0.095889,-0.049322,-0.094740), trying again without a guess.
+[ WARN] (2026-11-27 18:11:48.930) OdometryF2M.cpp:652::computeTransform() Trial with no guess succeeded!
+Iteration 334/451: camera=8ms, odom(quality=156/437, kfs=26)=81ms, slam=0ms, rmse=0.035344m
+Iteration 335/451: camera=8ms, odom(quality=146/477, kfs=27)=32ms, slam=0ms, rmse=0.035344m
+Iteration 336/451: camera=8ms, odom(quality=222/455, kfs=27)=34ms, slam=0ms, rmse=0.035344m
+Iteration 337/451: camera=8ms, odom(quality=206/479, kfs=27)=34ms, slam=0ms, rmse=0.035344m
+Iteration 338/451: camera=8ms, odom(quality=196/466, kfs=27)=32ms, slam=0ms, rmse=0.035344m
+Iteration 339/451: camera=8ms, odom(quality=222/492, kfs=27)=33ms, slam=0ms, rmse=0.035344m
+Iteration 340/451: camera=8ms, odom(quality=161/445, kfs=27)=29ms, slam=0ms, rmse=0.035344m
+Iteration 341/451: camera=8ms, odom(quality=205/435, kfs=27)=32ms, slam=0ms, rmse=0.035344m
+Iteration 342/451: camera=9ms, odom(quality=180/430, kfs=27)=31ms, slam=0ms, rmse=0.035344m
+Iteration 343/451: camera=8ms, odom(quality=173/482, kfs=27)=30ms, slam=0ms, rmse=0.035344m
+Iteration 344/451: camera=8ms, odom(quality=182/483, kfs=27)=28ms, slam=0ms, rmse=0.035344m
+Iteration 345/451: camera=8ms, odom(quality=189/458, kfs=27)=30ms, slam=0ms, rmse=0.035344m
+Iteration 346/451: camera=8ms, odom(quality=180/460, kfs=27)=31ms, slam=0ms, rmse=0.035344m
+Iteration 347/451: camera=8ms, odom(quality=141/434, kfs=28)=34ms, slam=0ms, rmse=0.035344m
+Iteration 348/451: camera=8ms, odom(quality=172/446, kfs=28)=31ms, slam=0ms, rmse=0.035344m
+Iteration 349/451: camera=8ms, odom(quality=161/436, kfs=28)=33ms, slam=0ms, rmse=0.035344m
+Iteration 350/451: camera=8ms, odom(quality=184/439, kfs=28)=31ms, slam=0ms, rmse=0.035344m
+[ WARN] (2026-11-27 18:11:49.678) Rtabmap.cpp:3177::process() Rejected loop closure 1 -> 13: Not enough inliers 0/20 (matches=30) between 1 and 13
+Iteration 351/451: camera=8ms, odom(quality=142/441, kfs=29)=36ms, slam=53ms, rmse=0.034910m
+Iteration 352/451: camera=9ms, odom(quality=157/385, kfs=29)=33ms, slam=0ms, rmse=0.034910m
+Iteration 353/451: camera=8ms, odom(quality=134/493, kfs=30)=47ms, slam=0ms, rmse=0.034910m
+Iteration 354/451: camera=8ms, odom(quality=116/382, kfs=31)=36ms, slam=0ms, rmse=0.034910m
+Iteration 355/451: camera=8ms, odom(quality=136/378, kfs=32)=34ms, slam=0ms, rmse=0.034910m
+Iteration 356/451: camera=8ms, odom(quality=168/360, kfs=32)=29ms, slam=0ms, rmse=0.034910m
+Iteration 357/451: camera=9ms, odom(quality=129/453, kfs=33)=35ms, slam=0ms, rmse=0.034910m
+Iteration 358/451: camera=8ms, odom(quality=121/310, kfs=34)=30ms, slam=0ms, rmse=0.034910m
+Iteration 359/451: camera=8ms, odom(quality=124/307, kfs=35)=30ms, slam=0ms, rmse=0.034910m
+Iteration 360/451: camera=8ms, odom(quality=125/285, kfs=36)=29ms, slam=0ms, rmse=0.034910m
+Iteration 361/451: camera=7ms, odom(quality=110/342, kfs=37)=31ms, slam=0ms, rmse=0.034910m
+Iteration 362/451: camera=8ms, odom(quality=105/279, kfs=38)=29ms, slam=0ms, rmse=0.034910m
+Iteration 363/451: camera=8ms, odom(quality=100/249, kfs=39)=30ms, slam=0ms, rmse=0.034910m
+Iteration 364/451: camera=8ms, odom(quality=114/249, kfs=40)=28ms, slam=0ms, rmse=0.034910m
+Iteration 365/451: camera=9ms, odom(quality=109/249, kfs=41)=29ms, slam=0ms, rmse=0.034910m
+Iteration 366/451: camera=7ms, odom(quality=93/221, kfs=42)=32ms, slam=0ms, rmse=0.034910m
+Iteration 367/451: camera=8ms, odom(quality=83/205, kfs=43)=31ms, slam=0ms, rmse=0.034910m
+Iteration 368/451: camera=8ms, odom(quality=84/209, kfs=44)=29ms, slam=0ms, rmse=0.034910m
+Iteration 369/451: camera=8ms, odom(quality=78/194, kfs=45)=31ms, slam=0ms, rmse=0.034910m
+Iteration 370/451: camera=8ms, odom(quality=50/365, kfs=46)=39ms, slam=0ms, rmse=0.034910m
+Iteration 371/451: camera=8ms, odom(quality=46/142, kfs=47)=35ms, slam=0ms, rmse=0.034910m
+[ WARN] (2026-11-27 18:11:50.545) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 0/20 (matches=75) between -1 and 372" (guess=xyz=0.012561,-0.058432,-0.157384 rpy=-0.091710,-0.014938,-0.082581)
+[ WARN] (2026-11-27 18:11:50.546) OdometryF2M.cpp:325::computeTransform() Failed to find a transformation with the provided guess (xyz=0.012561,-0.058432,-0.157384 rpy=-0.091710,-0.014938,-0.082581), trying again without a guess.
+[ WARN] (2026-11-27 18:11:50.600) OdometryF2M.cpp:652::computeTransform() Trial with no guess succeeded!
+Iteration 372/451: camera=8ms, odom(quality=45/186, kfs=48)=86ms, slam=0ms, rmse=0.034910m
+Iteration 373/451: camera=8ms, odom(quality=47/177, kfs=49)=36ms, slam=0ms, rmse=0.034910m
+Iteration 374/451: camera=8ms, odom(quality=47/143, kfs=50)=36ms, slam=0ms, rmse=0.034910m
+Iteration 375/451: camera=8ms, odom(quality=41/159, kfs=51)=37ms, slam=0ms, rmse=0.034910m
+Iteration 376/451: camera=8ms, odom(quality=42/308, kfs=52)=43ms, slam=0ms, rmse=0.034910m
+Iteration 377/451: camera=9ms, odom(quality=39/161, kfs=53)=36ms, slam=0ms, rmse=0.034910m
+Iteration 378/451: camera=8ms, odom(quality=49/162, kfs=54)=35ms, slam=0ms, rmse=0.034910m
+Iteration 379/451: camera=8ms, odom(quality=27/177, kfs=55)=35ms, slam=0ms, rmse=0.034910m
+[ WARN] (2026-11-27 18:11:50.987) Rtabmap.cpp:3177::process() Rejected loop closure 1 -> 14: Not enough inliers 0/20 (matches=8) between 1 and 14
+Iteration 380/451: camera=9ms, odom(quality=31/132, kfs=56)=34ms, slam=24ms, rmse=0.061797m
+Iteration 381/451: camera=8ms, odom(quality=35/134, kfs=57)=35ms, slam=0ms, rmse=0.061797m
+Iteration 382/451: camera=9ms, odom(quality=43/122, kfs=58)=33ms, slam=0ms, rmse=0.061797m
+Iteration 383/451: camera=7ms, odom(quality=36/112, kfs=59)=33ms, slam=0ms, rmse=0.061797m
+Iteration 384/451: camera=8ms, odom(quality=43/134, kfs=60)=35ms, slam=0ms, rmse=0.061797m
+Iteration 385/451: camera=8ms, odom(quality=39/129, kfs=61)=34ms, slam=0ms, rmse=0.061797m
+Iteration 386/451: camera=8ms, odom(quality=27/107, kfs=62)=32ms, slam=0ms, rmse=0.061797m
+Iteration 387/451: camera=8ms, odom(quality=38/117, kfs=63)=33ms, slam=0ms, rmse=0.061797m
+Iteration 388/451: camera=8ms, odom(quality=40/141, kfs=64)=34ms, slam=0ms, rmse=0.061797m
+Iteration 389/451: camera=8ms, odom(quality=35/115, kfs=65)=33ms, slam=0ms, rmse=0.061797m
+Iteration 390/451: camera=8ms, odom(quality=42/181, kfs=66)=36ms, slam=0ms, rmse=0.061797m
+Iteration 391/451: camera=8ms, odom(quality=42/111, kfs=67)=27ms, slam=0ms, rmse=0.061797m
+Iteration 392/451: camera=8ms, odom(quality=49/113, kfs=68)=24ms, slam=0ms, rmse=0.061797m
+Iteration 393/451: camera=8ms, odom(quality=37/110, kfs=69)=28ms, slam=0ms, rmse=0.061797m
+Iteration 394/451: camera=8ms, odom(quality=28/292, kfs=70)=35ms, slam=0ms, rmse=0.061797m
+Iteration 395/451: camera=8ms, odom(quality=32/96, kfs=71)=27ms, slam=0ms, rmse=0.061797m
+Iteration 396/451: camera=8ms, odom(quality=39/134, kfs=72)=34ms, slam=0ms, rmse=0.061797m
+Iteration 397/451: camera=8ms, odom(quality=28/116, kfs=73)=33ms, slam=0ms, rmse=0.061797m
+Iteration 398/451: camera=8ms, odom(quality=42/169, kfs=74)=37ms, slam=0ms, rmse=0.061797m
+Iteration 399/451: camera=8ms, odom(quality=30/96, kfs=75)=29ms, slam=0ms, rmse=0.061797m
+Iteration 400/451: camera=8ms, odom(quality=25/195, kfs=76)=35ms, slam=0ms, rmse=0.061797m
+Iteration 401/451: camera=8ms, odom(quality=31/156, kfs=77)=34ms, slam=0ms, rmse=0.061797m
+Iteration 402/451: camera=8ms, odom(quality=35/343, kfs=78)=35ms, slam=0ms, rmse=0.061797m
+Iteration 403/451: camera=8ms, odom(quality=33/880, kfs=79)=41ms, slam=0ms, rmse=0.061797m
+Iteration 404/451: camera=8ms, odom(quality=22/190, kfs=80)=35ms, slam=0ms, rmse=0.061797m
+Iteration 405/451: camera=8ms, odom(quality=33/192, kfs=81)=37ms, slam=0ms, rmse=0.061797m
+Iteration 406/451: camera=8ms, odom(quality=20/149, kfs=82)=36ms, slam=0ms, rmse=0.061797m
+[ WARN] (2026-11-27 18:11:52.129) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 0/20 (matches=67) between -1 and 407" (guess=xyz=-0.034827,0.171519,0.170766 rpy=-0.100847,0.051332,0.075978)
+[ WARN] (2026-11-27 18:11:52.129) OdometryF2M.cpp:325::computeTransform() Failed to find a transformation with the provided guess (xyz=-0.034827,0.171519,0.170766 rpy=-0.100847,0.051332,0.075978), trying again without a guess.
+[ WARN] (2026-11-27 18:11:52.189) OdometryF2M.cpp:652::computeTransform() Trial with no guess succeeded!
+Iteration 407/451: camera=8ms, odom(quality=23/160, kfs=83)=91ms, slam=0ms, rmse=0.061797m
+[ WARN] (2026-11-27 18:11:52.229) OdometryF2M.cpp:642::computeTransform() Registration failed: "Too low inliers after bundle adjustment: 17<20" (guess=xyz=-0.024095,-0.102389,0.056971 rpy=-0.014727,0.025898,0.033830)
+[ WARN] (2026-11-27 18:11:52.229) OdometryF2M.cpp:325::computeTransform() Failed to find a transformation with the provided guess (xyz=-0.024095,-0.102389,0.056971 rpy=-0.014727,0.025898,0.033830), trying again without a guess.
+[ WARN] (2026-11-27 18:11:52.276) OdometryF2M.cpp:652::computeTransform() Trial with no guess succeeded!
+Iteration 408/451: camera=8ms, odom(quality=22/79, kfs=84)=77ms, slam=0ms, rmse=0.061797m
+Iteration 409/451: camera=8ms, odom(quality=21/88, kfs=85)=32ms, slam=0ms, rmse=0.061797m
+[ WARN] (2026-11-27 18:11:52.380) Rtabmap.cpp:3177::process() Rejected loop closure 3 -> 15: Not enough inliers 0/20 (matches=5) between 3 and 15
+Iteration 410/451: camera=8ms, odom(quality=24/108, kfs=86)=34ms, slam=22ms, rmse=0.080820m
+Iteration 411/451: camera=8ms, odom(quality=25/109, kfs=87)=31ms, slam=0ms, rmse=0.080820m
+[ WARN] (2026-11-27 18:11:52.461) OdometryF2M.cpp:642::computeTransform() Registration failed: "Too low inliers after bundle adjustment: 19<20" (guess=xyz=0.038263,-0.017567,-0.051304 rpy=0.001468,-0.027633,0.003181)
+[ WARN] (2026-11-27 18:11:52.462) OdometryF2M.cpp:325::computeTransform() Failed to find a transformation with the provided guess (xyz=0.038263,-0.017567,-0.051304 rpy=0.001468,-0.027633,0.003181), trying again without a guess.
+[ WARN] (2026-11-27 18:11:52.509) OdometryF2M.cpp:632::computeTransform() Trial with no guess still fail.
+[ WARN] (2026-11-27 18:11:52.509) OdometryF2M.cpp:642::computeTransform() Registration failed: "Too low inliers after bundle adjustment: 16<20" (guess=xyz=0.038263,-0.017567,-0.051304 rpy=0.001468,-0.027633,0.003181)
+[ WARN] (2026-11-27 18:11:52.510) main.cpp:314::main() Odometry is reset (high variance (9999.000000 >=9999 detected). Increment map id!
+Iteration 412/451: camera=7ms, odom(quality=16/82, kfs=87)=79ms, slam=0ms, rmse=0.080820m
+Iteration 413/451: camera=8ms, odom(quality=21/476, kfs=88)=40ms, slam=0ms, rmse=0.080820m
+Iteration 414/451: camera=8ms, odom(quality=33/899, kfs=89)=45ms, slam=0ms, rmse=0.080820m
+Iteration 415/451: camera=8ms, odom(quality=37/900, kfs=90)=49ms, slam=0ms, rmse=0.080820m
+Iteration 416/451: camera=8ms, odom(quality=35/429, kfs=91)=42ms, slam=0ms, rmse=0.080820m
+Iteration 417/451: camera=8ms, odom(quality=50/892, kfs=92)=49ms, slam=0ms, rmse=0.080820m
+Iteration 418/451: camera=8ms, odom(quality=35/905, kfs=93)=53ms, slam=0ms, rmse=0.080820m
+Iteration 419/451: camera=8ms, odom(quality=48/902, kfs=94)=55ms, slam=0ms, rmse=0.080820m
+Iteration 420/451: camera=8ms, odom(quality=46/900, kfs=95)=49ms, slam=0ms, rmse=0.080820m
+Iteration 421/451: camera=8ms, odom(quality=44/895, kfs=96)=49ms, slam=0ms, rmse=0.080820m
+Iteration 422/451: camera=8ms, odom(quality=58/887, kfs=97)=50ms, slam=0ms, rmse=0.080820m
+Iteration 423/451: camera=9ms, odom(quality=47/905, kfs=98)=47ms, slam=0ms, rmse=0.080820m
+[ WARN] (2026-11-27 18:11:53.189) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 12/20 (matches=225) between -1 and 424" (guess=xyz=-0.037113,0.023317,0.146733 rpy=0.105730,0.049055,0.105500)
+[ WARN] (2026-11-27 18:11:53.189) OdometryF2M.cpp:325::computeTransform() Failed to find a transformation with the provided guess (xyz=-0.037113,0.023317,0.146733 rpy=0.105730,0.049055,0.105500), trying again without a guess.
+[ WARN] (2026-11-27 18:11:53.271) OdometryF2M.cpp:652::computeTransform() Trial with no guess succeeded!
+Iteration 424/451: camera=8ms, odom(quality=38/758, kfs=99)=128ms, slam=0ms, rmse=0.080820m
+Iteration 425/451: camera=8ms, odom(quality=41/892, kfs=100)=48ms, slam=0ms, rmse=0.080820m
+[ WARN] (2026-11-27 18:11:53.382) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 10/20 (matches=211) between -1 and 426" (guess=xyz=0.094351,-0.051295,-0.146417 rpy=0.098049,-0.039275,-0.077943)
+[ WARN] (2026-11-27 18:11:53.382) OdometryF2M.cpp:325::computeTransform() Failed to find a transformation with the provided guess (xyz=0.094351,-0.051295,-0.146417 rpy=0.098049,-0.039275,-0.077943), trying again without a guess.
+[ WARN] (2026-11-27 18:11:53.459) OdometryF2M.cpp:652::computeTransform() Trial with no guess succeeded!
+Iteration 426/451: camera=8ms, odom(quality=29/604, kfs=101)=123ms, slam=0ms, rmse=0.080820m
+[ WARN] (2026-11-27 18:11:53.508) OdometryF2M.cpp:642::computeTransform() Registration failed: "Not enough inliers 10/20 (matches=129) between -1 and 427" (guess=xyz=-0.083224,-0.030462,0.271499 rpy=0.091342,0.008245,-0.105479)
+[ WARN] (2026-11-27 18:11:53.508) OdometryF2M.cpp:325::computeTransform() Failed to find a transformation with the provided guess (xyz=-0.083224,-0.030462,0.271499 rpy=0.091342,0.008245,-0.105479), trying again without a guess.
+[ WARN] (2026-11-27 18:11:53.593) OdometryF2M.cpp:652::computeTransform() Trial with no guess succeeded!
+Iteration 427/451: camera=9ms, odom(quality=47/734, kfs=102)=125ms, slam=0ms, rmse=0.080820m
+Iteration 428/451: camera=8ms, odom(quality=48/606, kfs=103)=47ms, slam=0ms, rmse=0.080820m
+Iteration 429/451: camera=9ms, odom(quality=58/901, kfs=104)=63ms, slam=0ms, rmse=0.080820m
+Iteration 430/451: camera=9ms, odom(quality=56/683, kfs=105)=59ms, slam=0ms, rmse=0.080820m
+Iteration 431/451: camera=9ms, odom(quality=67/872, kfs=106)=50ms, slam=0ms, rmse=0.080820m
+Iteration 432/451: camera=8ms, odom(quality=69/893, kfs=107)=50ms, slam=0ms, rmse=0.080820m
+Iteration 433/451: camera=8ms, odom(quality=74/885, kfs=108)=54ms, slam=0ms, rmse=0.080820m
+Iteration 434/451: camera=8ms, odom(quality=83/891, kfs=109)=59ms, slam=0ms, rmse=0.080820m
+Iteration 435/451: camera=8ms, odom(quality=54/712, kfs=110)=49ms, slam=0ms, rmse=0.080820m
+Iteration 436/451: camera=9ms, odom(quality=68/891, kfs=111)=54ms, slam=0ms, rmse=0.080820m
+Iteration 437/451: camera=8ms, odom(quality=71/895, kfs=112)=52ms, slam=51ms, rmse=0.113720m *
+Iteration 438/451: camera=9ms, odom(quality=64/896, kfs=113)=51ms, slam=0ms, rmse=0.113720m
+Iteration 439/451: camera=10ms, odom(quality=81/891, kfs=114)=53ms, slam=0ms, rmse=0.113720m
+Iteration 440/451: camera=8ms, odom(quality=53/894, kfs=115)=50ms, slam=0ms, rmse=0.113720m
+Iteration 441/451: camera=8ms, odom(quality=55/910, kfs=116)=51ms, slam=0ms, rmse=0.113720m
+Iteration 442/451: camera=9ms, odom(quality=68/920, kfs=117)=74ms, slam=0ms, rmse=0.113720m
+Iteration 443/451: camera=10ms, odom(quality=65/899, kfs=118)=82ms, slam=0ms, rmse=0.113720m
+Iteration 444/451: camera=8ms, odom(quality=64/905, kfs=119)=67ms, slam=0ms, rmse=0.113720m
+Iteration 445/451: camera=11ms, odom(quality=65/892, kfs=120)=95ms, slam=0ms, rmse=0.113720m
+Iteration 446/451: camera=15ms, odom(quality=40/600, kfs=121)=76ms, slam=0ms, rmse=0.113720m
+Iteration 447/451: camera=10ms, odom(quality=54/894, kfs=122)=67ms, slam=0ms, rmse=0.113720m
+Iteration 448/451: camera=11ms, odom(quality=56/899, kfs=123)=79ms, slam=0ms, rmse=0.113720m
+Iteration 449/451: camera=11ms, odom(quality=53/893, kfs=124)=68ms, slam=0ms, rmse=0.113720m
+Iteration 450/451: camera=8ms, odom(quality=69/897, kfs=125)=64ms, slam=0ms, rmse=0.113720m
+Iteration 451/451: camera=10ms, odom(quality=79/835, kfs=126)=72ms, slam=0ms, rmse=0.113720m
+Total time=25.032589s
+Saving trajectory...
+Saving /output/default/fr3_nostructure_texture_far/rtabmap_poses.txt... done!
+   translational_rmse=   0.113720 m
+   rotational_rmse=      13.505840 deg
+Saving rtabmap database (with all statistics) to "/output/default/fr3_nostructure_texture_far/rtabmap.db"
+Do:
+ $ rtabmap-databaseViewer /output/default/fr3_nostructure_texture_far/rtabmap.db
+

@@ -1,0 +1,40 @@
+--------------------------------------------------------------------------------
+Loaded 1554 stamps and poses from: /home/david/datasets/tum/rgbd_dataset_freiburg3_nostructure_texture_far/groundtruth.txt
+Loaded 404 stamps and poses from: results/fr3_nostructure_texture_far/rtabmap_poses.txt
+--------------------------------------------------------------------------------
+Synchronizing trajectories...
+Found 400 of max. 404 possible matching timestamps between...
+	/home/david/datasets/tum/rgbd_dataset_freiburg3_nostructure_texture_far/groundtruth.txt
+and:	results/fr3_nostructure_texture_far/rtabmap_poses.txt
+..with max. time diff.: 0.01 (s) and time offset: 0.0 (s).
+--------------------------------------------------------------------------------
+Aligning using Umeyama's method...
+Rotation of alignment:
+[[-0.98107632  0.19021952  0.03613572]
+ [-0.09884613 -0.65253     0.75128826]
+ [ 0.16648933  0.73349924  0.65898419]]
+Translation of alignment:
+[-2.29221497 -2.32008282  1.94853257]
+Scale correction: 1.0
+--------------------------------------------------------------------------------
+Found 14 pairs with delta 1.0 (m) among 400 poses using consecutive pairs.
+Compared 14 relative pose pairs, delta = 1.0 (m) with consecutive pairs.
+Calculating RPE for translation part pose relation...
+--------------------------------------------------------------------------------
+RPE w.r.t. translation part (m)
+for delta = 1.0 (m) using consecutive pairs
+(with SE(3) Umeyama alignment)
+
+       max	0.085104
+      mean	0.047445
+    median	0.054047
+       min	0.006064
+      rmse	0.052834
+       sse	0.039080
+       std	0.023245
+
+--------------------------------------------------------------------------------
+Plotting results... 
+Plots saved to results/fr3_nostructure_texture_far/rpe_1m_plot.pdf
+--------------------------------------------------------------------------------
+Saving results to results/fr3_nostructure_texture_far/rpe_1m.zip...

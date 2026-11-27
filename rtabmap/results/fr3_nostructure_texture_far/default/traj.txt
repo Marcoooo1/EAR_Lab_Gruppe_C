@@ -1,0 +1,54 @@
+--------------------------------------------------------------------------------
+name:	rtabmap_poses
+infos:
+	duration (s)	13.104091882705688
+	nr. of poses	14
+	path length (m)	4.216344756968896
+	pos_end (m)	[-2.40208327  2.00564308  2.10012168]
+	pos_start (m)	[-2.37349229 -2.04566264  1.97473468]
+	t_end (s)	1341839860.577976
+	t_start (s)	1341839847.473884
+checks:
+	SE(3) conform	yes
+	array shapes	ok
+	nr. of stamps	ok
+	quaternions	ok
+	timestamps	ok
+stats:
+	dt_avg (s)	1.008007
+	dt_max (s)	1.028976
+	dt_min (s)	1.001017
+	v_avg (km/h)	1.158681
+	v_avg (m/s)	0.321856
+	v_max (km/h)	1.694679
+	v_max (m/s)	0.470744
+	v_min (km/h)	0.864208
+	v_min (m/s)	0.240058
+--------------------------------------------------------------------------------
+name:	groundtruth
+infos:
+	duration (s)	15.529900074005127
+	nr. of poses	1554
+	path length (m)	4.46226191184074
+	pos_end (m)	[-2.2657  1.9939  1.8796]
+	pos_start (m)	[-2.307  -2.3296  1.9537]
+	t_end (s)	1341839861.1111
+	t_start (s)	1341839845.5812
+checks:
+	SE(3) conform	yes
+	array shapes	ok
+	nr. of stamps	ok
+	quaternions	invalid (must be unit quaternions)
+	timestamps	ok
+stats:
+	dt_avg (s)	0.010000
+	dt_max (s)	0.017400
+	dt_min (s)	0.002600
+	v_avg (km/h)	1.043997
+	v_avg (m/s)	0.289999
+	v_max (km/h)	4.862037
+	v_max (m/s)	1.350566
+	v_min (km/h)	0.000000
+	v_min (m/s)	0.000000
+--------------------------------------------------------------------------------
+Plots saved to results/fr3_nostructure_texture_far/default/trajectory_overlay.pdf
