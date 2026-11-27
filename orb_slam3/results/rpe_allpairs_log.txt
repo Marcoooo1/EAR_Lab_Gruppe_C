@@ -1,0 +1,111 @@
+
+===== fr1_desk =====
+--------------------------------------------------------------------------------
+Loaded 2335 stamps and poses from: /home/marco/Datasets/rgbd_dataset_freiburg1_desk/groundtruth.txt
+Loaded 121 stamps and poses from: KeyFrameTrajectory.txt
+--------------------------------------------------------------------------------
+Synchronizing trajectories...
+Found 121 of max. 121 possible matching timestamps between...
+	/home/marco/Datasets/rgbd_dataset_freiburg1_desk/groundtruth.txt
+and:	KeyFrameTrajectory.txt
+..with max. time diff.: 0.01 (s) and time offset: 0.0 (s).
+--------------------------------------------------------------------------------
+Aligning using Umeyama's method...
+Rotation of alignment:
+[[ 0.86533953  0.35640293 -0.35236978]
+ [ 0.50093408 -0.59275664  0.63063826]
+ [ 0.0158918  -0.72223024 -0.69147012]]
+Translation of alignment:
+[1.35676107 0.85941387 1.5276263 ]
+Scale correction: 1.0
+--------------------------------------------------------------------------------
+Found 106 pairs with delta 1.0 (m) among 121 poses using all pairs.
+Compared 106 relative pose pairs, delta = 1.0 (m) with all pairs.
+Calculating RPE for translation part pose relation...
+--------------------------------------------------------------------------------
+RPE w.r.t. translation part (m)
+for delta = 1.0 (m) using all pairs
+(with SE(3) Umeyama alignment)
+
+       max	0.080844
+      mean	0.023617
+    median	0.018982
+       min	0.002374
+      rmse	0.027600
+       sse	0.080744
+       std	0.014282
+
+
+===== fr2_desk =====
+--------------------------------------------------------------------------------
+Loaded 20957 stamps and poses from: /home/marco/Datasets/rgbd_dataset_freiburg2_desk/groundtruth.txt
+Loaded 252 stamps and poses from: KeyFrameTrajectory.txt
+--------------------------------------------------------------------------------
+Synchronizing trajectories...
+Found 209 of max. 252 possible matching timestamps between...
+	/home/marco/Datasets/rgbd_dataset_freiburg2_desk/groundtruth.txt
+and:	KeyFrameTrajectory.txt
+..with max. time diff.: 0.01 (s) and time offset: 0.0 (s).
+--------------------------------------------------------------------------------
+Aligning using Umeyama's method...
+Rotation of alignment:
+[[ 0.17642981 -0.46369367  0.86825152]
+ [-0.98403724 -0.06220314  0.16673775]
+ [-0.02330726 -0.88380934 -0.46726632]]
+Translation of alignment:
+[-0.172102   -1.45383617  1.47782561]
+Scale correction: 1.0
+--------------------------------------------------------------------------------
+Found 179 pairs with delta 1.0 (m) among 209 poses using all pairs.
+Compared 179 relative pose pairs, delta = 1.0 (m) with all pairs.
+Calculating RPE for translation part pose relation...
+--------------------------------------------------------------------------------
+RPE w.r.t. translation part (m)
+for delta = 1.0 (m) using all pairs
+(with SE(3) Umeyama alignment)
+
+       max	0.040240
+      mean	0.013537
+    median	0.012963
+       min	0.002765
+      rmse	0.014870
+       sse	0.039580
+       std	0.006153
+
+
+===== fr3_nostr_tex_far =====
+--------------------------------------------------------------------------------
+Loaded 1554 stamps and poses from: /home/marco/Datasets/rgbd_dataset_freiburg3_nostructure_texture_far/groundtruth.txt
+Loaded 55 stamps and poses from: KeyFrameTrajectory.txt
+--------------------------------------------------------------------------------
+Synchronizing trajectories...
+Found 54 of max. 55 possible matching timestamps between...
+	/home/marco/Datasets/rgbd_dataset_freiburg3_nostructure_texture_far/groundtruth.txt
+and:	KeyFrameTrajectory.txt
+..with max. time diff.: 0.01 (s) and time offset: 0.0 (s).
+--------------------------------------------------------------------------------
+Aligning using Umeyama's method...
+Rotation of alignment:
+[[ 0.99478941  0.09726694 -0.03054795]
+ [ 0.09388349 -0.7571603   0.64644734]
+ [ 0.03974826 -0.64594691 -0.76234681]]
+Translation of alignment:
+[-2.2988058  -2.33878326  1.95284456]
+Scale correction: 1.0
+--------------------------------------------------------------------------------
+Found 43 pairs with delta 1.0 (m) among 54 poses using all pairs.
+Compared 43 relative pose pairs, delta = 1.0 (m) with all pairs.
+Calculating RPE for translation part pose relation...
+--------------------------------------------------------------------------------
+RPE w.r.t. translation part (m)
+for delta = 1.0 (m) using all pairs
+(with SE(3) Umeyama alignment)
+
+       max	0.324746
+      mean	0.069204
+    median	0.036299
+       min	0.010656
+      rmse	0.100330
+       sse	0.432841
+       std	0.072642
+
